@@ -1,0 +1,4106 @@
+{
+ "id": "kurgu",
+ "label": "Kurgusal Lig",
+ "clubs": {
+  "c01": {
+   "name": "Boğaz Yunusları",
+   "short": "BOĞ",
+   "primary": "#1E6FD9",
+   "secondary": "#FFFFFF"
+  },
+  "c03": {
+   "name": "Haliç Martıları",
+   "short": "HAL",
+   "primary": "#D7263D",
+   "secondary": "#FFD166"
+  },
+  "c02": {
+   "name": "Yedi Tepe Atmacaları",
+   "short": "YTA",
+   "primary": "#2B2D42",
+   "secondary": "#EDF2F4"
+  },
+  "c04": {
+   "name": "Ankara Bozkurtları",
+   "short": "ANK",
+   "primary": "#F4A300",
+   "secondary": "#1B1B3A"
+  },
+  "c06": {
+   "name": "İzmir Körfez Yelkenleri",
+   "short": "İZM",
+   "primary": "#00A6A6",
+   "secondary": "#FFFFFF"
+  },
+  "c07": {
+   "name": "Bursa Çınarları",
+   "short": "BUR",
+   "primary": "#2E933C",
+   "secondary": "#FFFFFF"
+  },
+  "c08": {
+   "name": "Antalya Portakalları",
+   "short": "ANT",
+   "primary": "#FF7F11",
+   "secondary": "#FFFFFF"
+  },
+  "c16": {
+   "name": "Konya Semazenleri",
+   "short": "KON",
+   "primary": "#3A7D44",
+   "secondary": "#F9F9F9"
+  },
+  "c12": {
+   "name": "Adana Pamukları",
+   "short": "ADA",
+   "primary": "#6A4C93",
+   "secondary": "#FFFFFF"
+  },
+  "c09": {
+   "name": "Samsun Yıldızları",
+   "short": "SAM",
+   "primary": "#C1121F",
+   "secondary": "#FDF0D5"
+  },
+  "c15": {
+   "name": "Kayseri Erciyes",
+   "short": "KAY",
+   "primary": "#B5179E",
+   "secondary": "#F8F9FA"
+  },
+  "c05": {
+   "name": "Gaziantep Fıstıkları",
+   "short": "GAZ",
+   "primary": "#606C38",
+   "secondary": "#FEFAE0"
+  },
+  "c10": {
+   "name": "Eskişehir Lületaşı",
+   "short": "ESK",
+   "primary": "#9D0208",
+   "secondary": "#FFBA08"
+  },
+  "c11": {
+   "name": "Rize Çay Bahçesi",
+   "short": "RİZ",
+   "primary": "#386641",
+   "secondary": "#A7C957"
+  },
+  "c14": {
+   "name": "Mersin Limanı",
+   "short": "MER",
+   "primary": "#023E8A",
+   "secondary": "#CAF0F8"
+  },
+  "c13": {
+   "name": "Sivas Kangalları",
+   "short": "SİV",
+   "primary": "#7F4F24",
+   "secondary": "#EDE0D4"
+  },
+  "c17": {
+   "name": "Denizli Horozları",
+   "short": "DEN",
+   "primary": "#111111",
+   "secondary": "#3FA34D"
+  },
+  "c18": {
+   "name": "Hatay Defneleri",
+   "short": "HAT",
+   "primary": "#7B2CBF",
+   "secondary": "#E0AAFF"
+  }
+ },
+ "players": {
+  "p0001": {
+   "name": "Yiğit Okyay",
+   "number": 1,
+   "look": {
+    "skin": 3,
+    "hair": 4,
+    "hairColor": 4,
+    "beard": 0
+   }
+  },
+  "p0002": {
+   "name": "Gökhan Kaplan",
+   "number": 24,
+   "look": {
+    "skin": 0,
+    "hair": 1,
+    "hairColor": 0,
+    "beard": 2
+   }
+  },
+  "p0007": {
+   "name": "Ozan Kırımlı",
+   "number": 90,
+   "look": {
+    "skin": 0,
+    "hair": 0,
+    "hairColor": 4,
+    "beard": 2
+   }
+  },
+  "p0380": {
+   "name": "Burak Ekinci",
+   "number": 3,
+   "look": {
+    "skin": 1,
+    "hair": 1,
+    "hairColor": 3,
+    "beard": 0
+   }
+  },
+  "p0003": {
+   "name": "Necip Kırımlı",
+   "number": 6,
+   "look": {
+    "skin": 1,
+    "hair": 1,
+    "hairColor": 0,
+    "beard": 0
+   }
+  },
+  "p0005": {
+   "name": "Onur Lodos",
+   "number": 7,
+   "look": {
+    "skin": 1,
+    "hair": 5,
+    "hairColor": 4,
+    "beard": 2
+   }
+  },
+  "p0006": {
+   "name": "Serkan Tandoğan",
+   "number": 4,
+   "look": {
+    "skin": 2,
+    "hair": 2,
+    "hairColor": 1,
+    "beard": 0
+   }
+  },
+  "p0004": {
+   "name": "Taylan Çakmak",
+   "number": 42,
+   "look": {
+    "skin": 0,
+    "hair": 2,
+    "hairColor": 4,
+    "beard": 0
+   }
+  },
+  "p0019": {
+   "name": "Tuna Kaplan",
+   "number": 83,
+   "look": {
+    "skin": 1,
+    "hair": 0,
+    "hairColor": 2,
+    "beard": 2
+   }
+  },
+  "p0010": {
+   "name": "Onur Pehlivan",
+   "number": 8,
+   "look": {
+    "skin": 3,
+    "hair": 4,
+    "hairColor": 1,
+    "beard": 2
+   }
+  },
+  "p0014": {
+   "name": "Tolga Karaca",
+   "number": 18,
+   "look": {
+    "skin": 0,
+    "hair": 0,
+    "hairColor": 1,
+    "beard": 1
+   }
+  },
+  "p0011": {
+   "name": "Cem Kırımlı",
+   "number": 34,
+   "look": {
+    "skin": 2,
+    "hair": 1,
+    "hairColor": 1,
+    "beard": 0
+   }
+  },
+  "p0361": {
+   "name": "Yiğit Altıparmak",
+   "number": 74,
+   "look": {
+    "skin": 2,
+    "hair": 2,
+    "hairColor": 0,
+    "beard": 1
+   }
+  },
+  "p0013": {
+   "name": "Berk Ersoy",
+   "number": 99,
+   "look": {
+    "skin": 1,
+    "hair": 0,
+    "hairColor": 2,
+    "beard": 1
+   }
+  },
+  "p0015": {
+   "name": "Efe Altıparmak",
+   "number": 20,
+   "look": {
+    "skin": 2,
+    "hair": 4,
+    "hairColor": 1,
+    "beard": 1
+   }
+  },
+  "p0016": {
+   "name": "Ahmet Sarıkaya",
+   "number": 45,
+   "look": {
+    "skin": 3,
+    "hair": 3,
+    "hairColor": 0,
+    "beard": 0
+   }
+  },
+  "p0018": {
+   "name": "Gökhan Dağlı",
+   "number": 27,
+   "look": {
+    "skin": 1,
+    "hair": 1,
+    "hairColor": 1,
+    "beard": 0
+   }
+  },
+  "p0009": {
+   "name": "Emre Erdoğmuş",
+   "number": 53,
+   "look": {
+    "skin": 1,
+    "hair": 2,
+    "hairColor": 1,
+    "beard": 0
+   }
+  },
+  "p0020": {
+   "name": "Barış Ormancı",
+   "number": 11,
+   "look": {
+    "skin": 1,
+    "hair": 2,
+    "hairColor": 1,
+    "beard": 0
+   }
+  },
+  "p0012": {
+   "name": "Eren Fırtına",
+   "number": 10,
+   "look": {
+    "skin": 1,
+    "hair": 0,
+    "hairColor": 0,
+    "beard": 1
+   }
+  },
+  "p0041": {
+   "name": "Zafer Yalçınkaya",
+   "number": 1,
+   "look": {
+    "skin": 0,
+    "hair": 3,
+    "hairColor": 2,
+    "beard": 1
+   }
+  },
+  "p0042": {
+   "name": "Kerem Güneşli",
+   "number": 80,
+   "look": {
+    "skin": 2,
+    "hair": 5,
+    "hairColor": 0,
+    "beard": 2
+   }
+  },
+  "p0044": {
+   "name": "Ahmet Bozdağ",
+   "number": 12,
+   "look": {
+    "skin": 0,
+    "hair": 1,
+    "hairColor": 3,
+    "beard": 0
+   }
+  },
+  "p0048": {
+   "name": "Kaan Erdoğmuş",
+   "number": 11,
+   "look": {
+    "skin": 0,
+    "hair": 0,
+    "hairColor": 4,
+    "beard": 0
+   }
+  },
+  "p0045": {
+   "name": "Rıza Hancı",
+   "number": 53,
+   "look": {
+    "skin": 2,
+    "hair": 1,
+    "hairColor": 1,
+    "beard": 1
+   }
+  },
+  "p0047": {
+   "name": "Volkan Dağlı",
+   "number": 35,
+   "look": {
+    "skin": 1,
+    "hair": 1,
+    "hairColor": 3,
+    "beard": 1
+   }
+  },
+  "p0381": {
+   "name": "Taylan Coşkun",
+   "number": 50,
+   "look": {
+    "skin": 3,
+    "hair": 1,
+    "hairColor": 3,
+    "beard": 1
+   }
+  },
+  "p0043": {
+   "name": "Ozan Hancı",
+   "number": 62,
+   "look": {
+    "skin": 2,
+    "hair": 4,
+    "hairColor": 1,
+    "beard": 0
+   }
+  },
+  "p0060": {
+   "name": "Doruk Dağlı",
+   "number": 10,
+   "look": {
+    "skin": 0,
+    "hair": 4,
+    "hairColor": 3,
+    "beard": 2
+   }
+  },
+  "p0055": {
+   "name": "İlker Poyraz",
+   "number": 21,
+   "look": {
+    "skin": 2,
+    "hair": 2,
+    "hairColor": 2,
+    "beard": 2
+   }
+  },
+  "p0050": {
+   "name": "Arda Ersoy",
+   "number": 15,
+   "look": {
+    "skin": 2,
+    "hair": 3,
+    "hairColor": 1,
+    "beard": 0
+   }
+  },
+  "p0053": {
+   "name": "Serkan Poyraz",
+   "number": 6,
+   "look": {
+    "skin": 0,
+    "hair": 2,
+    "hairColor": 2,
+    "beard": 2
+   }
+  },
+  "p0364": {
+   "name": "İlker Okyay",
+   "number": 4,
+   "look": {
+    "skin": 2,
+    "hair": 4,
+    "hairColor": 1,
+    "beard": 1
+   }
+  },
+  "p0365": {
+   "name": "Umut Poyraz",
+   "number": 8,
+   "look": {
+    "skin": 1,
+    "hair": 5,
+    "hairColor": 0,
+    "beard": 0
+   }
+  },
+  "p0056": {
+   "name": "Mustafa Çakmak",
+   "number": 28,
+   "look": {
+    "skin": 0,
+    "hair": 3,
+    "hairColor": 2,
+    "beard": 2
+   }
+  },
+  "p0051": {
+   "name": "Burak Akıncı",
+   "number": 17,
+   "look": {
+    "skin": 1,
+    "hair": 3,
+    "hairColor": 0,
+    "beard": 2
+   }
+  },
+  "p0049": {
+   "name": "Hakan Hancı",
+   "number": 19,
+   "look": {
+    "skin": 0,
+    "hair": 0,
+    "hairColor": 4,
+    "beard": 1
+   }
+  },
+  "p0057": {
+   "name": "Selim Erdoğmuş",
+   "number": 9,
+   "look": {
+    "skin": 2,
+    "hair": 2,
+    "hairColor": 0,
+    "beard": 2
+   }
+  },
+  "p0058": {
+   "name": "Taylan Ilgaz",
+   "number": 90,
+   "look": {
+    "skin": 0,
+    "hair": 3,
+    "hairColor": 1,
+    "beard": 2
+   }
+  },
+  "p0052": {
+   "name": "Zafer Tandoğan",
+   "number": 18,
+   "look": {
+    "skin": 1,
+    "hair": 5,
+    "hairColor": 3,
+    "beard": 1
+   }
+  },
+  "p0021": {
+   "name": "Mert Akıncı",
+   "number": 31,
+   "look": {
+    "skin": 3,
+    "hair": 0,
+    "hairColor": 2,
+    "beard": 1
+   }
+  },
+  "p0382": {
+   "name": "Mehmet Dağlı",
+   "number": 13,
+   "look": {
+    "skin": 1,
+    "hair": 5,
+    "hairColor": 3,
+    "beard": 0
+   }
+  },
+  "p0025": {
+   "name": "Selim Güneşli",
+   "number": 3,
+   "look": {
+    "skin": 0,
+    "hair": 1,
+    "hairColor": 4,
+    "beard": 0
+   }
+  },
+  "p0024": {
+   "name": "Yiğit Ulusoy",
+   "number": 15,
+   "look": {
+    "skin": 0,
+    "hair": 3,
+    "hairColor": 0,
+    "beard": 1
+   }
+  },
+  "p0023": {
+   "name": "Çağan Güneşli",
+   "number": 37,
+   "look": {
+    "skin": 1,
+    "hair": 5,
+    "hairColor": 2,
+    "beard": 1
+   }
+  },
+  "p0383": {
+   "name": "Barış Vardar",
+   "number": 18,
+   "look": {
+    "skin": 1,
+    "hair": 1,
+    "hairColor": 1,
+    "beard": 2
+   }
+  },
+  "p0028": {
+   "name": "Tolga Meriç",
+   "number": 22,
+   "look": {
+    "skin": 2,
+    "hair": 0,
+    "hairColor": 2,
+    "beard": 1
+   }
+  },
+  "p0027": {
+   "name": "Taylan Ekinci",
+   "number": 27,
+   "look": {
+    "skin": 0,
+    "hair": 5,
+    "hairColor": 0,
+    "beard": 1
+   }
+  },
+  "p0030": {
+   "name": "Ahmet Akarsu",
+   "number": 6,
+   "look": {
+    "skin": 3,
+    "hair": 5,
+    "hairColor": 3,
+    "beard": 1
+   }
+  },
+  "p0033": {
+   "name": "İlker Ormancı",
+   "number": 5,
+   "look": {
+    "skin": 2,
+    "hair": 0,
+    "hairColor": 4,
+    "beard": 1
+   }
+  },
+  "p0029": {
+   "name": "Volkan Karaca",
+   "number": 10,
+   "look": {
+    "skin": 1,
+    "hair": 3,
+    "hairColor": 1,
+    "beard": 2
+   }
+  },
+  "p0031": {
+   "name": "Burak Bozdağ",
+   "number": 91,
+   "look": {
+    "skin": 2,
+    "hair": 3,
+    "hairColor": 3,
+    "beard": 2
+   }
+  },
+  "p0366": {
+   "name": "Furkan Ilgaz",
+   "number": 28,
+   "look": {
+    "skin": 2,
+    "hair": 0,
+    "hairColor": 4,
+    "beard": 0
+   }
+  },
+  "p0040": {
+   "name": "Kaan Tekin",
+   "number": 17,
+   "look": {
+    "skin": 1,
+    "hair": 1,
+    "hairColor": 4,
+    "beard": 0
+   }
+  },
+  "p0035": {
+   "name": "Deniz Sarıkaya",
+   "number": 8,
+   "look": {
+    "skin": 0,
+    "hair": 4,
+    "hairColor": 4,
+    "beard": 1
+   }
+  },
+  "p0038": {
+   "name": "Hakan Sarıkaya",
+   "number": 11,
+   "look": {
+    "skin": 0,
+    "hair": 1,
+    "hairColor": 4,
+    "beard": 2
+   }
+  },
+  "p0034": {
+   "name": "Furkan Akarsu",
+   "number": 45,
+   "look": {
+    "skin": 3,
+    "hair": 5,
+    "hairColor": 1,
+    "beard": 1
+   }
+  },
+  "p0032": {
+   "name": "Tuna Karaca",
+   "number": 7,
+   "look": {
+    "skin": 0,
+    "hair": 5,
+    "hairColor": 0,
+    "beard": 0
+   }
+  },
+  "p0039": {
+   "name": "Arda Poyraz",
+   "number": 70,
+   "look": {
+    "skin": 0,
+    "hair": 0,
+    "hairColor": 0,
+    "beard": 1
+   }
+  },
+  "p0036": {
+   "name": "Ozan Yörük",
+   "number": 19,
+   "look": {
+    "skin": 1,
+    "hair": 5,
+    "hairColor": 0,
+    "beard": 0
+   }
+  },
+  "p0061": {
+   "name": "Yusuf Coşkun",
+   "number": 24,
+   "look": {
+    "skin": 1,
+    "hair": 4,
+    "hairColor": 2,
+    "beard": 2
+   }
+  },
+  "p0062": {
+   "name": "Ufuk Kırımlı",
+   "number": 25,
+   "look": {
+    "skin": 0,
+    "hair": 0,
+    "hairColor": 0,
+    "beard": 0
+   }
+  },
+  "p0063": {
+   "name": "Yiğit Şahin",
+   "number": 27,
+   "look": {
+    "skin": 2,
+    "hair": 1,
+    "hairColor": 3,
+    "beard": 2
+   }
+  },
+  "p0064": {
+   "name": "Kaan Bozdağ",
+   "number": 20,
+   "look": {
+    "skin": 2,
+    "hair": 5,
+    "hairColor": 0,
+    "beard": 2
+   }
+  },
+  "p0067": {
+   "name": "Umut Erdoğmuş",
+   "number": 55,
+   "look": {
+    "skin": 1,
+    "hair": 2,
+    "hairColor": 4,
+    "beard": 1
+   }
+  },
+  "p0068": {
+   "name": "Serkan Vardar",
+   "number": 44,
+   "look": {
+    "skin": 0,
+    "hair": 2,
+    "hairColor": 0,
+    "beard": 1
+   }
+  },
+  "p0066": {
+   "name": "Yusuf Yörük",
+   "number": 19,
+   "look": {
+    "skin": 0,
+    "hair": 4,
+    "hairColor": 2,
+    "beard": 1
+   }
+  },
+  "p0384": {
+   "name": "Serkan Yörük",
+   "number": 39,
+   "look": {
+    "skin": 3,
+    "hair": 0,
+    "hairColor": 2,
+    "beard": 0
+   }
+  },
+  "p0069": {
+   "name": "Ahmet Sancak",
+   "number": 7,
+   "look": {
+    "skin": 1,
+    "hair": 2,
+    "hairColor": 4,
+    "beard": 2
+   }
+  },
+  "p0071": {
+   "name": "Volkan Ilgaz",
+   "number": 6,
+   "look": {
+    "skin": 1,
+    "hair": 5,
+    "hairColor": 2,
+    "beard": 1
+   }
+  },
+  "p0074": {
+   "name": "Polat Yörük",
+   "number": 26,
+   "look": {
+    "skin": 3,
+    "hair": 1,
+    "hairColor": 0,
+    "beard": 2
+   }
+  },
+  "p0362": {
+   "name": "Mehmet Göktürk",
+   "number": 17,
+   "look": {
+    "skin": 2,
+    "hair": 0,
+    "hairColor": 1,
+    "beard": 0
+   }
+  },
+  "p0073": {
+   "name": "Onur Kırımlı",
+   "number": 11,
+   "look": {
+    "skin": 1,
+    "hair": 3,
+    "hairColor": 2,
+    "beard": 0
+   }
+  },
+  "p0363": {
+   "name": "Burak Lodos",
+   "number": 57,
+   "look": {
+    "skin": 2,
+    "hair": 0,
+    "hairColor": 3,
+    "beard": 2
+   }
+  },
+  "p0385": {
+   "name": "Umut Ulusoy",
+   "number": 5,
+   "look": {
+    "skin": 1,
+    "hair": 0,
+    "hairColor": 4,
+    "beard": 0
+   }
+  },
+  "p0076": {
+   "name": "Umut Karaca",
+   "number": 9,
+   "look": {
+    "skin": 1,
+    "hair": 1,
+    "hairColor": 3,
+    "beard": 0
+   }
+  },
+  "p0080": {
+   "name": "Yusuf Yalçınkaya",
+   "number": 10,
+   "look": {
+    "skin": 0,
+    "hair": 0,
+    "hairColor": 0,
+    "beard": 1
+   }
+  },
+  "p0070": {
+   "name": "Ahmet Demirkol",
+   "number": 58,
+   "look": {
+    "skin": 2,
+    "hair": 4,
+    "hairColor": 4,
+    "beard": 2
+   }
+  },
+  "p0072": {
+   "name": "Efe Dağlı",
+   "number": 70,
+   "look": {
+    "skin": 2,
+    "hair": 5,
+    "hairColor": 3,
+    "beard": 1
+   }
+  },
+  "p0077": {
+   "name": "Cem Savaş",
+   "number": 30,
+   "look": {
+    "skin": 0,
+    "hair": 3,
+    "hairColor": 0,
+    "beard": 1
+   }
+  },
+  "p0101": {
+   "name": "Kerem Uçar",
+   "number": 16,
+   "look": {
+    "skin": 2,
+    "hair": 1,
+    "hairColor": 1,
+    "beard": 1
+   }
+  },
+  "p0102": {
+   "name": "Mert Coşkun",
+   "number": 98,
+   "look": {
+    "skin": 2,
+    "hair": 3,
+    "hairColor": 2,
+    "beard": 0
+   }
+  },
+  "p0103": {
+   "name": "Zafer Erdoğmuş",
+   "number": 3,
+   "look": {
+    "skin": 1,
+    "hair": 0,
+    "hairColor": 1,
+    "beard": 0
+   }
+  },
+  "p0104": {
+   "name": "Onur Sarıkaya",
+   "number": 23,
+   "look": {
+    "skin": 1,
+    "hair": 4,
+    "hairColor": 1,
+    "beard": 0
+   }
+  },
+  "p0105": {
+   "name": "Zafer Karaca",
+   "number": 21,
+   "look": {
+    "skin": 1,
+    "hair": 0,
+    "hairColor": 4,
+    "beard": 1
+   }
+  },
+  "p0106": {
+   "name": "Volkan Bulut",
+   "number": 38,
+   "look": {
+    "skin": 0,
+    "hair": 5,
+    "hairColor": 2,
+    "beard": 1
+   }
+  },
+  "p0386": {
+   "name": "Yusuf Toprak",
+   "number": 33,
+   "look": {
+    "skin": 1,
+    "hair": 0,
+    "hairColor": 3,
+    "beard": 2
+   }
+  },
+  "p0387": {
+   "name": "Selim Uçar",
+   "number": 15,
+   "look": {
+    "skin": 2,
+    "hair": 5,
+    "hairColor": 2,
+    "beard": 0
+   }
+  },
+  "p0115": {
+   "name": "Ozan Sarıkaya",
+   "number": 20,
+   "look": {
+    "skin": 1,
+    "hair": 4,
+    "hairColor": 2,
+    "beard": 0
+   }
+  },
+  "p0109": {
+   "name": "Volkan Pehlivan",
+   "number": 18,
+   "look": {
+    "skin": 2,
+    "hair": 5,
+    "hairColor": 0,
+    "beard": 1
+   }
+  },
+  "p0111": {
+   "name": "Furkan Zorlu",
+   "number": 8,
+   "look": {
+    "skin": 2,
+    "hair": 3,
+    "hairColor": 4,
+    "beard": 0
+   }
+  },
+  "p0367": {
+   "name": "Necip Zorlu",
+   "number": 19,
+   "look": {
+    "skin": 2,
+    "hair": 4,
+    "hairColor": 1,
+    "beard": 2
+   }
+  },
+  "p0368": {
+   "name": "Umut Coşkun",
+   "number": 4,
+   "look": {
+    "skin": 0,
+    "hair": 3,
+    "hairColor": 0,
+    "beard": 0
+   }
+  },
+  "p0118": {
+   "name": "Mehmet Uçar",
+   "number": 91,
+   "look": {
+    "skin": 2,
+    "hair": 3,
+    "hairColor": 3,
+    "beard": 0
+   }
+  },
+  "p0116": {
+   "name": "Can Kırımlı",
+   "number": 14,
+   "look": {
+    "skin": 3,
+    "hair": 1,
+    "hairColor": 3,
+    "beard": 1
+   }
+  },
+  "p0114": {
+   "name": "Çağan Pehlivan",
+   "number": 11,
+   "look": {
+    "skin": 0,
+    "hair": 0,
+    "hairColor": 4,
+    "beard": 2
+   }
+  },
+  "p0120": {
+   "name": "Zafer Coşkun",
+   "number": 70,
+   "look": {
+    "skin": 0,
+    "hair": 0,
+    "hairColor": 1,
+    "beard": 2
+   }
+  },
+  "p0112": {
+   "name": "Barış Okyay",
+   "number": 7,
+   "look": {
+    "skin": 2,
+    "hair": 3,
+    "hairColor": 0,
+    "beard": 2
+   }
+  },
+  "p0110": {
+   "name": "Cem Pehlivan",
+   "number": 77,
+   "look": {
+    "skin": 0,
+    "hair": 1,
+    "hairColor": 2,
+    "beard": 0
+   }
+  },
+  "p0117": {
+   "name": "Zafer Lodos",
+   "number": 9,
+   "look": {
+    "skin": 2,
+    "hair": 4,
+    "hairColor": 0,
+    "beard": 0
+   }
+  },
+  "p0121": {
+   "name": "Mustafa Akarsu",
+   "number": 1,
+   "look": {
+    "skin": 1,
+    "hair": 3,
+    "hairColor": 1,
+    "beard": 0
+   }
+  },
+  "p0122": {
+   "name": "Burak Tekin",
+   "number": 25,
+   "look": {
+    "skin": 3,
+    "hair": 5,
+    "hairColor": 4,
+    "beard": 0
+   }
+  },
+  "p0124": {
+   "name": "Tolga Hancı",
+   "number": 26,
+   "look": {
+    "skin": 2,
+    "hair": 2,
+    "hairColor": 0,
+    "beard": 1
+   }
+  },
+  "p0126": {
+   "name": "Ufuk Yörük",
+   "number": 4,
+   "look": {
+    "skin": 1,
+    "hair": 1,
+    "hairColor": 3,
+    "beard": 0
+   }
+  },
+  "p0388": {
+   "name": "İlker Uçar",
+   "number": 13,
+   "look": {
+    "skin": 2,
+    "hair": 4,
+    "hairColor": 2,
+    "beard": 0
+   }
+  },
+  "p0127": {
+   "name": "Kerem Ilgaz",
+   "number": 19,
+   "look": {
+    "skin": 0,
+    "hair": 0,
+    "hairColor": 1,
+    "beard": 2
+   }
+  },
+  "p0389": {
+   "name": "Taylan Vardar",
+   "number": 23,
+   "look": {
+    "skin": 1,
+    "hair": 0,
+    "hairColor": 3,
+    "beard": 0
+   }
+  },
+  "p0128": {
+   "name": "Tolga Erdoğmuş",
+   "number": 3,
+   "look": {
+    "skin": 1,
+    "hair": 4,
+    "hairColor": 3,
+    "beard": 0
+   }
+  },
+  "p0123": {
+   "name": "Efe Akıncı",
+   "number": 2,
+   "look": {
+    "skin": 1,
+    "hair": 5,
+    "hairColor": 0,
+    "beard": 0
+   }
+  },
+  "p0130": {
+   "name": "Selim Zorlu",
+   "number": 20,
+   "look": {
+    "skin": 2,
+    "hair": 3,
+    "hairColor": 1,
+    "beard": 0
+   }
+  },
+  "p0134": {
+   "name": "Çağan Savaş",
+   "number": 18,
+   "look": {
+    "skin": 2,
+    "hair": 5,
+    "hairColor": 2,
+    "beard": 2
+   }
+  },
+  "p0132": {
+   "name": "Arda Yalçınkaya",
+   "number": 6,
+   "look": {
+    "skin": 1,
+    "hair": 5,
+    "hairColor": 4,
+    "beard": 2
+   }
+  },
+  "p0133": {
+   "name": "Deniz Savaş",
+   "number": 8,
+   "look": {
+    "skin": 0,
+    "hair": 5,
+    "hairColor": 3,
+    "beard": 1
+   }
+  },
+  "p0125": {
+   "name": "Mehmet Durmaz",
+   "number": 12,
+   "look": {
+    "skin": 2,
+    "hair": 5,
+    "hairColor": 1,
+    "beard": 0
+   }
+  },
+  "p0129": {
+   "name": "Berk Akıncı",
+   "number": 5,
+   "look": {
+    "skin": 2,
+    "hair": 1,
+    "hairColor": 2,
+    "beard": 2
+   }
+  },
+  "p0136": {
+   "name": "Rıza Akıncı",
+   "number": 9,
+   "look": {
+    "skin": 3,
+    "hair": 4,
+    "hairColor": 4,
+    "beard": 2
+   }
+  },
+  "p0138": {
+   "name": "Mehmet Sarıkaya",
+   "number": 39,
+   "look": {
+    "skin": 0,
+    "hair": 5,
+    "hairColor": 2,
+    "beard": 1
+   }
+  },
+  "p0137": {
+   "name": "Serkan Çakmak",
+   "number": 7,
+   "look": {
+    "skin": 2,
+    "hair": 0,
+    "hairColor": 2,
+    "beard": 0
+   }
+  },
+  "p0139": {
+   "name": "Rıza Canpolat",
+   "number": 22,
+   "look": {
+    "skin": 0,
+    "hair": 5,
+    "hairColor": 2,
+    "beard": 2
+   }
+  },
+  "p0140": {
+   "name": "Yiğit Sarıkaya",
+   "number": 14,
+   "look": {
+    "skin": 2,
+    "hair": 4,
+    "hairColor": 1,
+    "beard": 0
+   }
+  },
+  "p0141": {
+   "name": "Onur Akarsu",
+   "number": 1,
+   "look": {
+    "skin": 3,
+    "hair": 4,
+    "hairColor": 1,
+    "beard": 1
+   }
+  },
+  "p0390": {
+   "name": "Can Lodos",
+   "number": 54,
+   "look": {
+    "skin": 1,
+    "hair": 2,
+    "hairColor": 4,
+    "beard": 0
+   }
+  },
+  "p0145": {
+   "name": "Barış Altıparmak",
+   "number": 5,
+   "look": {
+    "skin": 1,
+    "hair": 0,
+    "hairColor": 3,
+    "beard": 1
+   }
+  },
+  "p0144": {
+   "name": "Efe Savaş",
+   "number": 2,
+   "look": {
+    "skin": 1,
+    "hair": 4,
+    "hairColor": 1,
+    "beard": 1
+   }
+  },
+  "p0147": {
+   "name": "Yusuf Ilgaz",
+   "number": 24,
+   "look": {
+    "skin": 3,
+    "hair": 4,
+    "hairColor": 2,
+    "beard": 0
+   }
+  },
+  "p0143": {
+   "name": "Rıza Yalçınkaya",
+   "number": 6,
+   "look": {
+    "skin": 2,
+    "hair": 1,
+    "hairColor": 3,
+    "beard": 2
+   }
+  },
+  "p0148": {
+   "name": "Burak Ormancı",
+   "number": 4,
+   "look": {
+    "skin": 3,
+    "hair": 4,
+    "hairColor": 1,
+    "beard": 1
+   }
+  },
+  "p0146": {
+   "name": "Hakan Akıncı",
+   "number": 11,
+   "look": {
+    "skin": 1,
+    "hair": 5,
+    "hairColor": 3,
+    "beard": 1
+   }
+  },
+  "p0149": {
+   "name": "Mustafa Canpolat",
+   "number": 26,
+   "look": {
+    "skin": 1,
+    "hair": 2,
+    "hairColor": 0,
+    "beard": 0
+   }
+  },
+  "p0150": {
+   "name": "Emre Lodos",
+   "number": 10,
+   "look": {
+    "skin": 0,
+    "hair": 1,
+    "hairColor": 4,
+    "beard": 0
+   }
+  },
+  "p0151": {
+   "name": "Deniz Ekinci",
+   "number": 3,
+   "look": {
+    "skin": 2,
+    "hair": 1,
+    "hairColor": 2,
+    "beard": 1
+   }
+  },
+  "p0155": {
+   "name": "Hakan Akarsu",
+   "number": 21,
+   "look": {
+    "skin": 1,
+    "hair": 4,
+    "hairColor": 1,
+    "beard": 1
+   }
+  },
+  "p0153": {
+   "name": "Ufuk Akıncı",
+   "number": 20,
+   "look": {
+    "skin": 0,
+    "hair": 4,
+    "hairColor": 4,
+    "beard": 2
+   }
+  },
+  "p0154": {
+   "name": "Hakan Savaş",
+   "number": 8,
+   "look": {
+    "skin": 0,
+    "hair": 1,
+    "hairColor": 0,
+    "beard": 2
+   }
+  },
+  "p0391": {
+   "name": "Selim Savaş",
+   "number": 28,
+   "look": {
+    "skin": 2,
+    "hair": 0,
+    "hairColor": 2,
+    "beard": 1
+   }
+  },
+  "p0156": {
+   "name": "Mert Akarsu",
+   "number": 19,
+   "look": {
+    "skin": 0,
+    "hair": 0,
+    "hairColor": 3,
+    "beard": 1
+   }
+  },
+  "p0157": {
+   "name": "Ozan Canpolat",
+   "number": 14,
+   "look": {
+    "skin": 0,
+    "hair": 3,
+    "hairColor": 4,
+    "beard": 2
+   }
+  },
+  "p0159": {
+   "name": "Necip Demirkol",
+   "number": 89,
+   "look": {
+    "skin": 1,
+    "hair": 1,
+    "hairColor": 3,
+    "beard": 2
+   }
+  },
+  "p0160": {
+   "name": "Selim Lodos",
+   "number": 7,
+   "look": {
+    "skin": 2,
+    "hair": 4,
+    "hairColor": 0,
+    "beard": 1
+   }
+  },
+  "p0392": {
+   "name": "Deniz Çakmak",
+   "number": 17,
+   "look": {
+    "skin": 2,
+    "hair": 0,
+    "hairColor": 2,
+    "beard": 1
+   }
+  },
+  "p0301": {
+   "name": "Gökhan Bozdağ",
+   "number": 1,
+   "look": {
+    "skin": 1,
+    "hair": 1,
+    "hairColor": 0,
+    "beard": 1
+   }
+  },
+  "p0302": {
+   "name": "Polat Canpolat",
+   "number": 25,
+   "look": {
+    "skin": 0,
+    "hair": 4,
+    "hairColor": 1,
+    "beard": 0
+   }
+  },
+  "p0303": {
+   "name": "Tuna Ersoy",
+   "number": 16,
+   "look": {
+    "skin": 0,
+    "hair": 5,
+    "hairColor": 2,
+    "beard": 1
+   }
+  },
+  "p0304": {
+   "name": "Furkan Tandoğan",
+   "number": 2,
+   "look": {
+    "skin": 1,
+    "hair": 3,
+    "hairColor": 3,
+    "beard": 2
+   }
+  },
+  "p0305": {
+   "name": "Doruk Ilgaz",
+   "number": 17,
+   "look": {
+    "skin": 1,
+    "hair": 0,
+    "hairColor": 4,
+    "beard": 2
+   }
+  },
+  "p0307": {
+   "name": "Eren Dağlı",
+   "number": 34,
+   "look": {
+    "skin": 2,
+    "hair": 5,
+    "hairColor": 3,
+    "beard": 0
+   }
+  },
+  "p0306": {
+   "name": "Serkan Ilgaz",
+   "number": 3,
+   "look": {
+    "skin": 3,
+    "hair": 3,
+    "hairColor": 0,
+    "beard": 0
+   }
+  },
+  "p0393": {
+   "name": "Cem Canpolat",
+   "number": 22,
+   "look": {
+    "skin": 2,
+    "hair": 5,
+    "hairColor": 3,
+    "beard": 1
+   }
+  },
+  "p0310": {
+   "name": "Levent Ormancı",
+   "number": 42,
+   "look": {
+    "skin": 1,
+    "hair": 1,
+    "hairColor": 3,
+    "beard": 2
+   }
+  },
+  "p0309": {
+   "name": "Taylan Okyay",
+   "number": 4,
+   "look": {
+    "skin": 2,
+    "hair": 0,
+    "hairColor": 3,
+    "beard": 1
+   }
+  },
+  "p0311": {
+   "name": "Serkan Akarsu",
+   "number": 77,
+   "look": {
+    "skin": 2,
+    "hair": 0,
+    "hairColor": 2,
+    "beard": 0
+   }
+  },
+  "p0394": {
+   "name": "Yusuf Ormancı",
+   "number": 20,
+   "look": {
+    "skin": 0,
+    "hair": 5,
+    "hairColor": 2,
+    "beard": 0
+   }
+  },
+  "p0320": {
+   "name": "Doruk Toprak",
+   "number": 5,
+   "look": {
+    "skin": 1,
+    "hair": 3,
+    "hairColor": 3,
+    "beard": 1
+   }
+  },
+  "p0313": {
+   "name": "Barış Sarıkaya",
+   "number": 8,
+   "look": {
+    "skin": 1,
+    "hair": 2,
+    "hairColor": 0,
+    "beard": 0
+   }
+  },
+  "p0312": {
+   "name": "Yiğit Toprak",
+   "number": 76,
+   "look": {
+    "skin": 1,
+    "hair": 0,
+    "hairColor": 0,
+    "beard": 2
+   }
+  },
+  "p0316": {
+   "name": "Eren Baysal",
+   "number": 18,
+   "look": {
+    "skin": 1,
+    "hair": 1,
+    "hairColor": 3,
+    "beard": 1
+   }
+  },
+  "p0395": {
+   "name": "Cem Uçar",
+   "number": 15,
+   "look": {
+    "skin": 0,
+    "hair": 1,
+    "hairColor": 1,
+    "beard": 2
+   }
+  },
+  "p0314": {
+   "name": "Arda Canpolat",
+   "number": 30,
+   "look": {
+    "skin": 1,
+    "hair": 3,
+    "hairColor": 0,
+    "beard": 2
+   }
+  },
+  "p0315": {
+   "name": "Serkan Fırtına",
+   "number": 7,
+   "look": {
+    "skin": 1,
+    "hair": 2,
+    "hairColor": 4,
+    "beard": 1
+   }
+  },
+  "p0318": {
+   "name": "Zafer Ormancı",
+   "number": 10,
+   "look": {
+    "skin": 2,
+    "hair": 4,
+    "hairColor": 3,
+    "beard": 1
+   }
+  },
+  "p0221": {
+   "name": "Oğuz Yörük",
+   "number": 75,
+   "look": {
+    "skin": 2,
+    "hair": 1,
+    "hairColor": 2,
+    "beard": 2
+   }
+  },
+  "p0222": {
+   "name": "Umut Yalçınkaya",
+   "number": 30,
+   "look": {
+    "skin": 2,
+    "hair": 0,
+    "hairColor": 4,
+    "beard": 1
+   }
+  },
+  "p0223": {
+   "name": "Mert Uçar",
+   "number": 54,
+   "look": {
+    "skin": 3,
+    "hair": 1,
+    "hairColor": 3,
+    "beard": 2
+   }
+  },
+  "p0228": {
+   "name": "Burak Okyay",
+   "number": 37,
+   "look": {
+    "skin": 0,
+    "hair": 2,
+    "hairColor": 2,
+    "beard": 0
+   }
+  },
+  "p0227": {
+   "name": "Furkan Yalçınkaya",
+   "number": 21,
+   "look": {
+    "skin": 0,
+    "hair": 4,
+    "hairColor": 3,
+    "beard": 1
+   }
+  },
+  "p0224": {
+   "name": "Ozan Dağlı",
+   "number": 93,
+   "look": {
+    "skin": 2,
+    "hair": 0,
+    "hairColor": 0,
+    "beard": 0
+   }
+  },
+  "p0225": {
+   "name": "Volkan Baysal",
+   "number": 4,
+   "look": {
+    "skin": 2,
+    "hair": 3,
+    "hairColor": 2,
+    "beard": 0
+   }
+  },
+  "p0226": {
+   "name": "Gökhan Fırtına",
+   "number": 17,
+   "look": {
+    "skin": 1,
+    "hair": 0,
+    "hairColor": 2,
+    "beard": 0
+   }
+  },
+  "p0239": {
+   "name": "Tolga Durmaz",
+   "number": 20,
+   "look": {
+    "skin": 2,
+    "hair": 4,
+    "hairColor": 1,
+    "beard": 0
+   }
+  },
+  "p0240": {
+   "name": "Ufuk Baysal",
+   "number": 10,
+   "look": {
+    "skin": 1,
+    "hair": 1,
+    "hairColor": 1,
+    "beard": 2
+   }
+  },
+  "p0233": {
+   "name": "Taylan Toprak",
+   "number": 70,
+   "look": {
+    "skin": 2,
+    "hair": 3,
+    "hairColor": 3,
+    "beard": 0
+   }
+  },
+  "p0372": {
+   "name": "Furkan Ersoy",
+   "number": 8,
+   "look": {
+    "skin": 3,
+    "hair": 5,
+    "hairColor": 4,
+    "beard": 2
+   }
+  },
+  "p0371": {
+   "name": "Berk Altıparmak",
+   "number": 6,
+   "look": {
+    "skin": 0,
+    "hair": 0,
+    "hairColor": 1,
+    "beard": 1
+   }
+  },
+  "p0230": {
+   "name": "Tuna Baysal",
+   "number": 14,
+   "look": {
+    "skin": 0,
+    "hair": 1,
+    "hairColor": 4,
+    "beard": 2
+   }
+  },
+  "p0235": {
+   "name": "Burak Güneşli",
+   "number": 7,
+   "look": {
+    "skin": 3,
+    "hair": 4,
+    "hairColor": 2,
+    "beard": 2
+   }
+  },
+  "p0237": {
+   "name": "Çağan Okyay",
+   "number": 29,
+   "look": {
+    "skin": 1,
+    "hair": 3,
+    "hairColor": 3,
+    "beard": 1
+   }
+  },
+  "p0232": {
+   "name": "Serkan Şahin",
+   "number": 23,
+   "look": {
+    "skin": 1,
+    "hair": 4,
+    "hairColor": 3,
+    "beard": 1
+   }
+  },
+  "p0231": {
+   "name": "İlker Vardar",
+   "number": 11,
+   "look": {
+    "skin": 2,
+    "hair": 1,
+    "hairColor": 0,
+    "beard": 2
+   }
+  },
+  "p0234": {
+   "name": "Yusuf Karaca",
+   "number": 79,
+   "look": {
+    "skin": 1,
+    "hair": 1,
+    "hairColor": 4,
+    "beard": 0
+   }
+  },
+  "p0229": {
+   "name": "Necip Lodos",
+   "number": 99,
+   "look": {
+    "skin": 0,
+    "hair": 1,
+    "hairColor": 0,
+    "beard": 0
+   }
+  },
+  "p0161": {
+   "name": "Arda Toprak",
+   "number": 1,
+   "look": {
+    "skin": 1,
+    "hair": 4,
+    "hairColor": 3,
+    "beard": 2
+   }
+  },
+  "p0162": {
+   "name": "Yiğit Ekinci",
+   "number": 25,
+   "look": {
+    "skin": 1,
+    "hair": 1,
+    "hairColor": 4,
+    "beard": 0
+   }
+  },
+  "p0164": {
+   "name": "Mustafa Zorlu",
+   "number": 4,
+   "look": {
+    "skin": 2,
+    "hair": 1,
+    "hairColor": 2,
+    "beard": 2
+   }
+  },
+  "p0165": {
+   "name": "Berk Erdoğmuş",
+   "number": 27,
+   "look": {
+    "skin": 2,
+    "hair": 3,
+    "hairColor": 2,
+    "beard": 0
+   }
+  },
+  "p0166": {
+   "name": "Zafer Poyraz",
+   "number": 45,
+   "look": {
+    "skin": 3,
+    "hair": 3,
+    "hairColor": 4,
+    "beard": 2
+   }
+  },
+  "p0167": {
+   "name": "İlker Toprak",
+   "number": 14,
+   "look": {
+    "skin": 1,
+    "hair": 3,
+    "hairColor": 0,
+    "beard": 0
+   }
+  },
+  "p0396": {
+   "name": "Tolga Akarsu",
+   "number": 59,
+   "look": {
+    "skin": 2,
+    "hair": 4,
+    "hairColor": 3,
+    "beard": 0
+   }
+  },
+  "p0168": {
+   "name": "Eren Güneşli",
+   "number": 5,
+   "look": {
+    "skin": 0,
+    "hair": 2,
+    "hairColor": 3,
+    "beard": 2
+   }
+  },
+  "p0174": {
+   "name": "Ahmet Özbek",
+   "number": 16,
+   "look": {
+    "skin": 2,
+    "hair": 5,
+    "hairColor": 1,
+    "beard": 2
+   }
+  },
+  "p0170": {
+   "name": "İlker Pehlivan",
+   "number": 51,
+   "look": {
+    "skin": 2,
+    "hair": 2,
+    "hairColor": 1,
+    "beard": 1
+   }
+  },
+  "p0180": {
+   "name": "Ahmet Akıncı",
+   "number": 26,
+   "look": {
+    "skin": 1,
+    "hair": 5,
+    "hairColor": 1,
+    "beard": 1
+   }
+  },
+  "p0179": {
+   "name": "Furkan Savaş",
+   "number": 10,
+   "look": {
+    "skin": 1,
+    "hair": 3,
+    "hairColor": 4,
+    "beard": 1
+   }
+  },
+  "p0397": {
+   "name": "Barış Coşkun",
+   "number": 66,
+   "look": {
+    "skin": 1,
+    "hair": 5,
+    "hairColor": 4,
+    "beard": 2
+   }
+  },
+  "p0398": {
+   "name": "Polat Baysal",
+   "number": 8,
+   "look": {
+    "skin": 3,
+    "hair": 5,
+    "hairColor": 0,
+    "beard": 1
+   }
+  },
+  "p0176": {
+   "name": "Hakan Toprak",
+   "number": 9,
+   "look": {
+    "skin": 3,
+    "hair": 0,
+    "hairColor": 3,
+    "beard": 1
+   }
+  },
+  "p0169": {
+   "name": "Deniz Meriç",
+   "number": 17,
+   "look": {
+    "skin": 3,
+    "hair": 2,
+    "hairColor": 0,
+    "beard": 0
+   }
+  },
+  "p0370": {
+   "name": "Doruk Savaş",
+   "number": 11,
+   "look": {
+    "skin": 0,
+    "hair": 5,
+    "hairColor": 2,
+    "beard": 2
+   }
+  },
+  "p0175": {
+   "name": "Burak Demirkol",
+   "number": 19,
+   "look": {
+    "skin": 2,
+    "hair": 2,
+    "hairColor": 2,
+    "beard": 2
+   }
+  },
+  "p0177": {
+   "name": "Eren Uçar",
+   "number": 50,
+   "look": {
+    "skin": 0,
+    "hair": 2,
+    "hairColor": 0,
+    "beard": 2
+   }
+  },
+  "p0171": {
+   "name": "Yiğit Durmaz",
+   "number": 12,
+   "look": {
+    "skin": 2,
+    "hair": 2,
+    "hairColor": 4,
+    "beard": 1
+   }
+  },
+  "p0282": {
+   "name": "Ufuk Ormancı",
+   "number": 1,
+   "look": {
+    "skin": 1,
+    "hair": 3,
+    "hairColor": 1,
+    "beard": 0
+   }
+  },
+  "p0281": {
+   "name": "Emre Ulusoy",
+   "number": 13,
+   "look": {
+    "skin": 0,
+    "hair": 4,
+    "hairColor": 4,
+    "beard": 2
+   }
+  },
+  "p0285": {
+   "name": "Volkan Poyraz",
+   "number": 4,
+   "look": {
+    "skin": 1,
+    "hair": 2,
+    "hairColor": 4,
+    "beard": 1
+   }
+  },
+  "p0283": {
+   "name": "Deniz Ilgaz",
+   "number": 15,
+   "look": {
+    "skin": 1,
+    "hair": 3,
+    "hairColor": 3,
+    "beard": 2
+   }
+  },
+  "p0288": {
+   "name": "Taylan Erdoğmuş",
+   "number": 5,
+   "look": {
+    "skin": 2,
+    "hair": 4,
+    "hairColor": 2,
+    "beard": 1
+   }
+  },
+  "p0284": {
+   "name": "Ufuk Pehlivan",
+   "number": 26,
+   "look": {
+    "skin": 2,
+    "hair": 2,
+    "hairColor": 4,
+    "beard": 1
+   }
+  },
+  "p0287": {
+   "name": "Hakan Yalçınkaya",
+   "number": 22,
+   "look": {
+    "skin": 3,
+    "hair": 1,
+    "hairColor": 2,
+    "beard": 1
+   }
+  },
+  "p0286": {
+   "name": "Yiğit Demirkol",
+   "number": 17,
+   "look": {
+    "skin": 1,
+    "hair": 4,
+    "hairColor": 2,
+    "beard": 0
+   }
+  },
+  "p0399": {
+   "name": "Deniz Kaplan",
+   "number": 3,
+   "look": {
+    "skin": 0,
+    "hair": 3,
+    "hairColor": 4,
+    "beard": 1
+   }
+  },
+  "p0290": {
+   "name": "Oğuz Hancı",
+   "number": 77,
+   "look": {
+    "skin": 0,
+    "hair": 3,
+    "hairColor": 4,
+    "beard": 0
+   }
+  },
+  "p0292": {
+   "name": "Can Akarsu",
+   "number": 66,
+   "look": {
+    "skin": 3,
+    "hair": 0,
+    "hairColor": 2,
+    "beard": 0
+   }
+  },
+  "p0294": {
+   "name": "Gökhan Yörük",
+   "number": 7,
+   "look": {
+    "skin": 3,
+    "hair": 2,
+    "hairColor": 0,
+    "beard": 2
+   }
+  },
+  "p0293": {
+   "name": "Mehmet Ulusoy",
+   "number": 10,
+   "look": {
+    "skin": 3,
+    "hair": 4,
+    "hairColor": 3,
+    "beard": 1
+   }
+  },
+  "p0289": {
+   "name": "Levent Savaş",
+   "number": 8,
+   "look": {
+    "skin": 3,
+    "hair": 1,
+    "hairColor": 0,
+    "beard": 1
+   }
+  },
+  "p0296": {
+   "name": "Rıza Gürbüz",
+   "number": 11,
+   "look": {
+    "skin": 0,
+    "hair": 2,
+    "hairColor": 3,
+    "beard": 1
+   }
+  },
+  "p0297": {
+   "name": "Cem Çakmak",
+   "number": 42,
+   "look": {
+    "skin": 2,
+    "hair": 2,
+    "hairColor": 4,
+    "beard": 2
+   }
+  },
+  "p0298": {
+   "name": "Tolga Yalçınkaya",
+   "number": 94,
+   "look": {
+    "skin": 1,
+    "hair": 4,
+    "hairColor": 2,
+    "beard": 0
+   }
+  },
+  "p0300": {
+   "name": "Zafer Yaman",
+   "number": 91,
+   "look": {
+    "skin": 1,
+    "hair": 1,
+    "hairColor": 4,
+    "beard": 0
+   }
+  },
+  "p0291": {
+   "name": "Umut Güneşli",
+   "number": 19,
+   "look": {
+    "skin": 0,
+    "hair": 5,
+    "hairColor": 4,
+    "beard": 0
+   }
+  },
+  "p0295": {
+   "name": "Tolga Pehlivan",
+   "number": 45,
+   "look": {
+    "skin": 1,
+    "hair": 5,
+    "hairColor": 2,
+    "beard": 2
+   }
+  },
+  "p0081": {
+   "name": "Mert Okyay",
+   "number": 40,
+   "look": {
+    "skin": 3,
+    "hair": 0,
+    "hairColor": 4,
+    "beard": 1
+   }
+  },
+  "p0082": {
+   "name": "Can Poyraz",
+   "number": 27,
+   "look": {
+    "skin": 2,
+    "hair": 2,
+    "hairColor": 2,
+    "beard": 2
+   }
+  },
+  "p0083": {
+   "name": "Selim Hancı",
+   "number": 5,
+   "look": {
+    "skin": 3,
+    "hair": 4,
+    "hairColor": 4,
+    "beard": 2
+   }
+  },
+  "p0084": {
+   "name": "Umut Özbek",
+   "number": 4,
+   "look": {
+    "skin": 0,
+    "hair": 5,
+    "hairColor": 4,
+    "beard": 2
+   }
+  },
+  "p0085": {
+   "name": "Gökhan Göktürk",
+   "number": 7,
+   "look": {
+    "skin": 3,
+    "hair": 4,
+    "hairColor": 3,
+    "beard": 0
+   }
+  },
+  "p0087": {
+   "name": "Necip Ekinci",
+   "number": 21,
+   "look": {
+    "skin": 0,
+    "hair": 4,
+    "hairColor": 2,
+    "beard": 0
+   }
+  },
+  "p0088": {
+   "name": "Yusuf Kaplan",
+   "number": 33,
+   "look": {
+    "skin": 3,
+    "hair": 1,
+    "hairColor": 1,
+    "beard": 1
+   }
+  },
+  "p0400": {
+   "name": "Hakan Durmaz",
+   "number": 81,
+   "look": {
+    "skin": 0,
+    "hair": 4,
+    "hairColor": 1,
+    "beard": 2
+   }
+  },
+  "p0086": {
+   "name": "Gökhan Okyay",
+   "number": 17,
+   "look": {
+    "skin": 2,
+    "hair": 2,
+    "hairColor": 2,
+    "beard": 1
+   }
+  },
+  "p0091": {
+   "name": "Berk Yalçınkaya",
+   "number": 18,
+   "look": {
+    "skin": 0,
+    "hair": 3,
+    "hairColor": 0,
+    "beard": 2
+   }
+  },
+  "p0099": {
+   "name": "Deniz Şahin",
+   "number": 22,
+   "look": {
+    "skin": 3,
+    "hair": 4,
+    "hairColor": 0,
+    "beard": 1
+   }
+  },
+  "p0090": {
+   "name": "Ufuk Hancı",
+   "number": 93,
+   "look": {
+    "skin": 2,
+    "hair": 3,
+    "hairColor": 2,
+    "beard": 0
+   }
+  },
+  "p0097": {
+   "name": "Çağan Vardar",
+   "number": 91,
+   "look": {
+    "skin": 1,
+    "hair": 5,
+    "hairColor": 2,
+    "beard": 1
+   }
+  },
+  "p0093": {
+   "name": "Hakan Kırımlı",
+   "number": 6,
+   "look": {
+    "skin": 3,
+    "hair": 1,
+    "hairColor": 2,
+    "beard": 2
+   }
+  },
+  "p0089": {
+   "name": "Tolga Sarıkaya",
+   "number": 8,
+   "look": {
+    "skin": 1,
+    "hair": 3,
+    "hairColor": 3,
+    "beard": 2
+   }
+  },
+  "p0096": {
+   "name": "Barış Narin",
+   "number": 99,
+   "look": {
+    "skin": 3,
+    "hair": 5,
+    "hairColor": 4,
+    "beard": 1
+   }
+  },
+  "p0100": {
+   "name": "Ahmet Zorlu",
+   "number": 11,
+   "look": {
+    "skin": 3,
+    "hair": 0,
+    "hairColor": 0,
+    "beard": 1
+   }
+  },
+  "p0098": {
+   "name": "Doruk Ekinci",
+   "number": 10,
+   "look": {
+    "skin": 3,
+    "hair": 5,
+    "hairColor": 2,
+    "beard": 2
+   }
+  },
+  "p0092": {
+   "name": "Eren Gürbüz",
+   "number": 74,
+   "look": {
+    "skin": 3,
+    "hair": 1,
+    "hairColor": 3,
+    "beard": 1
+   }
+  },
+  "p0095": {
+   "name": "Barış Ilgaz",
+   "number": 77,
+   "look": {
+    "skin": 0,
+    "hair": 4,
+    "hairColor": 3,
+    "beard": 1
+   }
+  },
+  "p0182": {
+   "name": "Kaan Fırtına",
+   "number": 23,
+   "look": {
+    "skin": 2,
+    "hair": 2,
+    "hairColor": 2,
+    "beard": 2
+   }
+  },
+  "p0181": {
+   "name": "Polat Zorlu",
+   "number": 48,
+   "look": {
+    "skin": 0,
+    "hair": 5,
+    "hairColor": 4,
+    "beard": 0
+   }
+  },
+  "p0184": {
+   "name": "Mehmet Özbek",
+   "number": 3,
+   "look": {
+    "skin": 1,
+    "hair": 1,
+    "hairColor": 4,
+    "beard": 2
+   }
+  },
+  "p0186": {
+   "name": "Necip Hancı",
+   "number": 88,
+   "look": {
+    "skin": 2,
+    "hair": 3,
+    "hairColor": 4,
+    "beard": 0
+   }
+  },
+  "p0183": {
+   "name": "Selim Şahin",
+   "number": 94,
+   "look": {
+    "skin": 2,
+    "hair": 3,
+    "hairColor": 1,
+    "beard": 1
+   }
+  },
+  "p0187": {
+   "name": "Tuna Yörük",
+   "number": 20,
+   "look": {
+    "skin": 2,
+    "hair": 0,
+    "hairColor": 3,
+    "beard": 0
+   }
+  },
+  "p0185": {
+   "name": "Mustafa Narin",
+   "number": 5,
+   "look": {
+    "skin": 1,
+    "hair": 0,
+    "hairColor": 4,
+    "beard": 0
+   }
+  },
+  "p0401": {
+   "name": "Levent Dağlı",
+   "number": 28,
+   "look": {
+    "skin": 2,
+    "hair": 0,
+    "hairColor": 1,
+    "beard": 1
+   }
+  },
+  "p0192": {
+   "name": "Umut Baysal",
+   "number": 58,
+   "look": {
+    "skin": 3,
+    "hair": 5,
+    "hairColor": 2,
+    "beard": 1
+   }
+  },
+  "p0189": {
+   "name": "Rıza Ilgaz",
+   "number": 42,
+   "look": {
+    "skin": 1,
+    "hair": 2,
+    "hairColor": 4,
+    "beard": 1
+   }
+  },
+  "p0191": {
+   "name": "Zafer Demirkol",
+   "number": 10,
+   "look": {
+    "skin": 3,
+    "hair": 3,
+    "hairColor": 1,
+    "beard": 0
+   }
+  },
+  "p0195": {
+   "name": "Ufuk Demirkol",
+   "number": 55,
+   "look": {
+    "skin": 2,
+    "hair": 2,
+    "hairColor": 3,
+    "beard": 2
+   }
+  },
+  "p0402": {
+   "name": "Onur Ekinci",
+   "number": 14,
+   "look": {
+    "skin": 0,
+    "hair": 0,
+    "hairColor": 3,
+    "beard": 0
+   }
+  },
+  "p0403": {
+   "name": "Yiğit Yörük",
+   "number": 8,
+   "look": {
+    "skin": 0,
+    "hair": 3,
+    "hairColor": 1,
+    "beard": 2
+   }
+  },
+  "p0404": {
+   "name": "Çağan Baysal",
+   "number": 26,
+   "look": {
+    "skin": 2,
+    "hair": 2,
+    "hairColor": 1,
+    "beard": 0
+   }
+  },
+  "p0190": {
+   "name": "İlker Güneşli",
+   "number": 11,
+   "look": {
+    "skin": 1,
+    "hair": 2,
+    "hairColor": 4,
+    "beard": 0
+   }
+  },
+  "p0197": {
+   "name": "Mert Bozdağ",
+   "number": 17,
+   "look": {
+    "skin": 1,
+    "hair": 0,
+    "hairColor": 1,
+    "beard": 2
+   }
+  },
+  "p0193": {
+   "name": "Efe Poyraz",
+   "number": 7,
+   "look": {
+    "skin": 1,
+    "hair": 2,
+    "hairColor": 4,
+    "beard": 1
+   }
+  },
+  "p0198": {
+   "name": "Deniz Kırımlı",
+   "number": 12,
+   "look": {
+    "skin": 0,
+    "hair": 0,
+    "hairColor": 1,
+    "beard": 0
+   }
+  },
+  "p0199": {
+   "name": "Barış Hancı",
+   "number": 19,
+   "look": {
+    "skin": 0,
+    "hair": 0,
+    "hairColor": 0,
+    "beard": 1
+   }
+  },
+  "p0201": {
+   "name": "Yiğit Zorlu",
+   "number": 25,
+   "look": {
+    "skin": 0,
+    "hair": 0,
+    "hairColor": 3,
+    "beard": 0
+   }
+  },
+  "p0202": {
+   "name": "Ahmet Ilgaz",
+   "number": 35,
+   "look": {
+    "skin": 3,
+    "hair": 1,
+    "hairColor": 2,
+    "beard": 1
+   }
+  },
+  "p0203": {
+   "name": "Barış Dağlı",
+   "number": 21,
+   "look": {
+    "skin": 0,
+    "hair": 1,
+    "hairColor": 2,
+    "beard": 0
+   }
+  },
+  "p0205": {
+   "name": "Ahmet Durmaz",
+   "number": 2,
+   "look": {
+    "skin": 0,
+    "hair": 3,
+    "hairColor": 3,
+    "beard": 2
+   }
+  },
+  "p0206": {
+   "name": "Burak Altıparmak",
+   "number": 4,
+   "look": {
+    "skin": 2,
+    "hair": 2,
+    "hairColor": 3,
+    "beard": 2
+   }
+  },
+  "p0207": {
+   "name": "Efe Hancı",
+   "number": 23,
+   "look": {
+    "skin": 2,
+    "hair": 5,
+    "hairColor": 0,
+    "beard": 1
+   }
+  },
+  "p0204": {
+   "name": "Kerem Meriç",
+   "number": 14,
+   "look": {
+    "skin": 0,
+    "hair": 0,
+    "hairColor": 2,
+    "beard": 0
+   }
+  },
+  "p0208": {
+   "name": "Selim Canpolat",
+   "number": 5,
+   "look": {
+    "skin": 2,
+    "hair": 4,
+    "hairColor": 1,
+    "beard": 1
+   }
+  },
+  "p0210": {
+   "name": "Kaan Kaplan",
+   "number": 10,
+   "look": {
+    "skin": 1,
+    "hair": 1,
+    "hairColor": 0,
+    "beard": 0
+   }
+  },
+  "p0212": {
+   "name": "Arda Tekin",
+   "number": 3,
+   "look": {
+    "skin": 0,
+    "hair": 0,
+    "hairColor": 2,
+    "beard": 0
+   }
+  },
+  "p0213": {
+   "name": "Berk Savaş",
+   "number": 6,
+   "look": {
+    "skin": 2,
+    "hair": 4,
+    "hairColor": 4,
+    "beard": 2
+   }
+  },
+  "p0214": {
+   "name": "Barış Savaş",
+   "number": 7,
+   "look": {
+    "skin": 2,
+    "hair": 1,
+    "hairColor": 0,
+    "beard": 1
+   }
+  },
+  "p0374": {
+   "name": "Ufuk Okyay",
+   "number": 8,
+   "look": {
+    "skin": 2,
+    "hair": 3,
+    "hairColor": 4,
+    "beard": 0
+   }
+  },
+  "p0375": {
+   "name": "Furkan Ekinci",
+   "number": 61,
+   "look": {
+    "skin": 0,
+    "hair": 5,
+    "hairColor": 4,
+    "beard": 0
+   }
+  },
+  "p0405": {
+   "name": "Çağan Sarıkaya",
+   "number": 17,
+   "look": {
+    "skin": 2,
+    "hair": 3,
+    "hairColor": 3,
+    "beard": 1
+   }
+  },
+  "p0215": {
+   "name": "Tolga Sancak",
+   "number": 22,
+   "look": {
+    "skin": 0,
+    "hair": 0,
+    "hairColor": 4,
+    "beard": 1
+   }
+  },
+  "p0211": {
+   "name": "Deniz Hancı",
+   "number": 18,
+   "look": {
+    "skin": 2,
+    "hair": 5,
+    "hairColor": 0,
+    "beard": 1
+   }
+  },
+  "p0216": {
+   "name": "Efe Ormancı",
+   "number": 9,
+   "look": {
+    "skin": 3,
+    "hair": 4,
+    "hairColor": 3,
+    "beard": 0
+   }
+  },
+  "p0218": {
+   "name": "Deniz Ormancı",
+   "number": 28,
+   "look": {
+    "skin": 3,
+    "hair": 5,
+    "hairColor": 0,
+    "beard": 2
+   }
+  },
+  "p0217": {
+   "name": "Selim Yalçınkaya",
+   "number": 19,
+   "look": {
+    "skin": 0,
+    "hair": 1,
+    "hairColor": 2,
+    "beard": 1
+   }
+  },
+  "p0261": {
+   "name": "Burak Kaplan",
+   "number": 70,
+   "look": {
+    "skin": 2,
+    "hair": 2,
+    "hairColor": 1,
+    "beard": 1
+   }
+  },
+  "p0262": {
+   "name": "Gökhan Ekinci",
+   "number": 23,
+   "look": {
+    "skin": 3,
+    "hair": 1,
+    "hairColor": 4,
+    "beard": 1
+   }
+  },
+  "p0266": {
+   "name": "Doruk Şahin",
+   "number": 90,
+   "look": {
+    "skin": 3,
+    "hair": 0,
+    "hairColor": 3,
+    "beard": 1
+   }
+  },
+  "p0265": {
+   "name": "Tuna Altıparmak",
+   "number": 13,
+   "look": {
+    "skin": 0,
+    "hair": 3,
+    "hairColor": 2,
+    "beard": 2
+   }
+  },
+  "p0264": {
+   "name": "Necip Akarsu",
+   "number": 2,
+   "look": {
+    "skin": 1,
+    "hair": 3,
+    "hairColor": 0,
+    "beard": 0
+   }
+  },
+  "p0263": {
+   "name": "Oğuz Savaş",
+   "number": 6,
+   "look": {
+    "skin": 3,
+    "hair": 4,
+    "hairColor": 0,
+    "beard": 0
+   }
+  },
+  "p0267": {
+   "name": "Ufuk Ilgaz",
+   "number": 11,
+   "look": {
+    "skin": 3,
+    "hair": 2,
+    "hairColor": 0,
+    "beard": 2
+   }
+  },
+  "p0406": {
+   "name": "Ahmet Coşkun",
+   "number": 53,
+   "look": {
+    "skin": 3,
+    "hair": 1,
+    "hairColor": 4,
+    "beard": 0
+   }
+  },
+  "p0273": {
+   "name": "Ahmet Canpolat",
+   "number": 83,
+   "look": {
+    "skin": 2,
+    "hair": 3,
+    "hairColor": 4,
+    "beard": 0
+   }
+  },
+  "p0269": {
+   "name": "Doruk Sancak",
+   "number": 10,
+   "look": {
+    "skin": 2,
+    "hair": 3,
+    "hairColor": 1,
+    "beard": 1
+   }
+  },
+  "p0274": {
+   "name": "Furkan Kaplan",
+   "number": 42,
+   "look": {
+    "skin": 3,
+    "hair": 5,
+    "hairColor": 1,
+    "beard": 1
+   }
+  },
+  "p0376": {
+   "name": "Onur Göktürk",
+   "number": 19,
+   "look": {
+    "skin": 0,
+    "hair": 1,
+    "hairColor": 1,
+    "beard": 0
+   }
+  },
+  "p0271": {
+   "name": "Onur Zorlu",
+   "number": 35,
+   "look": {
+    "skin": 2,
+    "hair": 1,
+    "hairColor": 2,
+    "beard": 2
+   }
+  },
+  "p0275": {
+   "name": "Onur Savaş",
+   "number": 48,
+   "look": {
+    "skin": 1,
+    "hair": 5,
+    "hairColor": 3,
+    "beard": 2
+   }
+  },
+  "p0407": {
+   "name": "Ozan Demirkol",
+   "number": 5,
+   "look": {
+    "skin": 1,
+    "hair": 3,
+    "hairColor": 0,
+    "beard": 1
+   }
+  },
+  "p0272": {
+   "name": "Ozan Pehlivan",
+   "number": 7,
+   "look": {
+    "skin": 0,
+    "hair": 5,
+    "hairColor": 4,
+    "beard": 1
+   }
+  },
+  "p0276": {
+   "name": "Yiğit Tandoğan",
+   "number": 20,
+   "look": {
+    "skin": 2,
+    "hair": 2,
+    "hairColor": 0,
+    "beard": 2
+   }
+  },
+  "p0270": {
+   "name": "Eren Poyraz",
+   "number": 14,
+   "look": {
+    "skin": 1,
+    "hair": 5,
+    "hairColor": 4,
+    "beard": 0
+   }
+  },
+  "p0277": {
+   "name": "Selim Akıncı",
+   "number": 9,
+   "look": {
+    "skin": 3,
+    "hair": 5,
+    "hairColor": 2,
+    "beard": 0
+   }
+  },
+  "p0278": {
+   "name": "Gökhan Coşkun",
+   "number": 12,
+   "look": {
+    "skin": 2,
+    "hair": 1,
+    "hairColor": 1,
+    "beard": 0
+   }
+  },
+  "p0241": {
+   "name": "Cem Durmaz",
+   "number": 83,
+   "look": {
+    "skin": 1,
+    "hair": 5,
+    "hairColor": 4,
+    "beard": 0
+   }
+  },
+  "p0242": {
+   "name": "Tuna Erdoğmuş",
+   "number": 23,
+   "look": {
+    "skin": 2,
+    "hair": 1,
+    "hairColor": 0,
+    "beard": 0
+   }
+  },
+  "p0243": {
+   "name": "Furkan Yörük",
+   "number": 6,
+   "look": {
+    "skin": 3,
+    "hair": 5,
+    "hairColor": 1,
+    "beard": 2
+   }
+  },
+  "p0244": {
+   "name": "Doruk Güneşli",
+   "number": 2,
+   "look": {
+    "skin": 2,
+    "hair": 2,
+    "hairColor": 1,
+    "beard": 2
+   }
+  },
+  "p0248": {
+   "name": "Rıza Ersoy",
+   "number": 4,
+   "look": {
+    "skin": 0,
+    "hair": 3,
+    "hairColor": 0,
+    "beard": 2
+   }
+  },
+  "p0246": {
+   "name": "Yusuf Tandoğan",
+   "number": 5,
+   "look": {
+    "skin": 3,
+    "hair": 1,
+    "hairColor": 3,
+    "beard": 0
+   }
+  },
+  "p0247": {
+   "name": "Ozan Sancak",
+   "number": 22,
+   "look": {
+    "skin": 2,
+    "hair": 4,
+    "hairColor": 0,
+    "beard": 1
+   }
+  },
+  "p0245": {
+   "name": "Levent Gürbüz",
+   "number": 21,
+   "look": {
+    "skin": 0,
+    "hair": 0,
+    "hairColor": 1,
+    "beard": 2
+   }
+  },
+  "p0249": {
+   "name": "Efe Bozdağ",
+   "number": 10,
+   "look": {
+    "skin": 0,
+    "hair": 2,
+    "hairColor": 0,
+    "beard": 0
+   }
+  },
+  "p0255": {
+   "name": "Burak Karaca",
+   "number": 8,
+   "look": {
+    "skin": 3,
+    "hair": 0,
+    "hairColor": 0,
+    "beard": 0
+   }
+  },
+  "p0250": {
+   "name": "Onur Gürbüz",
+   "number": 14,
+   "look": {
+    "skin": 2,
+    "hair": 0,
+    "hairColor": 3,
+    "beard": 0
+   }
+  },
+  "p0253": {
+   "name": "İlker Fırtına",
+   "number": 20,
+   "look": {
+    "skin": 0,
+    "hair": 5,
+    "hairColor": 1,
+    "beard": 2
+   }
+  },
+  "p0254": {
+   "name": "Oğuz Sarıkaya",
+   "number": 75,
+   "look": {
+    "skin": 3,
+    "hair": 5,
+    "hairColor": 2,
+    "beard": 1
+   }
+  },
+  "p0373": {
+   "name": "Burak Gürbüz",
+   "number": 27,
+   "look": {
+    "skin": 3,
+    "hair": 1,
+    "hairColor": 3,
+    "beard": 2
+   }
+  },
+  "p0408": {
+   "name": "Mert Baysal",
+   "number": 18,
+   "look": {
+    "skin": 3,
+    "hair": 0,
+    "hairColor": 2,
+    "beard": 2
+   }
+  },
+  "p0251": {
+   "name": "Mehmet Kırımlı",
+   "number": 11,
+   "look": {
+    "skin": 3,
+    "hair": 1,
+    "hairColor": 2,
+    "beard": 2
+   }
+  },
+  "p0259": {
+   "name": "Onur Yalçınkaya",
+   "number": 26,
+   "look": {
+    "skin": 2,
+    "hair": 2,
+    "hairColor": 2,
+    "beard": 0
+   }
+  },
+  "p0256": {
+   "name": "Tuna Ilgaz",
+   "number": 7,
+   "look": {
+    "skin": 3,
+    "hair": 3,
+    "hairColor": 1,
+    "beard": 0
+   }
+  },
+  "p0258": {
+   "name": "Polat Ekinci",
+   "number": 9,
+   "look": {
+    "skin": 1,
+    "hair": 3,
+    "hairColor": 1,
+    "beard": 2
+   }
+  },
+  "p0257": {
+   "name": "Taylan Şahin",
+   "number": 97,
+   "look": {
+    "skin": 2,
+    "hair": 5,
+    "hairColor": 1,
+    "beard": 1
+   }
+  },
+  "p0322": {
+   "name": "Deniz Pehlivan",
+   "number": 31,
+   "look": {
+    "skin": 3,
+    "hair": 1,
+    "hairColor": 2,
+    "beard": 2
+   }
+  },
+  "p0321": {
+   "name": "Rıza Karaca",
+   "number": 1,
+   "look": {
+    "skin": 3,
+    "hair": 2,
+    "hairColor": 3,
+    "beard": 1
+   }
+  },
+  "p0409": {
+   "name": "Furkan Vardar",
+   "number": 3,
+   "look": {
+    "skin": 2,
+    "hair": 4,
+    "hairColor": 0,
+    "beard": 1
+   }
+  },
+  "p0327": {
+   "name": "Tolga Altıparmak",
+   "number": 18,
+   "look": {
+    "skin": 1,
+    "hair": 0,
+    "hairColor": 4,
+    "beard": 1
+   }
+  },
+  "p0324": {
+   "name": "Polat Poyraz",
+   "number": 4,
+   "look": {
+    "skin": 2,
+    "hair": 0,
+    "hairColor": 3,
+    "beard": 1
+   }
+  },
+  "p0410": {
+   "name": "Emre Ekinci",
+   "number": 25,
+   "look": {
+    "skin": 0,
+    "hair": 2,
+    "hairColor": 0,
+    "beard": 0
+   }
+  },
+  "p0326": {
+   "name": "Mert Vardar",
+   "number": 22,
+   "look": {
+    "skin": 0,
+    "hair": 3,
+    "hairColor": 1,
+    "beard": 0
+   }
+  },
+  "p0329": {
+   "name": "Hakan Ersoy",
+   "number": 42,
+   "look": {
+    "skin": 1,
+    "hair": 2,
+    "hairColor": 4,
+    "beard": 0
+   }
+  },
+  "p0340": {
+   "name": "Çağan Tekin",
+   "number": 6,
+   "look": {
+    "skin": 2,
+    "hair": 4,
+    "hairColor": 1,
+    "beard": 2
+   }
+  },
+  "p0332": {
+   "name": "Zafer Sarıkaya",
+   "number": 77,
+   "look": {
+    "skin": 3,
+    "hair": 2,
+    "hairColor": 2,
+    "beard": 0
+   }
+  },
+  "p0328": {
+   "name": "Berk Tekin",
+   "number": 2,
+   "look": {
+    "skin": 0,
+    "hair": 5,
+    "hairColor": 1,
+    "beard": 2
+   }
+  },
+  "p0333": {
+   "name": "Ufuk Fırtına",
+   "number": 8,
+   "look": {
+    "skin": 0,
+    "hair": 5,
+    "hairColor": 2,
+    "beard": 0
+   }
+  },
+  "p0335": {
+   "name": "Cem Yalçınkaya",
+   "number": 21,
+   "look": {
+    "skin": 2,
+    "hair": 0,
+    "hairColor": 0,
+    "beard": 2
+   }
+  },
+  "p0325": {
+   "name": "Can Toprak",
+   "number": 15,
+   "look": {
+    "skin": 0,
+    "hair": 5,
+    "hairColor": 3,
+    "beard": 0
+   }
+  },
+  "p0411": {
+   "name": "Ufuk Toprak",
+   "number": 23,
+   "look": {
+    "skin": 3,
+    "hair": 3,
+    "hairColor": 0,
+    "beard": 1
+   }
+  },
+  "p0331": {
+   "name": "Kaan Ekinci",
+   "number": 9,
+   "look": {
+    "skin": 2,
+    "hair": 5,
+    "hairColor": 0,
+    "beard": 2
+   }
+  },
+  "p0338": {
+   "name": "Kerem Okyay",
+   "number": 90,
+   "look": {
+    "skin": 0,
+    "hair": 4,
+    "hairColor": 1,
+    "beard": 1
+   }
+  },
+  "p0336": {
+   "name": "Ahmet Yalçınkaya",
+   "number": 19,
+   "look": {
+    "skin": 0,
+    "hair": 0,
+    "hairColor": 0,
+    "beard": 0
+   }
+  },
+  "p0334": {
+   "name": "Deniz Erdoğmuş",
+   "number": 99,
+   "look": {
+    "skin": 3,
+    "hair": 4,
+    "hairColor": 2,
+    "beard": 0
+   }
+  },
+  "p0339": {
+   "name": "Polat Toprak",
+   "number": 20,
+   "look": {
+    "skin": 0,
+    "hair": 4,
+    "hairColor": 3,
+    "beard": 1
+   }
+  },
+  "p0341": {
+   "name": "Cem Gürbüz",
+   "number": 31,
+   "look": {
+    "skin": 1,
+    "hair": 2,
+    "hairColor": 2,
+    "beard": 1
+   }
+  },
+  "p0342": {
+   "name": "Levent Tekin",
+   "number": 1,
+   "look": {
+    "skin": 2,
+    "hair": 5,
+    "hairColor": 0,
+    "beard": 0
+   }
+  },
+  "p0346": {
+   "name": "Levent Zorlu",
+   "number": 7,
+   "look": {
+    "skin": 0,
+    "hair": 5,
+    "hairColor": 1,
+    "beard": 0
+   }
+  },
+  "p0345": {
+   "name": "Oğuz Canpolat",
+   "number": 21,
+   "look": {
+    "skin": 2,
+    "hair": 5,
+    "hairColor": 1,
+    "beard": 0
+   }
+  },
+  "p0343": {
+   "name": "Taylan Kırımlı",
+   "number": 33,
+   "look": {
+    "skin": 3,
+    "hair": 1,
+    "hairColor": 0,
+    "beard": 2
+   }
+  },
+  "p0344": {
+   "name": "Mehmet Canpolat",
+   "number": 5,
+   "look": {
+    "skin": 3,
+    "hair": 4,
+    "hairColor": 2,
+    "beard": 0
+   }
+  },
+  "p0347": {
+   "name": "Mert Meriç",
+   "number": 4,
+   "look": {
+    "skin": 3,
+    "hair": 0,
+    "hairColor": 4,
+    "beard": 1
+   }
+  },
+  "p0412": {
+   "name": "Doruk Demirkol",
+   "number": 27,
+   "look": {
+    "skin": 3,
+    "hair": 3,
+    "hairColor": 2,
+    "beard": 2
+   }
+  },
+  "p0350": {
+   "name": "Cem Zorlu",
+   "number": 15,
+   "look": {
+    "skin": 1,
+    "hair": 4,
+    "hairColor": 3,
+    "beard": 1
+   }
+  },
+  "p0351": {
+   "name": "Burak Şahin",
+   "number": 8,
+   "look": {
+    "skin": 0,
+    "hair": 5,
+    "hairColor": 2,
+    "beard": 0
+   }
+  },
+  "p0349": {
+   "name": "Deniz Gürbüz",
+   "number": 10,
+   "look": {
+    "skin": 3,
+    "hair": 1,
+    "hairColor": 0,
+    "beard": 2
+   }
+  },
+  "p0360": {
+   "name": "Volkan Ekinci",
+   "number": 88,
+   "look": {
+    "skin": 2,
+    "hair": 5,
+    "hairColor": 2,
+    "beard": 0
+   }
+  },
+  "p0355": {
+   "name": "Polat Altıparmak",
+   "number": 18,
+   "look": {
+    "skin": 2,
+    "hair": 1,
+    "hairColor": 2,
+    "beard": 2
+   }
+  },
+  "p0378": {
+   "name": "Mustafa Ersoy",
+   "number": 28,
+   "look": {
+    "skin": 1,
+    "hair": 0,
+    "hairColor": 4,
+    "beard": 1
+   }
+  },
+  "p0358": {
+   "name": "Ahmet Karaca",
+   "number": 56,
+   "look": {
+    "skin": 3,
+    "hair": 3,
+    "hairColor": 4,
+    "beard": 2
+   }
+  },
+  "p0356": {
+   "name": "Burak Dağlı",
+   "number": 29,
+   "look": {
+    "skin": 0,
+    "hair": 2,
+    "hairColor": 0,
+    "beard": 1
+   }
+  },
+  "p0354": {
+   "name": "Kerem Vardar",
+   "number": 98,
+   "look": {
+    "skin": 2,
+    "hair": 2,
+    "hairColor": 3,
+    "beard": 2
+   }
+  },
+  "p0357": {
+   "name": "Kaan Yaman",
+   "number": 9,
+   "look": {
+    "skin": 0,
+    "hair": 2,
+    "hairColor": 1,
+    "beard": 1
+   }
+  },
+  "p0353": {
+   "name": "Serkan Narin",
+   "number": 77,
+   "look": {
+    "skin": 2,
+    "hair": 3,
+    "hairColor": 2,
+    "beard": 2
+   }
+  },
+  "p0413": {
+   "name": "Efe Pehlivan",
+   "number": 70,
+   "look": {
+    "skin": 3,
+    "hair": 0,
+    "hairColor": 4,
+    "beard": 1
+   }
+  },
+  "p0008": {
+   "name": "Oğuz Bozdağ",
+   "number": 31,
+   "look": {
+    "skin": 0,
+    "hair": 0,
+    "hairColor": 2,
+    "beard": 0
+   }
+  },
+  "p0065": {
+   "name": "Berk Yaman",
+   "number": 9,
+   "look": {
+    "skin": 0,
+    "hair": 5,
+    "hairColor": 3,
+    "beard": 2
+   }
+  },
+  "p0075": {
+   "name": "Emre Fırtına",
+   "number": 2,
+   "look": {
+    "skin": 0,
+    "hair": 5,
+    "hairColor": 0,
+    "beard": 2
+   }
+  },
+  "p0046": {
+   "name": "Umut Şahin",
+   "number": 14,
+   "look": {
+    "skin": 3,
+    "hair": 3,
+    "hairColor": 3,
+    "beard": 1
+   }
+  },
+  "p0054": {
+   "name": "Hakan Gürbüz",
+   "number": 18,
+   "look": {
+    "skin": 2,
+    "hair": 5,
+    "hairColor": 0,
+    "beard": 2
+   }
+  },
+  "p0022": {
+   "name": "Umut Gürbüz",
+   "number": 13,
+   "look": {
+    "skin": 1,
+    "hair": 5,
+    "hairColor": 3,
+    "beard": 2
+   }
+  },
+  "p0026": {
+   "name": "Can Ekinci",
+   "number": 15,
+   "look": {
+    "skin": 3,
+    "hair": 2,
+    "hairColor": 1,
+    "beard": 2
+   }
+  },
+  "p0037": {
+   "name": "Oğuz Şahin",
+   "number": 16,
+   "look": {
+    "skin": 0,
+    "hair": 4,
+    "hairColor": 4,
+    "beard": 0
+   }
+  },
+  "p0094": {
+   "name": "Oğuz Ulusoy",
+   "number": 11,
+   "look": {
+    "skin": 1,
+    "hair": 5,
+    "hairColor": 0,
+    "beard": 1
+   }
+  },
+  "p0107": {
+   "name": "Necip Karaca",
+   "number": 31,
+   "look": {
+    "skin": 2,
+    "hair": 2,
+    "hairColor": 3,
+    "beard": 1
+   }
+  },
+  "p0108": {
+   "name": "Efe Uçar",
+   "number": 12,
+   "look": {
+    "skin": 3,
+    "hair": 0,
+    "hairColor": 3,
+    "beard": 1
+   }
+  },
+  "p0113": {
+   "name": "Kerem Sarıkaya",
+   "number": 10,
+   "look": {
+    "skin": 3,
+    "hair": 1,
+    "hairColor": 3,
+    "beard": 2
+   }
+  },
+  "p0142": {
+   "name": "Kerem Göktürk",
+   "number": 30,
+   "look": {
+    "skin": 2,
+    "hair": 1,
+    "hairColor": 1,
+    "beard": 1
+   }
+  },
+  "p0369": {
+   "name": "Volkan Fırtına",
+   "number": 20,
+   "look": {
+    "skin": 3,
+    "hair": 5,
+    "hairColor": 2,
+    "beard": 2
+   }
+  },
+  "p0158": {
+   "name": "Doruk Ormancı",
+   "number": 13,
+   "look": {
+    "skin": 2,
+    "hair": 2,
+    "hairColor": 3,
+    "beard": 2
+   }
+  },
+  "p0163": {
+   "name": "Zafer Fırtına",
+   "number": 13,
+   "look": {
+    "skin": 1,
+    "hair": 4,
+    "hairColor": 4,
+    "beard": 0
+   }
+  },
+  "p0172": {
+   "name": "Berk Ilgaz",
+   "number": 10,
+   "look": {
+    "skin": 2,
+    "hair": 1,
+    "hairColor": 3,
+    "beard": 1
+   }
+  },
+  "p0173": {
+   "name": "Gökhan Kırımlı",
+   "number": 11,
+   "look": {
+    "skin": 2,
+    "hair": 2,
+    "hairColor": 1,
+    "beard": 1
+   }
+  },
+  "p0131": {
+   "name": "Serkan Kaplan",
+   "number": 6,
+   "look": {
+    "skin": 1,
+    "hair": 2,
+    "hairColor": 3,
+    "beard": 0
+   }
+  },
+  "p0135": {
+   "name": "Polat Ilgaz",
+   "number": 30,
+   "look": {
+    "skin": 2,
+    "hair": 0,
+    "hairColor": 0,
+    "beard": 2
+   }
+  },
+  "p0236": {
+   "name": "Polat Meriç",
+   "number": 14,
+   "look": {
+    "skin": 2,
+    "hair": 1,
+    "hairColor": 4,
+    "beard": 0
+   }
+  },
+  "p0188": {
+   "name": "Burak Çakmak",
+   "number": 15,
+   "look": {
+    "skin": 2,
+    "hair": 4,
+    "hairColor": 4,
+    "beard": 0
+   }
+  },
+  "p0194": {
+   "name": "Tolga Narin",
+   "number": 16,
+   "look": {
+    "skin": 0,
+    "hair": 5,
+    "hairColor": 2,
+    "beard": 1
+   }
+  },
+  "p0196": {
+   "name": "Tolga Okyay",
+   "number": 7,
+   "look": {
+    "skin": 0,
+    "hair": 4,
+    "hairColor": 4,
+    "beard": 1
+   }
+  },
+  "p0200": {
+   "name": "Can Fırtına",
+   "number": 18,
+   "look": {
+    "skin": 3,
+    "hair": 5,
+    "hairColor": 2,
+    "beard": 0
+   }
+  },
+  "p0299": {
+   "name": "Rıza Lodos",
+   "number": 2,
+   "look": {
+    "skin": 2,
+    "hair": 2,
+    "hairColor": 4,
+    "beard": 2
+   }
+  },
+  "p0252": {
+   "name": "Selim Dağlı",
+   "number": 4,
+   "look": {
+    "skin": 2,
+    "hair": 2,
+    "hairColor": 2,
+    "beard": 2
+   }
+  },
+  "p0209": {
+   "name": "Kerem Coşkun",
+   "number": 24,
+   "look": {
+    "skin": 2,
+    "hair": 3,
+    "hairColor": 1,
+    "beard": 2
+   }
+  },
+  "p0268": {
+   "name": "Gökhan Sancak",
+   "number": 4,
+   "look": {
+    "skin": 2,
+    "hair": 4,
+    "hairColor": 4,
+    "beard": 2
+   }
+  },
+  "p0377": {
+   "name": "Ahmet Ormancı",
+   "number": 17,
+   "look": {
+    "skin": 1,
+    "hair": 3,
+    "hairColor": 3,
+    "beard": 1
+   }
+  },
+  "p0308": {
+   "name": "Can Meriç",
+   "number": 3,
+   "look": {
+    "skin": 3,
+    "hair": 3,
+    "hairColor": 4,
+    "beard": 1
+   }
+  },
+  "p0319": {
+   "name": "Yiğit Uçar",
+   "number": 6,
+   "look": {
+    "skin": 3,
+    "hair": 5,
+    "hairColor": 4,
+    "beard": 1
+   }
+  },
+  "p0317": {
+   "name": "Arda Uçar",
+   "number": 19,
+   "look": {
+    "skin": 0,
+    "hair": 2,
+    "hairColor": 0,
+    "beard": 1
+   }
+  },
+  "p0323": {
+   "name": "Deniz Bulut",
+   "number": 23,
+   "look": {
+    "skin": 0,
+    "hair": 3,
+    "hairColor": 3,
+    "beard": 1
+   }
+  },
+  "p0337": {
+   "name": "Cem Vardar",
+   "number": 25,
+   "look": {
+    "skin": 3,
+    "hair": 2,
+    "hairColor": 1,
+    "beard": 2
+   }
+  },
+  "p0330": {
+   "name": "Barış Toprak",
+   "number": 15,
+   "look": {
+    "skin": 0,
+    "hair": 4,
+    "hairColor": 0,
+    "beard": 1
+   }
+  },
+  "p0348": {
+   "name": "Oğuz Meriç",
+   "number": 2,
+   "look": {
+    "skin": 1,
+    "hair": 4,
+    "hairColor": 4,
+    "beard": 0
+   }
+  },
+  "p0379": {
+   "name": "Deniz Lodos",
+   "number": 15,
+   "look": {
+    "skin": 1,
+    "hair": 5,
+    "hairColor": 2,
+    "beard": 1
+   }
+  },
+  "p0352": {
+   "name": "Volkan Vardar",
+   "number": 16,
+   "look": {
+    "skin": 3,
+    "hair": 3,
+    "hairColor": 0,
+    "beard": 2
+   }
+  }
+ }
+}

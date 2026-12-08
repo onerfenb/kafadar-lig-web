@@ -1,0 +1,2 @@
+Futbolcu portreleri buraya konur. Dosya adı kart kimliğidir: p0001.png ya da p0001.webp
+Ayrıntı: docs/portre-rehberi.md

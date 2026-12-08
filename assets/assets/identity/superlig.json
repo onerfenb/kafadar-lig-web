@@ -1,0 +1,4106 @@
+{
+ "id": "superlig",
+ "label": "Süper Lig",
+ "clubs": {
+  "c01": {
+   "name": "Pera Güneşi",
+   "short": "PER",
+   "primary": "#A90432",
+   "secondary": "#FDB912"
+  },
+  "c03": {
+   "name": "Akaretler Karaları",
+   "short": "AKA",
+   "primary": "#111111",
+   "secondary": "#FFFFFF"
+  },
+  "c02": {
+   "name": "Kadıköy Fenerleri",
+   "short": "KAD",
+   "primary": "#002D72",
+   "secondary": "#FFED00"
+  },
+  "c04": {
+   "name": "Trabzon Hamsileri",
+   "short": "TRA",
+   "primary": "#7A1E3A",
+   "secondary": "#6CB4EE"
+  },
+  "c06": {
+   "name": "Başak Turnaları",
+   "short": "BŞK",
+   "primary": "#F26522",
+   "secondary": "#1B2440"
+  },
+  "c07": {
+   "name": "İzmir Körfez Yelkenleri",
+   "short": "İZM",
+   "primary": "#F2C500",
+   "secondary": "#C8102E"
+  },
+  "c08": {
+   "name": "Çorum Leblebileri",
+   "short": "ÇOR",
+   "primary": "#C8102E",
+   "secondary": "#111111"
+  },
+  "c16": {
+   "name": "Samsun Yıldızları",
+   "short": "SAM",
+   "primary": "#C8102E",
+   "secondary": "#FFFFFF"
+  },
+  "c12": {
+   "name": "Rize Çay Bahçesi",
+   "short": "RİZ",
+   "primary": "#1B7F3B",
+   "secondary": "#1E5AA8"
+  },
+  "c09": {
+   "name": "Tersane Çapaları",
+   "short": "TRS",
+   "primary": "#0A3A7A",
+   "secondary": "#FFFFFF"
+  },
+  "c15": {
+   "name": "Konya Semazenleri",
+   "short": "KON",
+   "primary": "#1B7F3B",
+   "secondary": "#FFFFFF"
+  },
+  "c05": {
+   "name": "Diyarbakır Surları",
+   "short": "DİY",
+   "primary": "#D21F3C",
+   "secondary": "#1E9E4A"
+  },
+  "c10": {
+   "name": "Alanya Portakalları",
+   "short": "ALA",
+   "primary": "#F58220",
+   "secondary": "#0B8A3D"
+  },
+  "c11": {
+   "name": "Antep Fıstıkları",
+   "short": "ANT",
+   "primary": "#C8102E",
+   "secondary": "#111111"
+  },
+  "c14": {
+   "name": "Ankara Gelincikleri",
+   "short": "ANK",
+   "primary": "#C8102E",
+   "secondary": "#111111"
+  },
+  "c13": {
+   "name": "İzmit Pişmaniyeleri",
+   "short": "İZT",
+   "primary": "#1B7F3B",
+   "secondary": "#111111"
+  },
+  "c17": {
+   "name": "Erzurum Kar Taneleri",
+   "short": "ERZ",
+   "primary": "#1E5AA8",
+   "secondary": "#FFFFFF"
+  },
+  "c18": {
+   "name": "Haliç Leylekleri",
+   "short": "HLÇ",
+   "primary": "#5B2A86",
+   "secondary": "#FFD100"
+  }
+ },
+ "players": {
+  "p0001": {
+   "name": "Uğurcan Çakır",
+   "number": 1,
+   "look": {
+    "skin": 3,
+    "hair": 4,
+    "hairColor": 4,
+    "beard": 0
+   }
+  },
+  "p0002": {
+   "name": "Jankat Yılmaz",
+   "number": 24,
+   "look": {
+    "skin": 0,
+    "hair": 1,
+    "hairColor": 0,
+    "beard": 2
+   }
+  },
+  "p0007": {
+   "name": "Wilfried Singo",
+   "number": 90,
+   "look": {
+    "skin": 0,
+    "hair": 0,
+    "hairColor": 4,
+    "beard": 2
+   }
+  },
+  "p0380": {
+   "name": "Chadaille Bitshiabu",
+   "number": 3,
+   "look": {
+    "skin": 1,
+    "hair": 1,
+    "hairColor": 3,
+    "beard": 0
+   }
+  },
+  "p0003": {
+   "name": "Davinson Sanchez",
+   "number": 6,
+   "look": {
+    "skin": 1,
+    "hair": 1,
+    "hairColor": 0,
+    "beard": 0
+   }
+  },
+  "p0005": {
+   "name": "Roland Sallai",
+   "number": 7,
+   "look": {
+    "skin": 1,
+    "hair": 5,
+    "hairColor": 4,
+    "beard": 2
+   }
+  },
+  "p0006": {
+   "name": "Ismail Jakobs",
+   "number": 4,
+   "look": {
+    "skin": 2,
+    "hair": 2,
+    "hairColor": 1,
+    "beard": 0
+   }
+  },
+  "p0004": {
+   "name": "Abdülkerim Bardakçı",
+   "number": 42,
+   "look": {
+    "skin": 0,
+    "hair": 2,
+    "hairColor": 4,
+    "beard": 0
+   }
+  },
+  "p0019": {
+   "name": "Aleksey Batrakov",
+   "number": 83,
+   "look": {
+    "skin": 1,
+    "hair": 0,
+    "hairColor": 2,
+    "beard": 2
+   }
+  },
+  "p0010": {
+   "name": "Gabriel Sara",
+   "number": 8,
+   "look": {
+    "skin": 3,
+    "hair": 4,
+    "hairColor": 1,
+    "beard": 2
+   }
+  },
+  "p0014": {
+   "name": "Ugochukwu",
+   "number": 18,
+   "look": {
+    "skin": 0,
+    "hair": 0,
+    "hairColor": 1,
+    "beard": 1
+   }
+  },
+  "p0011": {
+   "name": "Lucas Torreira",
+   "number": 34,
+   "look": {
+    "skin": 2,
+    "hair": 1,
+    "hairColor": 1,
+    "beard": 0
+   }
+  },
+  "p0361": {
+   "name": "Renato Nhaga",
+   "number": 74,
+   "look": {
+    "skin": 2,
+    "hair": 2,
+    "hairColor": 0,
+    "beard": 1
+   }
+  },
+  "p0013": {
+   "name": "Mario Lemina",
+   "number": 99,
+   "look": {
+    "skin": 1,
+    "hair": 0,
+    "hairColor": 2,
+    "beard": 1
+   }
+  },
+  "p0015": {
+   "name": "İlkay Gündoğan ",
+   "number": 20,
+   "look": {
+    "skin": 2,
+    "hair": 4,
+    "hairColor": 1,
+    "beard": 1
+   }
+  },
+  "p0016": {
+   "name": "Victor Osimhen",
+   "number": 45,
+   "look": {
+    "skin": 3,
+    "hair": 3,
+    "hairColor": 0,
+    "beard": 0
+   }
+  },
+  "p0018": {
+   "name": "Rafael Leao",
+   "number": 27,
+   "look": {
+    "skin": 1,
+    "hair": 1,
+    "hairColor": 1,
+    "beard": 0
+   }
+  },
+  "p0009": {
+   "name": "Barış Alper Yılmaz",
+   "number": 53,
+   "look": {
+    "skin": 1,
+    "hair": 2,
+    "hairColor": 1,
+    "beard": 0
+   }
+  },
+  "p0020": {
+   "name": "Yunus Akgün",
+   "number": 11,
+   "look": {
+    "skin": 1,
+    "hair": 2,
+    "hairColor": 1,
+    "beard": 0
+   }
+  },
+  "p0012": {
+   "name": "Leroy Sane",
+   "number": 10,
+   "look": {
+    "skin": 1,
+    "hair": 0,
+    "hairColor": 0,
+    "beard": 1
+   }
+  },
+  "p0041": {
+   "name": "Alexander Nübel",
+   "number": 1,
+   "look": {
+    "skin": 0,
+    "hair": 3,
+    "hairColor": 2,
+    "beard": 1
+   }
+  },
+  "p0042": {
+   "name": "Doğan Alemdar",
+   "number": 80,
+   "look": {
+    "skin": 2,
+    "hair": 5,
+    "hairColor": 0,
+    "beard": 2
+   }
+  },
+  "p0044": {
+   "name": "Emmanuel Agbadou",
+   "number": 12,
+   "look": {
+    "skin": 0,
+    "hair": 1,
+    "hairColor": 3,
+    "beard": 0
+   }
+  },
+  "p0048": {
+   "name": "Kassoum Ouattara",
+   "number": 11,
+   "look": {
+    "skin": 0,
+    "hair": 0,
+    "hairColor": 4,
+    "beard": 0
+   }
+  },
+  "p0045": {
+   "name": "Emirhan Topçu",
+   "number": 53,
+   "look": {
+    "skin": 2,
+    "hair": 1,
+    "hairColor": 1,
+    "beard": 1
+   }
+  },
+  "p0047": {
+   "name": "Tiago Djalo",
+   "number": 35,
+   "look": {
+    "skin": 1,
+    "hair": 1,
+    "hairColor": 3,
+    "beard": 1
+   }
+  },
+  "p0381": {
+   "name": "Ümit Akdağ",
+   "number": 50,
+   "look": {
+    "skin": 3,
+    "hair": 1,
+    "hairColor": 3,
+    "beard": 1
+   }
+  },
+  "p0043": {
+   "name": "Amir Murillo",
+   "number": 62,
+   "look": {
+    "skin": 2,
+    "hair": 4,
+    "hairColor": 1,
+    "beard": 0
+   }
+  },
+  "p0060": {
+   "name": "Orkun Kökçü",
+   "number": 10,
+   "look": {
+    "skin": 0,
+    "hair": 4,
+    "hairColor": 3,
+    "beard": 2
+   }
+  },
+  "p0055": {
+   "name": "Fabio Miretti",
+   "number": 21,
+   "look": {
+    "skin": 2,
+    "hair": 2,
+    "hairColor": 2,
+    "beard": 2
+   }
+  },
+  "p0050": {
+   "name": "Junior Olaitan",
+   "number": 15,
+   "look": {
+    "skin": 2,
+    "hair": 3,
+    "hairColor": 1,
+    "beard": 0
+   }
+  },
+  "p0053": {
+   "name": "Salih Özcan",
+   "number": 6,
+   "look": {
+    "skin": 0,
+    "hair": 2,
+    "hairColor": 2,
+    "beard": 2
+   }
+  },
+  "p0364": {
+   "name": "Wilfred Ndidi",
+   "number": 4,
+   "look": {
+    "skin": 2,
+    "hair": 4,
+    "hairColor": 1,
+    "beard": 1
+   }
+  },
+  "p0365": {
+   "name": "Kartal Yılmaz",
+   "number": 8,
+   "look": {
+    "skin": 1,
+    "hair": 5,
+    "hairColor": 0,
+    "beard": 0
+   }
+  },
+  "p0056": {
+   "name": "Dusan Vlahovic",
+   "number": 28,
+   "look": {
+    "skin": 0,
+    "hair": 3,
+    "hairColor": 2,
+    "beard": 2
+   }
+  },
+  "p0051": {
+   "name": "Ernest Poku",
+   "number": 17,
+   "look": {
+    "skin": 1,
+    "hair": 3,
+    "hairColor": 0,
+    "beard": 2
+   }
+  },
+  "p0049": {
+   "name": "Leandro Trossard",
+   "number": 19,
+   "look": {
+    "skin": 0,
+    "hair": 0,
+    "hairColor": 4,
+    "beard": 1
+   }
+  },
+  "p0057": {
+   "name": "Hyeon-gyu Oh",
+   "number": 9,
+   "look": {
+    "skin": 2,
+    "hair": 2,
+    "hairColor": 0,
+    "beard": 2
+   }
+  },
+  "p0058": {
+   "name": "Semih Kılıçsoy",
+   "number": 90,
+   "look": {
+    "skin": 0,
+    "hair": 3,
+    "hairColor": 1,
+    "beard": 2
+   }
+  },
+  "p0052": {
+   "name": "Vaclav Cerny",
+   "number": 18,
+   "look": {
+    "skin": 1,
+    "hair": 5,
+    "hairColor": 3,
+    "beard": 1
+   }
+  },
+  "p0021": {
+   "name": "Ederson",
+   "number": 31,
+   "look": {
+    "skin": 3,
+    "hair": 0,
+    "hairColor": 2,
+    "beard": 1
+   }
+  },
+  "p0382": {
+   "name": "Tarık Çetin",
+   "number": 13,
+   "look": {
+    "skin": 1,
+    "hair": 5,
+    "hairColor": 3,
+    "beard": 0
+   }
+  },
+  "p0025": {
+   "name": "Archie Brown",
+   "number": 3,
+   "look": {
+    "skin": 0,
+    "hair": 1,
+    "hairColor": 4,
+    "beard": 0
+   }
+  },
+  "p0024": {
+   "name": "Nathan Ake",
+   "number": 15,
+   "look": {
+    "skin": 0,
+    "hair": 3,
+    "hairColor": 0,
+    "beard": 1
+   }
+  },
+  "p0023": {
+   "name": "Milan Skriniar",
+   "number": 37,
+   "look": {
+    "skin": 1,
+    "hair": 5,
+    "hairColor": 2,
+    "beard": 1
+   }
+  },
+  "p0383": {
+   "name": "Mert Müldür",
+   "number": 18,
+   "look": {
+    "skin": 1,
+    "hair": 1,
+    "hairColor": 1,
+    "beard": 2
+   }
+  },
+  "p0028": {
+   "name": "Levent Mercan",
+   "number": 22,
+   "look": {
+    "skin": 2,
+    "hair": 0,
+    "hairColor": 2,
+    "beard": 1
+   }
+  },
+  "p0027": {
+   "name": "Nelson Semedo",
+   "number": 27,
+   "look": {
+    "skin": 0,
+    "hair": 5,
+    "hairColor": 0,
+    "beard": 1
+   }
+  },
+  "p0030": {
+   "name": "Matteo Guendouzi",
+   "number": 6,
+   "look": {
+    "skin": 3,
+    "hair": 5,
+    "hairColor": 3,
+    "beard": 1
+   }
+  },
+  "p0033": {
+   "name": "İsmail Yüksek",
+   "number": 5,
+   "look": {
+    "skin": 2,
+    "hair": 0,
+    "hairColor": 4,
+    "beard": 1
+   }
+  },
+  "p0029": {
+   "name": "Marco Asensio",
+   "number": 10,
+   "look": {
+    "skin": 1,
+    "hair": 3,
+    "hairColor": 1,
+    "beard": 2
+   }
+  },
+  "p0031": {
+   "name": "N'Golo Kante",
+   "number": 91,
+   "look": {
+    "skin": 2,
+    "hair": 3,
+    "hairColor": 3,
+    "beard": 2
+   }
+  },
+  "p0366": {
+   "name": "Bartuğ Elmaz",
+   "number": 28,
+   "look": {
+    "skin": 2,
+    "hair": 0,
+    "hairColor": 4,
+    "beard": 0
+   }
+  },
+  "p0040": {
+   "name": "İrfan Can Kahveci",
+   "number": 17,
+   "look": {
+    "skin": 1,
+    "hair": 1,
+    "hairColor": 4,
+    "beard": 0
+   }
+  },
+  "p0035": {
+   "name": "Mert Hakan",
+   "number": 8,
+   "look": {
+    "skin": 0,
+    "hair": 4,
+    "hairColor": 4,
+    "beard": 1
+   }
+  },
+  "p0038": {
+   "name": "Mason Greenwood",
+   "number": 11,
+   "look": {
+    "skin": 0,
+    "hair": 1,
+    "hairColor": 4,
+    "beard": 2
+   }
+  },
+  "p0034": {
+   "name": "Dorgeles Nene",
+   "number": 45,
+   "look": {
+    "skin": 3,
+    "hair": 5,
+    "hairColor": 1,
+    "beard": 1
+   }
+  },
+  "p0032": {
+   "name": "Kerem Aktürkoğlu",
+   "number": 7,
+   "look": {
+    "skin": 0,
+    "hair": 5,
+    "hairColor": 0,
+    "beard": 0
+   }
+  },
+  "p0039": {
+   "name": "Oğuz Aydın",
+   "number": 70,
+   "look": {
+    "skin": 0,
+    "hair": 0,
+    "hairColor": 0,
+    "beard": 1
+   }
+  },
+  "p0036": {
+   "name": "Vedat Muriqi",
+   "number": 19,
+   "look": {
+    "skin": 1,
+    "hair": 5,
+    "hairColor": 0,
+    "beard": 0
+   }
+  },
+  "p0061": {
+   "name": "Andre Onana",
+   "number": 24,
+   "look": {
+    "skin": 1,
+    "hair": 4,
+    "hairColor": 2,
+    "beard": 2
+   }
+  },
+  "p0062": {
+   "name": "Onuralp Çevikkan",
+   "number": 25,
+   "look": {
+    "skin": 0,
+    "hair": 0,
+    "hairColor": 0,
+    "beard": 0
+   }
+  },
+  "p0063": {
+   "name": "Chibuike Nwaiwu",
+   "number": 27,
+   "look": {
+    "skin": 2,
+    "hair": 1,
+    "hairColor": 3,
+    "beard": 2
+   }
+  },
+  "p0064": {
+   "name": "Wagner Pina",
+   "number": 20,
+   "look": {
+    "skin": 2,
+    "hair": 5,
+    "hairColor": 0,
+    "beard": 2
+   }
+  },
+  "p0067": {
+   "name": "Sidny Cabral",
+   "number": 55,
+   "look": {
+    "skin": 1,
+    "hair": 2,
+    "hairColor": 4,
+    "beard": 1
+   }
+  },
+  "p0068": {
+   "name": "Arseniy Batagov",
+   "number": 44,
+   "look": {
+    "skin": 0,
+    "hair": 2,
+    "hairColor": 0,
+    "beard": 1
+   }
+  },
+  "p0066": {
+   "name": "Mustafa Eskihellaç",
+   "number": 19,
+   "look": {
+    "skin": 0,
+    "hair": 4,
+    "hairColor": 2,
+    "beard": 1
+   }
+  },
+  "p0384": {
+   "name": "Cenk Özkaçar",
+   "number": 39,
+   "look": {
+    "skin": 3,
+    "hair": 0,
+    "hairColor": 2,
+    "beard": 0
+   }
+  },
+  "p0069": {
+   "name": "Ernest Muci",
+   "number": 7,
+   "look": {
+    "skin": 1,
+    "hair": 2,
+    "hairColor": 4,
+    "beard": 2
+   }
+  },
+  "p0071": {
+   "name": "Fabinho",
+   "number": 6,
+   "look": {
+    "skin": 1,
+    "hair": 5,
+    "hairColor": 2,
+    "beard": 1
+   }
+  },
+  "p0074": {
+   "name": "Jabol Folcarelli",
+   "number": 26,
+   "look": {
+    "skin": 3,
+    "hair": 1,
+    "hairColor": 0,
+    "beard": 2
+   }
+  },
+  "p0362": {
+   "name": "Ruslan Malinovskyi",
+   "number": 17,
+   "look": {
+    "skin": 2,
+    "hair": 0,
+    "hairColor": 1,
+    "beard": 0
+   }
+  },
+  "p0073": {
+   "name": "Ozan Tufan",
+   "number": 11,
+   "look": {
+    "skin": 1,
+    "hair": 3,
+    "hairColor": 2,
+    "beard": 0
+   }
+  },
+  "p0363": {
+   "name": "Melih Kabasakal",
+   "number": 57,
+   "look": {
+    "skin": 2,
+    "hair": 0,
+    "hairColor": 3,
+    "beard": 2
+   }
+  },
+  "p0385": {
+   "name": "Okay Yokuşlu",
+   "number": 5,
+   "look": {
+    "skin": 1,
+    "hair": 0,
+    "hairColor": 4,
+    "beard": 0
+   }
+  },
+  "p0076": {
+   "name": "Franculino",
+   "number": 9,
+   "look": {
+    "skin": 1,
+    "hair": 1,
+    "hairColor": 3,
+    "beard": 0
+   }
+  },
+  "p0080": {
+   "name": "Mohamed Salah",
+   "number": 10,
+   "look": {
+    "skin": 0,
+    "hair": 0,
+    "hairColor": 0,
+    "beard": 1
+   }
+  },
+  "p0070": {
+   "name": "Aral Şimşir",
+   "number": 58,
+   "look": {
+    "skin": 2,
+    "hair": 4,
+    "hairColor": 4,
+    "beard": 2
+   }
+  },
+  "p0072": {
+   "name": "Noah Saviolo",
+   "number": 70,
+   "look": {
+    "skin": 2,
+    "hair": 5,
+    "hairColor": 3,
+    "beard": 1
+   }
+  },
+  "p0077": {
+   "name": "Paul Onuachu",
+   "number": 30,
+   "look": {
+    "skin": 0,
+    "hair": 3,
+    "hairColor": 0,
+    "beard": 1
+   }
+  },
+  "p0101": {
+   "name": "Muhammed Şengezer",
+   "number": 16,
+   "look": {
+    "skin": 2,
+    "hair": 1,
+    "hairColor": 1,
+    "beard": 1
+   }
+  },
+  "p0102": {
+   "name": "Deniz Dilmen",
+   "number": 98,
+   "look": {
+    "skin": 2,
+    "hair": 3,
+    "hairColor": 2,
+    "beard": 0
+   }
+  },
+  "p0103": {
+   "name": "Jerome Opoku",
+   "number": 3,
+   "look": {
+    "skin": 1,
+    "hair": 0,
+    "hairColor": 1,
+    "beard": 0
+   }
+  },
+  "p0104": {
+   "name": "Emin Bayram",
+   "number": 23,
+   "look": {
+    "skin": 1,
+    "hair": 4,
+    "hairColor": 1,
+    "beard": 0
+   }
+  },
+  "p0105": {
+   "name": "Christopher Operi",
+   "number": 21,
+   "look": {
+    "skin": 1,
+    "hair": 0,
+    "hairColor": 4,
+    "beard": 1
+   }
+  },
+  "p0106": {
+   "name": "Saba Kharebashvili",
+   "number": 38,
+   "look": {
+    "skin": 0,
+    "hair": 5,
+    "hairColor": 2,
+    "beard": 1
+   }
+  },
+  "p0386": {
+   "name": "Michal Karbownik",
+   "number": 33,
+   "look": {
+    "skin": 1,
+    "hair": 0,
+    "hairColor": 3,
+    "beard": 2
+   }
+  },
+  "p0387": {
+   "name": "Hamza Güreler",
+   "number": 15,
+   "look": {
+    "skin": 2,
+    "hair": 5,
+    "hairColor": 2,
+    "beard": 0
+   }
+  },
+  "p0115": {
+   "name": "Umut Güneş",
+   "number": 20,
+   "look": {
+    "skin": 1,
+    "hair": 4,
+    "hairColor": 2,
+    "beard": 0
+   }
+  },
+  "p0109": {
+   "name": "Jakub Kaluzinski",
+   "number": 18,
+   "look": {
+    "skin": 2,
+    "hair": 5,
+    "hairColor": 0,
+    "beard": 1
+   }
+  },
+  "p0111": {
+   "name": "Olivier Kemen",
+   "number": 8,
+   "look": {
+    "skin": 2,
+    "hair": 3,
+    "hairColor": 4,
+    "beard": 0
+   }
+  },
+  "p0367": {
+   "name": "Berkay Özcan",
+   "number": 19,
+   "look": {
+    "skin": 2,
+    "hair": 4,
+    "hairColor": 1,
+    "beard": 2
+   }
+  },
+  "p0368": {
+   "name": "Onur Ergün",
+   "number": 4,
+   "look": {
+    "skin": 0,
+    "hair": 3,
+    "hairColor": 0,
+    "beard": 0
+   }
+  },
+  "p0118": {
+   "name": "Bertuğ Yıldırım",
+   "number": 91,
+   "look": {
+    "skin": 2,
+    "hair": 3,
+    "hairColor": 3,
+    "beard": 0
+   }
+  },
+  "p0116": {
+   "name": "Eldor Shomurodov",
+   "number": 14,
+   "look": {
+    "skin": 3,
+    "hair": 1,
+    "hairColor": 3,
+    "beard": 1
+   }
+  },
+  "p0114": {
+   "name": "Abbosbek Fayzullaev",
+   "number": 11,
+   "look": {
+    "skin": 0,
+    "hair": 0,
+    "hairColor": 4,
+    "beard": 2
+   }
+  },
+  "p0120": {
+   "name": "Andreas Olsen",
+   "number": 70,
+   "look": {
+    "skin": 0,
+    "hair": 0,
+    "hairColor": 1,
+    "beard": 2
+   }
+  },
+  "p0112": {
+   "name": "Yusuf Sarı",
+   "number": 7,
+   "look": {
+    "skin": 2,
+    "hair": 3,
+    "hairColor": 0,
+    "beard": 2
+   }
+  },
+  "p0110": {
+   "name": "Ivan Brnic",
+   "number": 77,
+   "look": {
+    "skin": 0,
+    "hair": 1,
+    "hairColor": 2,
+    "beard": 0
+   }
+  },
+  "p0117": {
+   "name": "Davie Selke",
+   "number": 9,
+   "look": {
+    "skin": 2,
+    "hair": 4,
+    "hairColor": 0,
+    "beard": 0
+   }
+  },
+  "p0121": {
+   "name": "Arda Özçimen",
+   "number": 1,
+   "look": {
+    "skin": 1,
+    "hair": 3,
+    "hairColor": 1,
+    "beard": 0
+   }
+  },
+  "p0122": {
+   "name": "Luka Gugeshashvili",
+   "number": 25,
+   "look": {
+    "skin": 3,
+    "hair": 5,
+    "hairColor": 4,
+    "beard": 0
+   }
+  },
+  "p0124": {
+   "name": "Malcom Bokele",
+   "number": 26,
+   "look": {
+    "skin": 2,
+    "hair": 2,
+    "hairColor": 0,
+    "beard": 1
+   }
+  },
+  "p0126": {
+   "name": "Taha Altıkardeş",
+   "number": 4,
+   "look": {
+    "skin": 1,
+    "hair": 1,
+    "hairColor": 3,
+    "beard": 0
+   }
+  },
+  "p0388": {
+   "name": "Ege Yıldırım",
+   "number": 13,
+   "look": {
+    "skin": 2,
+    "hair": 4,
+    "hairColor": 2,
+    "beard": 0
+   }
+  },
+  "p0127": {
+   "name": "Noah Sundberg",
+   "number": 19,
+   "look": {
+    "skin": 0,
+    "hair": 0,
+    "hairColor": 1,
+    "beard": 2
+   }
+  },
+  "p0389": {
+   "name": "Furkan Bayır",
+   "number": 23,
+   "look": {
+    "skin": 1,
+    "hair": 0,
+    "hairColor": 3,
+    "beard": 0
+   }
+  },
+  "p0128": {
+   "name": "Allan Godoi",
+   "number": 3,
+   "look": {
+    "skin": 1,
+    "hair": 4,
+    "hairColor": 3,
+    "beard": 0
+   }
+  },
+  "p0123": {
+   "name": "Arda Kurtulan",
+   "number": 2,
+   "look": {
+    "skin": 1,
+    "hair": 5,
+    "hairColor": 0,
+    "beard": 0
+   }
+  },
+  "p0130": {
+   "name": "Novatus Miroshi",
+   "number": 20,
+   "look": {
+    "skin": 2,
+    "hair": 3,
+    "hairColor": 1,
+    "beard": 0
+   }
+  },
+  "p0134": {
+   "name": "Tino Anjorin",
+   "number": 18,
+   "look": {
+    "skin": 2,
+    "hair": 5,
+    "hairColor": 2,
+    "beard": 2
+   }
+  },
+  "p0132": {
+   "name": "Alex Matos",
+   "number": 6,
+   "look": {
+    "skin": 1,
+    "hair": 5,
+    "hairColor": 4,
+    "beard": 2
+   }
+  },
+  "p0133": {
+   "name": "Alexis Antunes",
+   "number": 8,
+   "look": {
+    "skin": 0,
+    "hair": 5,
+    "hairColor": 3,
+    "beard": 1
+   }
+  },
+  "p0125": {
+   "name": "Richard Akonnor",
+   "number": 12,
+   "look": {
+    "skin": 2,
+    "hair": 5,
+    "hairColor": 1,
+    "beard": 0
+   }
+  },
+  "p0129": {
+   "name": "Rhaldney",
+   "number": 5,
+   "look": {
+    "skin": 2,
+    "hair": 1,
+    "hairColor": 2,
+    "beard": 2
+   }
+  },
+  "p0136": {
+   "name": "Juan",
+   "number": 9,
+   "look": {
+    "skin": 3,
+    "hair": 4,
+    "hairColor": 4,
+    "beard": 2
+   }
+  },
+  "p0138": {
+   "name": "Janderson",
+   "number": 39,
+   "look": {
+    "skin": 0,
+    "hair": 5,
+    "hairColor": 2,
+    "beard": 1
+   }
+  },
+  "p0137": {
+   "name": "Andre Henrique",
+   "number": 7,
+   "look": {
+    "skin": 2,
+    "hair": 0,
+    "hairColor": 2,
+    "beard": 0
+   }
+  },
+  "p0139": {
+   "name": "Sinclair Armstrong",
+   "number": 22,
+   "look": {
+    "skin": 0,
+    "hair": 5,
+    "hairColor": 2,
+    "beard": 2
+   }
+  },
+  "p0140": {
+   "name": "Turaç Böke",
+   "number": 14,
+   "look": {
+    "skin": 2,
+    "hair": 4,
+    "hairColor": 1,
+    "beard": 0
+   }
+  },
+  "p0141": {
+   "name": "Marcos Felipe",
+   "number": 1,
+   "look": {
+    "skin": 3,
+    "hair": 4,
+    "hairColor": 1,
+    "beard": 1
+   }
+  },
+  "p0390": {
+   "name": "Arif Şimşir",
+   "number": 54,
+   "look": {
+    "skin": 1,
+    "hair": 2,
+    "hairColor": 4,
+    "beard": 0
+   }
+  },
+  "p0145": {
+   "name": "Alexandre Penetra",
+   "number": 5,
+   "look": {
+    "skin": 1,
+    "hair": 0,
+    "hairColor": 3,
+    "beard": 1
+   }
+  },
+  "p0144": {
+   "name": "Çağlar Söyüncü",
+   "number": 2,
+   "look": {
+    "skin": 1,
+    "hair": 4,
+    "hairColor": 1,
+    "beard": 1
+   }
+  },
+  "p0147": {
+   "name": "Andrei Borza",
+   "number": 24,
+   "look": {
+    "skin": 3,
+    "hair": 4,
+    "hairColor": 2,
+    "beard": 0
+   }
+  },
+  "p0143": {
+   "name": "Hrvoje Smolcic",
+   "number": 6,
+   "look": {
+    "skin": 2,
+    "hair": 1,
+    "hairColor": 3,
+    "beard": 2
+   }
+  },
+  "p0148": {
+   "name": "Serdar Saatçı",
+   "number": 4,
+   "look": {
+    "skin": 3,
+    "hair": 4,
+    "hairColor": 1,
+    "beard": 1
+   }
+  },
+  "p0146": {
+   "name": "Gökhan Sazdağı",
+   "number": 11,
+   "look": {
+    "skin": 1,
+    "hair": 5,
+    "hairColor": 3,
+    "beard": 1
+   }
+  },
+  "p0149": {
+   "name": "Ermin Mahmic",
+   "number": 26,
+   "look": {
+    "skin": 1,
+    "hair": 2,
+    "hairColor": 0,
+    "beard": 0
+   }
+  },
+  "p0150": {
+   "name": "Mohamed Diomande",
+   "number": 10,
+   "look": {
+    "skin": 0,
+    "hair": 1,
+    "hairColor": 4,
+    "beard": 0
+   }
+  },
+  "p0151": {
+   "name": "Berat Özdemir",
+   "number": 3,
+   "look": {
+    "skin": 2,
+    "hair": 1,
+    "hairColor": 2,
+    "beard": 1
+   }
+  },
+  "p0155": {
+   "name": "Göktan Gürpüz",
+   "number": 21,
+   "look": {
+    "skin": 1,
+    "hair": 4,
+    "hairColor": 1,
+    "beard": 1
+   }
+  },
+  "p0153": {
+   "name": "Ylber Ramadani",
+   "number": 20,
+   "look": {
+    "skin": 0,
+    "hair": 4,
+    "hairColor": 4,
+    "beard": 2
+   }
+  },
+  "p0154": {
+   "name": "Markus Karlsbakk",
+   "number": 8,
+   "look": {
+    "skin": 0,
+    "hair": 1,
+    "hairColor": 0,
+    "beard": 2
+   }
+  },
+  "p0391": {
+   "name": "Atakan Akkaynak",
+   "number": 28,
+   "look": {
+    "skin": 2,
+    "hair": 0,
+    "hairColor": 2,
+    "beard": 1
+   }
+  },
+  "p0156": {
+   "name": "Jesus Ramirez",
+   "number": 19,
+   "look": {
+    "skin": 0,
+    "hair": 0,
+    "hairColor": 3,
+    "beard": 1
+   }
+  },
+  "p0157": {
+   "name": "Youssoufa Moukoko",
+   "number": 14,
+   "look": {
+    "skin": 0,
+    "hair": 3,
+    "hairColor": 4,
+    "beard": 2
+   }
+  },
+  "p0159": {
+   "name": "Alexandros Kyziridis",
+   "number": 89,
+   "look": {
+    "skin": 1,
+    "hair": 1,
+    "hairColor": 3,
+    "beard": 2
+   }
+  },
+  "p0160": {
+   "name": "Cengiz Ünder",
+   "number": 7,
+   "look": {
+    "skin": 2,
+    "hair": 4,
+    "hairColor": 0,
+    "beard": 1
+   }
+  },
+  "p0392": {
+   "name": "Emircan Gürlük",
+   "number": 17,
+   "look": {
+    "skin": 2,
+    "hair": 0,
+    "hairColor": 2,
+    "beard": 1
+   }
+  },
+  "p0301": {
+   "name": "Okan Kocuk",
+   "number": 1,
+   "look": {
+    "skin": 1,
+    "hair": 1,
+    "hairColor": 0,
+    "beard": 1
+   }
+  },
+  "p0302": {
+   "name": "Bilal Bayazıt",
+   "number": 25,
+   "look": {
+    "skin": 0,
+    "hair": 4,
+    "hairColor": 1,
+    "beard": 0
+   }
+  },
+  "p0303": {
+   "name": "Strahinja Erakovic",
+   "number": 16,
+   "look": {
+    "skin": 0,
+    "hair": 5,
+    "hairColor": 2,
+    "beard": 1
+   }
+  },
+  "p0304": {
+   "name": "Joe Mendes",
+   "number": 2,
+   "look": {
+    "skin": 1,
+    "hair": 3,
+    "hairColor": 3,
+    "beard": 2
+   }
+  },
+  "p0305": {
+   "name": "Logi Tomasson",
+   "number": 17,
+   "look": {
+    "skin": 1,
+    "hair": 0,
+    "hairColor": 4,
+    "beard": 2
+   }
+  },
+  "p0307": {
+   "name": "Gabriele Guarino",
+   "number": 34,
+   "look": {
+    "skin": 2,
+    "hair": 5,
+    "hairColor": 3,
+    "beard": 0
+   }
+  },
+  "p0306": {
+   "name": "Igor Drapinski",
+   "number": 3,
+   "look": {
+    "skin": 3,
+    "hair": 3,
+    "hairColor": 0,
+    "beard": 0
+   }
+  },
+  "p0393": {
+   "name": "Yunus Emre Çift",
+   "number": 22,
+   "look": {
+    "skin": 2,
+    "hair": 5,
+    "hairColor": 3,
+    "beard": 1
+   }
+  },
+  "p0310": {
+   "name": "Antoine Sekongo",
+   "number": 42,
+   "look": {
+    "skin": 1,
+    "hair": 1,
+    "hairColor": 3,
+    "beard": 2
+   }
+  },
+  "p0309": {
+   "name": "Elliot Watt",
+   "number": 4,
+   "look": {
+    "skin": 2,
+    "hair": 0,
+    "hairColor": 3,
+    "beard": 1
+   }
+  },
+  "p0311": {
+   "name": "Afonso Sousa",
+   "number": 77,
+   "look": {
+    "skin": 2,
+    "hair": 0,
+    "hairColor": 2,
+    "beard": 0
+   }
+  },
+  "p0394": {
+   "name": "Yalçın Kayan",
+   "number": 20,
+   "look": {
+    "skin": 0,
+    "hair": 5,
+    "hairColor": 2,
+    "beard": 0
+   }
+  },
+  "p0320": {
+   "name": "Celil Yüksel",
+   "number": 5,
+   "look": {
+    "skin": 1,
+    "hair": 3,
+    "hairColor": 3,
+    "beard": 1
+   }
+  },
+  "p0313": {
+   "name": "Samed Onur",
+   "number": 8,
+   "look": {
+    "skin": 1,
+    "hair": 2,
+    "hairColor": 0,
+    "beard": 0
+   }
+  },
+  "p0312": {
+   "name": "Ohlenschlaeger",
+   "number": 76,
+   "look": {
+    "skin": 1,
+    "hair": 0,
+    "hairColor": 0,
+    "beard": 2
+   }
+  },
+  "p0316": {
+   "name": "Mohamed Bayo",
+   "number": 18,
+   "look": {
+    "skin": 1,
+    "hair": 1,
+    "hairColor": 3,
+    "beard": 1
+   }
+  },
+  "p0395": {
+   "name": "Jaures Assoumou",
+   "number": 15,
+   "look": {
+    "skin": 0,
+    "hair": 1,
+    "hairColor": 1,
+    "beard": 2
+   }
+  },
+  "p0314": {
+   "name": "Saikuba Jarju",
+   "number": 30,
+   "look": {
+    "skin": 1,
+    "hair": 3,
+    "hairColor": 0,
+    "beard": 2
+   }
+  },
+  "p0315": {
+   "name": "Elayis Tavsan",
+   "number": 7,
+   "look": {
+    "skin": 1,
+    "hair": 2,
+    "hairColor": 4,
+    "beard": 1
+   }
+  },
+  "p0318": {
+   "name": "Tanguy Coulibaly",
+   "number": 10,
+   "look": {
+    "skin": 2,
+    "hair": 4,
+    "hairColor": 3,
+    "beard": 1
+   }
+  },
+  "p0221": {
+   "name": "Yahia Fofana",
+   "number": 75,
+   "look": {
+    "skin": 2,
+    "hair": 1,
+    "hairColor": 2,
+    "beard": 2
+   }
+  },
+  "p0222": {
+   "name": "Zafer Görgen",
+   "number": 30,
+   "look": {
+    "skin": 2,
+    "hair": 0,
+    "hairColor": 4,
+    "beard": 1
+   }
+  },
+  "p0223": {
+   "name": "Mithat Pala",
+   "number": 54,
+   "look": {
+    "skin": 3,
+    "hair": 1,
+    "hairColor": 3,
+    "beard": 2
+   }
+  },
+  "p0228": {
+   "name": "Taha Şahin",
+   "number": 37,
+   "look": {
+    "skin": 0,
+    "hair": 2,
+    "hairColor": 2,
+    "beard": 0
+   }
+  },
+  "p0227": {
+   "name": "Siaka Bakayoko",
+   "number": 21,
+   "look": {
+    "skin": 0,
+    "hair": 4,
+    "hairColor": 3,
+    "beard": 1
+   }
+  },
+  "p0224": {
+   "name": "Modibo Sagnan",
+   "number": 93,
+   "look": {
+    "skin": 2,
+    "hair": 0,
+    "hairColor": 0,
+    "beard": 0
+   }
+  },
+  "p0225": {
+   "name": "Attila Mocsi",
+   "number": 4,
+   "look": {
+    "skin": 2,
+    "hair": 3,
+    "hairColor": 2,
+    "beard": 0
+   }
+  },
+  "p0226": {
+   "name": "Zakaria Ariss",
+   "number": 17,
+   "look": {
+    "skin": 1,
+    "hair": 0,
+    "hairColor": 2,
+    "beard": 0
+   }
+  },
+  "p0239": {
+   "name": "Qazim Laci",
+   "number": 20,
+   "look": {
+    "skin": 2,
+    "hair": 4,
+    "hairColor": 1,
+    "beard": 0
+   }
+  },
+  "p0240": {
+   "name": "Ibrahim Olawoyin",
+   "number": 10,
+   "look": {
+    "skin": 1,
+    "hair": 1,
+    "hairColor": 1,
+    "beard": 2
+   }
+  },
+  "p0233": {
+   "name": "Can Bozdoğan",
+   "number": 70,
+   "look": {
+    "skin": 2,
+    "hair": 3,
+    "hairColor": 3,
+    "beard": 0
+   }
+  },
+  "p0372": {
+   "name": "Dal Varesanovic",
+   "number": 8,
+   "look": {
+    "skin": 3,
+    "hair": 5,
+    "hairColor": 4,
+    "beard": 2
+   }
+  },
+  "p0371": {
+   "name": "Moussa Diakite",
+   "number": 6,
+   "look": {
+    "skin": 0,
+    "hair": 0,
+    "hairColor": 1,
+    "beard": 1
+   }
+  },
+  "p0230": {
+   "name": "Taylan Antalyalı",
+   "number": 14,
+   "look": {
+    "skin": 0,
+    "hair": 1,
+    "hairColor": 4,
+    "beard": 2
+   }
+  },
+  "p0235": {
+   "name": "Valentin Mihaila",
+   "number": 7,
+   "look": {
+    "skin": 3,
+    "hair": 4,
+    "hairColor": 2,
+    "beard": 2
+   }
+  },
+  "p0237": {
+   "name": "Gennaro Borrelli",
+   "number": 29,
+   "look": {
+    "skin": 1,
+    "hair": 3,
+    "hairColor": 3,
+    "beard": 1
+   }
+  },
+  "p0232": {
+   "name": "Ahmed Kutucu",
+   "number": 23,
+   "look": {
+    "skin": 1,
+    "hair": 4,
+    "hairColor": 3,
+    "beard": 1
+   }
+  },
+  "p0231": {
+   "name": "Adedire Mebude",
+   "number": 11,
+   "look": {
+    "skin": 2,
+    "hair": 1,
+    "hairColor": 0,
+    "beard": 2
+   }
+  },
+  "p0234": {
+   "name": "Iustin Doicaru",
+   "number": 79,
+   "look": {
+    "skin": 1,
+    "hair": 1,
+    "hairColor": 4,
+    "beard": 0
+   }
+  },
+  "p0229": {
+   "name": "Emrecan Bulut",
+   "number": 99,
+   "look": {
+    "skin": 0,
+    "hair": 1,
+    "hairColor": 0,
+    "beard": 0
+   }
+  },
+  "p0161": {
+   "name": "Andreas Gianniotis",
+   "number": 1,
+   "look": {
+    "skin": 1,
+    "hair": 4,
+    "hairColor": 3,
+    "beard": 2
+   }
+  },
+  "p0162": {
+   "name": "Ali Emre Yanar",
+   "number": 25,
+   "look": {
+    "skin": 1,
+    "hair": 1,
+    "hairColor": 4,
+    "beard": 0
+   }
+  },
+  "p0164": {
+   "name": "Adem Arous",
+   "number": 4,
+   "look": {
+    "skin": 2,
+    "hair": 1,
+    "hairColor": 2,
+    "beard": 2
+   }
+  },
+  "p0165": {
+   "name": "Matei Ilie",
+   "number": 27,
+   "look": {
+    "skin": 2,
+    "hair": 3,
+    "hairColor": 2,
+    "beard": 0
+   }
+  },
+  "p0166": {
+   "name": "Ayberk Karapo",
+   "number": 45,
+   "look": {
+    "skin": 3,
+    "hair": 3,
+    "hairColor": 4,
+    "beard": 2
+   }
+  },
+  "p0167": {
+   "name": "Kevin Mouanga",
+   "number": 14,
+   "look": {
+    "skin": 1,
+    "hair": 3,
+    "hairColor": 0,
+    "beard": 0
+   }
+  },
+  "p0396": {
+   "name": "Godfried Frimpong",
+   "number": 59,
+   "look": {
+    "skin": 2,
+    "hair": 4,
+    "hairColor": 3,
+    "beard": 0
+   }
+  },
+  "p0168": {
+   "name": "Jakob Jessen",
+   "number": 5,
+   "look": {
+    "skin": 0,
+    "hair": 2,
+    "hairColor": 3,
+    "beard": 2
+   }
+  },
+  "p0174": {
+   "name": "Andri Baldursson",
+   "number": 16,
+   "look": {
+    "skin": 2,
+    "hair": 5,
+    "hairColor": 1,
+    "beard": 2
+   }
+  },
+  "p0170": {
+   "name": "Elson Mendes",
+   "number": 51,
+   "look": {
+    "skin": 2,
+    "hair": 2,
+    "hairColor": 1,
+    "beard": 1
+   }
+  },
+  "p0180": {
+   "name": "Kerem Demirbay",
+   "number": 26,
+   "look": {
+    "skin": 1,
+    "hair": 5,
+    "hairColor": 1,
+    "beard": 1
+   }
+  },
+  "p0179": {
+   "name": "Hajradinovic",
+   "number": 10,
+   "look": {
+    "skin": 1,
+    "hair": 3,
+    "hairColor": 4,
+    "beard": 1
+   }
+  },
+  "p0397": {
+   "name": "Emirhan Boz",
+   "number": 66,
+   "look": {
+    "skin": 1,
+    "hair": 5,
+    "hairColor": 4,
+    "beard": 2
+   }
+  },
+  "p0398": {
+   "name": "Atakan Müjde",
+   "number": 8,
+   "look": {
+    "skin": 3,
+    "hair": 5,
+    "hairColor": 0,
+    "beard": 1
+   }
+  },
+  "p0176": {
+   "name": "Adrian Benedyczak",
+   "number": 9,
+   "look": {
+    "skin": 3,
+    "hair": 0,
+    "hairColor": 3,
+    "beard": 1
+   }
+  },
+  "p0169": {
+   "name": "Jesurun Sakyi",
+   "number": 17,
+   "look": {
+    "skin": 3,
+    "hair": 2,
+    "hairColor": 0,
+    "beard": 0
+   }
+  },
+  "p0370": {
+   "name": "Thiemoko Diarra",
+   "number": 11,
+   "look": {
+    "skin": 0,
+    "hair": 5,
+    "hairColor": 2,
+    "beard": 2
+   }
+  },
+  "p0175": {
+   "name": "Marcus Rafferty",
+   "number": 19,
+   "look": {
+    "skin": 2,
+    "hair": 2,
+    "hairColor": 2,
+    "beard": 2
+   }
+  },
+  "p0177": {
+   "name": "Güven Yalçın",
+   "number": 50,
+   "look": {
+    "skin": 0,
+    "hair": 2,
+    "hairColor": 0,
+    "beard": 2
+   }
+  },
+  "p0171": {
+   "name": "Ben Ouanes",
+   "number": 12,
+   "look": {
+    "skin": 2,
+    "hair": 2,
+    "hairColor": 4,
+    "beard": 1
+   }
+  },
+  "p0282": {
+   "name": "Deniz Ertaş",
+   "number": 1,
+   "look": {
+    "skin": 1,
+    "hair": 3,
+    "hairColor": 1,
+    "beard": 0
+   }
+  },
+  "p0281": {
+   "name": "Bahadır Güngördü",
+   "number": 13,
+   "look": {
+    "skin": 0,
+    "hair": 4,
+    "hairColor": 4,
+    "beard": 2
+   }
+  },
+  "p0285": {
+   "name": "Adil Demirbağ",
+   "number": 4,
+   "look": {
+    "skin": 1,
+    "hair": 2,
+    "hairColor": 4,
+    "beard": 1
+   }
+  },
+  "p0283": {
+   "name": "Chidozie Awaziem",
+   "number": 15,
+   "look": {
+    "skin": 1,
+    "hair": 3,
+    "hairColor": 3,
+    "beard": 2
+   }
+  },
+  "p0288": {
+   "name": "Uğurcan Yazğılı",
+   "number": 5,
+   "look": {
+    "skin": 2,
+    "hair": 4,
+    "hairColor": 2,
+    "beard": 1
+   }
+  },
+  "p0284": {
+   "name": "Arthur Masuaku",
+   "number": 26,
+   "look": {
+    "skin": 2,
+    "hair": 2,
+    "hairColor": 4,
+    "beard": 1
+   }
+  },
+  "p0287": {
+   "name": "Rayyan Baniya",
+   "number": 22,
+   "look": {
+    "skin": 3,
+    "hair": 1,
+    "hairColor": 2,
+    "beard": 1
+   }
+  },
+  "p0286": {
+   "name": "Yhoan Andzouana",
+   "number": 17,
+   "look": {
+    "skin": 1,
+    "hair": 4,
+    "hairColor": 2,
+    "beard": 0
+   }
+  },
+  "p0399": {
+   "name": "Arif Boşluk",
+   "number": 3,
+   "look": {
+    "skin": 0,
+    "hair": 3,
+    "hairColor": 4,
+    "beard": 1
+   }
+  },
+  "p0290": {
+   "name": "Melih İbrahimoğlu",
+   "number": 77,
+   "look": {
+    "skin": 0,
+    "hair": 3,
+    "hairColor": 4,
+    "beard": 0
+   }
+  },
+  "p0292": {
+   "name": "Rajmund Toth",
+   "number": 66,
+   "look": {
+    "skin": 3,
+    "hair": 0,
+    "hairColor": 2,
+    "beard": 0
+   }
+  },
+  "p0294": {
+   "name": "Diogo Goncalves",
+   "number": 7,
+   "look": {
+    "skin": 3,
+    "hair": 2,
+    "hairColor": 0,
+    "beard": 2
+   }
+  },
+  "p0293": {
+   "name": "Enis Bardhi",
+   "number": 10,
+   "look": {
+    "skin": 3,
+    "hair": 4,
+    "hairColor": 3,
+    "beard": 1
+   }
+  },
+  "p0289": {
+   "name": "Marko Jevtovic",
+   "number": 8,
+   "look": {
+    "skin": 3,
+    "hair": 1,
+    "hairColor": 0,
+    "beard": 1
+   }
+  },
+  "p0296": {
+   "name": "Jackson Muleka",
+   "number": 11,
+   "look": {
+    "skin": 0,
+    "hair": 2,
+    "hairColor": 3,
+    "beard": 1
+   }
+  },
+  "p0297": {
+   "name": "Mostafa Mohamed",
+   "number": 42,
+   "look": {
+    "skin": 2,
+    "hair": 2,
+    "hairColor": 4,
+    "beard": 2
+   }
+  },
+  "p0298": {
+   "name": "Enis Destan",
+   "number": 94,
+   "look": {
+    "skin": 1,
+    "hair": 4,
+    "hairColor": 2,
+    "beard": 0
+   }
+  },
+  "p0300": {
+   "name": "Jean Dompe",
+   "number": 91,
+   "look": {
+    "skin": 1,
+    "hair": 1,
+    "hairColor": 4,
+    "beard": 0
+   }
+  },
+  "p0291": {
+   "name": "Ebrima Colley",
+   "number": 19,
+   "look": {
+    "skin": 0,
+    "hair": 5,
+    "hairColor": 4,
+    "beard": 0
+   }
+  },
+  "p0295": {
+   "name": "Emir Bars",
+   "number": 45,
+   "look": {
+    "skin": 1,
+    "hair": 5,
+    "hairColor": 2,
+    "beard": 2
+   }
+  },
+  "p0081": {
+   "name": "Alban Lafont",
+   "number": 40,
+   "look": {
+    "skin": 3,
+    "hair": 0,
+    "hairColor": 4,
+    "beard": 1
+   }
+  },
+  "p0082": {
+   "name": "Burak Bozan",
+   "number": 27,
+   "look": {
+    "skin": 2,
+    "hair": 2,
+    "hairColor": 2,
+    "beard": 2
+   }
+  },
+  "p0083": {
+   "name": "Lumbardh Dellova",
+   "number": 5,
+   "look": {
+    "skin": 3,
+    "hair": 4,
+    "hairColor": 4,
+    "beard": 2
+   }
+  },
+  "p0084": {
+   "name": "David Bates",
+   "number": 4,
+   "look": {
+    "skin": 0,
+    "hair": 5,
+    "hairColor": 4,
+    "beard": 2
+   }
+  },
+  "p0085": {
+   "name": "Ermal Krasniqi",
+   "number": 7,
+   "look": {
+    "skin": 3,
+    "hair": 4,
+    "hairColor": 3,
+    "beard": 0
+   }
+  },
+  "p0087": {
+   "name": "Mehmet Yeşil",
+   "number": 21,
+   "look": {
+    "skin": 0,
+    "hair": 4,
+    "hairColor": 2,
+    "beard": 0
+   }
+  },
+  "p0088": {
+   "name": "Amadou Cisse",
+   "number": 33,
+   "look": {
+    "skin": 3,
+    "hair": 1,
+    "hairColor": 1,
+    "beard": 1
+   }
+  },
+  "p0400": {
+   "name": "Ali Turap",
+   "number": 81,
+   "look": {
+    "skin": 0,
+    "hair": 4,
+    "hairColor": 1,
+    "beard": 2
+   }
+  },
+  "p0086": {
+   "name": "Umut Meraş",
+   "number": 17,
+   "look": {
+    "skin": 2,
+    "hair": 2,
+    "hairColor": 2,
+    "beard": 1
+   }
+  },
+  "p0091": {
+   "name": "Gökhan Gül",
+   "number": 18,
+   "look": {
+    "skin": 0,
+    "hair": 3,
+    "hairColor": 0,
+    "beard": 2
+   }
+  },
+  "p0099": {
+   "name": "Rayan Raveloson",
+   "number": 22,
+   "look": {
+    "skin": 3,
+    "hair": 4,
+    "hairColor": 0,
+    "beard": 1
+   }
+  },
+  "p0090": {
+   "name": "Rayan Lutin",
+   "number": 93,
+   "look": {
+    "skin": 2,
+    "hair": 3,
+    "hairColor": 2,
+    "beard": 0
+   }
+  },
+  "p0097": {
+   "name": "Dia Saba",
+   "number": 91,
+   "look": {
+    "skin": 1,
+    "hair": 5,
+    "hairColor": 2,
+    "beard": 1
+   }
+  },
+  "p0093": {
+   "name": "Cem Üstündağ",
+   "number": 6,
+   "look": {
+    "skin": 3,
+    "hair": 1,
+    "hairColor": 2,
+    "beard": 2
+   }
+  },
+  "p0089": {
+   "name": "Furkan Soyalp",
+   "number": 8,
+   "look": {
+    "skin": 1,
+    "hair": 3,
+    "hairColor": 3,
+    "beard": 2
+   }
+  },
+  "p0096": {
+   "name": "Gift Orban",
+   "number": 99,
+   "look": {
+    "skin": 3,
+    "hair": 5,
+    "hairColor": 4,
+    "beard": 1
+   }
+  },
+  "p0100": {
+   "name": "Yira Sor",
+   "number": 11,
+   "look": {
+    "skin": 3,
+    "hair": 0,
+    "hairColor": 0,
+    "beard": 1
+   }
+  },
+  "p0098": {
+   "name": "Samuel Ballet",
+   "number": 10,
+   "look": {
+    "skin": 3,
+    "hair": 5,
+    "hairColor": 2,
+    "beard": 2
+   }
+  },
+  "p0092": {
+   "name": "Mohamed Khalil",
+   "number": 74,
+   "look": {
+    "skin": 3,
+    "hair": 1,
+    "hairColor": 3,
+    "beard": 1
+   }
+  },
+  "p0095": {
+   "name": "Dilhan Demir",
+   "number": 77,
+   "look": {
+    "skin": 0,
+    "hair": 4,
+    "hairColor": 3,
+    "beard": 1
+   }
+  },
+  "p0182": {
+   "name": "Mert Bayram",
+   "number": 23,
+   "look": {
+    "skin": 2,
+    "hair": 2,
+    "hairColor": 2,
+    "beard": 2
+   }
+  },
+  "p0181": {
+   "name": "Paulo Victor",
+   "number": 48,
+   "look": {
+    "skin": 0,
+    "hair": 5,
+    "hairColor": 4,
+    "beard": 0
+   }
+  },
+  "p0184": {
+   "name": "Nuno Lima",
+   "number": 3,
+   "look": {
+    "skin": 1,
+    "hair": 1,
+    "hairColor": 4,
+    "beard": 2
+   }
+  },
+  "p0186": {
+   "name": "Yusuf Özdemir",
+   "number": 88,
+   "look": {
+    "skin": 2,
+    "hair": 3,
+    "hairColor": 4,
+    "beard": 0
+   }
+  },
+  "p0183": {
+   "name": "Hadergjonaj",
+   "number": 94,
+   "look": {
+    "skin": 2,
+    "hair": 3,
+    "hairColor": 1,
+    "beard": 1
+   }
+  },
+  "p0187": {
+   "name": "Fatih Aksoy",
+   "number": 20,
+   "look": {
+    "skin": 2,
+    "hair": 0,
+    "hairColor": 3,
+    "beard": 0
+   }
+  },
+  "p0185": {
+   "name": "Fidan Aliti",
+   "number": 5,
+   "look": {
+    "skin": 1,
+    "hair": 0,
+    "hairColor": 4,
+    "beard": 0
+   }
+  },
+  "p0401": {
+   "name": "Şahin Dik",
+   "number": 28,
+   "look": {
+    "skin": 2,
+    "hair": 0,
+    "hairColor": 1,
+    "beard": 1
+   }
+  },
+  "p0192": {
+   "name": "Maestro",
+   "number": 58,
+   "look": {
+    "skin": 3,
+    "hair": 5,
+    "hairColor": 2,
+    "beard": 1
+   }
+  },
+  "p0189": {
+   "name": "Gaius Makouta",
+   "number": 42,
+   "look": {
+    "skin": 1,
+    "hair": 2,
+    "hairColor": 4,
+    "beard": 1
+   }
+  },
+  "p0191": {
+   "name": "Ianis Hagi",
+   "number": 10,
+   "look": {
+    "skin": 3,
+    "hair": 3,
+    "hairColor": 1,
+    "beard": 0
+   }
+  },
+  "p0195": {
+   "name": "Baran Gezek",
+   "number": 55,
+   "look": {
+    "skin": 2,
+    "hair": 2,
+    "hairColor": 3,
+    "beard": 2
+   }
+  },
+  "p0402": {
+   "name": "Emre Demir",
+   "number": 14,
+   "look": {
+    "skin": 0,
+    "hair": 0,
+    "hairColor": 3,
+    "beard": 0
+   }
+  },
+  "p0403": {
+   "name": "Enes Keskin",
+   "number": 8,
+   "look": {
+    "skin": 0,
+    "hair": 3,
+    "hairColor": 1,
+    "beard": 2
+   }
+  },
+  "p0404": {
+   "name": "İzzet Çelik",
+   "number": 26,
+   "look": {
+    "skin": 2,
+    "hair": 2,
+    "hairColor": 1,
+    "beard": 0
+   }
+  },
+  "p0190": {
+   "name": "Ruan",
+   "number": 11,
+   "look": {
+    "skin": 1,
+    "hair": 2,
+    "hairColor": 4,
+    "beard": 0
+   }
+  },
+  "p0197": {
+   "name": "Arda Usluoğlu",
+   "number": 17,
+   "look": {
+    "skin": 1,
+    "hair": 0,
+    "hairColor": 1,
+    "beard": 2
+   }
+  },
+  "p0193": {
+   "name": "İbrahim Kaya",
+   "number": 7,
+   "look": {
+    "skin": 1,
+    "hair": 2,
+    "hairColor": 4,
+    "beard": 1
+   }
+  },
+  "p0198": {
+   "name": "Meschack Elia",
+   "number": 12,
+   "look": {
+    "skin": 0,
+    "hair": 0,
+    "hairColor": 1,
+    "beard": 0
+   }
+  },
+  "p0199": {
+   "name": "Ivan Cedric",
+   "number": 19,
+   "look": {
+    "skin": 0,
+    "hair": 0,
+    "hairColor": 0,
+    "beard": 1
+   }
+  },
+  "p0201": {
+   "name": "Kacper Tobiasz",
+   "number": 25,
+   "look": {
+    "skin": 0,
+    "hair": 0,
+    "hairColor": 3,
+    "beard": 0
+   }
+  },
+  "p0202": {
+   "name": "Ataberk Dadakdeniz",
+   "number": 35,
+   "look": {
+    "skin": 3,
+    "hair": 1,
+    "hairColor": 2,
+    "beard": 1
+   }
+  },
+  "p0203": {
+   "name": "Abakar Sylla",
+   "number": 21,
+   "look": {
+    "skin": 0,
+    "hair": 1,
+    "hairColor": 2,
+    "beard": 0
+   }
+  },
+  "p0205": {
+   "name": "Luis Perez",
+   "number": 2,
+   "look": {
+    "skin": 0,
+    "hair": 3,
+    "hairColor": 3,
+    "beard": 2
+   }
+  },
+  "p0206": {
+   "name": "Arda Kızıldağ",
+   "number": 4,
+   "look": {
+    "skin": 2,
+    "hair": 2,
+    "hairColor": 3,
+    "beard": 2
+   }
+  },
+  "p0207": {
+   "name": "Kerim Çalhanoğlu",
+   "number": 23,
+   "look": {
+    "skin": 2,
+    "hair": 5,
+    "hairColor": 0,
+    "beard": 1
+   }
+  },
+  "p0204": {
+   "name": "Myenty Abena",
+   "number": 14,
+   "look": {
+    "skin": 0,
+    "hair": 0,
+    "hairColor": 2,
+    "beard": 0
+   }
+  },
+  "p0208": {
+   "name": "Efe Sarıkaya",
+   "number": 5,
+   "look": {
+    "skin": 2,
+    "hair": 4,
+    "hairColor": 1,
+    "beard": 1
+   }
+  },
+  "p0210": {
+   "name": "Kacper Kozlowski",
+   "number": 10,
+   "look": {
+    "skin": 1,
+    "hair": 1,
+    "hairColor": 0,
+    "beard": 0
+   }
+  },
+  "p0212": {
+   "name": "Drissa Camara",
+   "number": 3,
+   "look": {
+    "skin": 0,
+    "hair": 0,
+    "hairColor": 2,
+    "beard": 0
+   }
+  },
+  "p0213": {
+   "name": "Ulrich Meleke",
+   "number": 6,
+   "look": {
+    "skin": 2,
+    "hair": 4,
+    "hairColor": 4,
+    "beard": 2
+   }
+  },
+  "p0214": {
+   "name": "Juninho Bacuna",
+   "number": 7,
+   "look": {
+    "skin": 2,
+    "hair": 1,
+    "hairColor": 0,
+    "beard": 1
+   }
+  },
+  "p0374": {
+   "name": "Victor Gidado",
+   "number": 8,
+   "look": {
+    "skin": 2,
+    "hair": 3,
+    "hairColor": 4,
+    "beard": 0
+   }
+  },
+  "p0375": {
+   "name": "Ogün Özçiçek",
+   "number": 61,
+   "look": {
+    "skin": 0,
+    "hair": 5,
+    "hairColor": 4,
+    "beard": 0
+   }
+  },
+  "p0405": {
+   "name": "Karamba Gassama",
+   "number": 17,
+   "look": {
+    "skin": 2,
+    "hair": 3,
+    "hairColor": 3,
+    "beard": 1
+   }
+  },
+  "p0215": {
+   "name": "Sontje Hansen",
+   "number": 22,
+   "look": {
+    "skin": 0,
+    "hair": 0,
+    "hairColor": 4,
+    "beard": 1
+   }
+  },
+  "p0211": {
+   "name": "Deian Sorescu",
+   "number": 18,
+   "look": {
+    "skin": 2,
+    "hair": 5,
+    "hairColor": 0,
+    "beard": 1
+   }
+  },
+  "p0216": {
+   "name": "Trivante Stewart",
+   "number": 9,
+   "look": {
+    "skin": 3,
+    "hair": 4,
+    "hairColor": 3,
+    "beard": 0
+   }
+  },
+  "p0218": {
+   "name": "Halil Dervişoğlu",
+   "number": 28,
+   "look": {
+    "skin": 3,
+    "hair": 5,
+    "hairColor": 0,
+    "beard": 2
+   }
+  },
+  "p0217": {
+   "name": "Serdar Dursun",
+   "number": 19,
+   "look": {
+    "skin": 0,
+    "hair": 1,
+    "hairColor": 2,
+    "beard": 1
+   }
+  },
+  "p0261": {
+   "name": "İrfan Can Eğribayat",
+   "number": 70,
+   "look": {
+    "skin": 2,
+    "hair": 2,
+    "hairColor": 1,
+    "beard": 1
+   }
+  },
+  "p0262": {
+   "name": "Gökhan Akkan",
+   "number": 23,
+   "look": {
+    "skin": 3,
+    "hair": 1,
+    "hairColor": 4,
+    "beard": 1
+   }
+  },
+  "p0266": {
+   "name": "Metehan Baltacı",
+   "number": 90,
+   "look": {
+    "skin": 3,
+    "hair": 0,
+    "hairColor": 3,
+    "beard": 1
+   }
+  },
+  "p0265": {
+   "name": "Pedro Pereira",
+   "number": 13,
+   "look": {
+    "skin": 0,
+    "hair": 3,
+    "hairColor": 2,
+    "beard": 2
+   }
+  },
+  "p0264": {
+   "name": "Thalisson",
+   "number": 2,
+   "look": {
+    "skin": 1,
+    "hair": 3,
+    "hairColor": 0,
+    "beard": 0
+   }
+  },
+  "p0263": {
+   "name": "Dimitris Goutas",
+   "number": 6,
+   "look": {
+    "skin": 3,
+    "hair": 4,
+    "hairColor": 0,
+    "beard": 0
+   }
+  },
+  "p0267": {
+   "name": "Kevin Rodrigues",
+   "number": 11,
+   "look": {
+    "skin": 3,
+    "hair": 2,
+    "hairColor": 0,
+    "beard": 2
+   }
+  },
+  "p0406": {
+   "name": "Ensar Çavuşoğlu",
+   "number": 53,
+   "look": {
+    "skin": 3,
+    "hair": 1,
+    "hairColor": 4,
+    "beard": 0
+   }
+  },
+  "p0273": {
+   "name": "Rafael Luis",
+   "number": 83,
+   "look": {
+    "skin": 2,
+    "hair": 3,
+    "hairColor": 4,
+    "beard": 0
+   }
+  },
+  "p0269": {
+   "name": "Franco Tongya",
+   "number": 10,
+   "look": {
+    "skin": 2,
+    "hair": 3,
+    "hairColor": 1,
+    "beard": 1
+   }
+  },
+  "p0274": {
+   "name": "Ousmane Diabate",
+   "number": 42,
+   "look": {
+    "skin": 3,
+    "hair": 5,
+    "hairColor": 1,
+    "beard": 1
+   }
+  },
+  "p0376": {
+   "name": "Cheikh Niasse",
+   "number": 19,
+   "look": {
+    "skin": 0,
+    "hair": 1,
+    "hairColor": 1,
+    "beard": 0
+   }
+  },
+  "p0271": {
+   "name": "Oğulcan Ülgün",
+   "number": 35,
+   "look": {
+    "skin": 2,
+    "hair": 1,
+    "hairColor": 2,
+    "beard": 2
+   }
+  },
+  "p0275": {
+   "name": "Salih Uçan",
+   "number": 48,
+   "look": {
+    "skin": 1,
+    "hair": 5,
+    "hairColor": 3,
+    "beard": 2
+   }
+  },
+  "p0407": {
+   "name": "Peter Etebo",
+   "number": 5,
+   "look": {
+    "skin": 1,
+    "hair": 3,
+    "hairColor": 0,
+    "beard": 1
+   }
+  },
+  "p0272": {
+   "name": "Tiago Gouveia",
+   "number": 7,
+   "look": {
+    "skin": 0,
+    "hair": 5,
+    "hairColor": 4,
+    "beard": 1
+   }
+  },
+  "p0276": {
+   "name": "Sekou Koita",
+   "number": 20,
+   "look": {
+    "skin": 2,
+    "hair": 2,
+    "hairColor": 0,
+    "beard": 2
+   }
+  },
+  "p0270": {
+   "name": "Adama Traore",
+   "number": 14,
+   "look": {
+    "skin": 1,
+    "hair": 5,
+    "hairColor": 4,
+    "beard": 0
+   }
+  },
+  "p0277": {
+   "name": "Pedro Mendes",
+   "number": 9,
+   "look": {
+    "skin": 3,
+    "hair": 5,
+    "hairColor": 2,
+    "beard": 0
+   }
+  },
+  "p0278": {
+   "name": "Victor Orakpo",
+   "number": 12,
+   "look": {
+    "skin": 2,
+    "hair": 1,
+    "hairColor": 1,
+    "beard": 0
+   }
+  },
+  "p0241": {
+   "name": "Serhat Öztaşdelen",
+   "number": 83,
+   "look": {
+    "skin": 1,
+    "hair": 5,
+    "hairColor": 4,
+    "beard": 0
+   }
+  },
+  "p0242": {
+   "name": "Onurcan Piri",
+   "number": 23,
+   "look": {
+    "skin": 2,
+    "hair": 1,
+    "hairColor": 0,
+    "beard": 0
+   }
+  },
+  "p0243": {
+   "name": "Matej Maglica",
+   "number": 6,
+   "look": {
+    "skin": 3,
+    "hair": 5,
+    "hairColor": 1,
+    "beard": 2
+   }
+  },
+  "p0244": {
+   "name": "Anfernee Dijksteel",
+   "number": 2,
+   "look": {
+    "skin": 2,
+    "hair": 2,
+    "hairColor": 1,
+    "beard": 2
+   }
+  },
+  "p0248": {
+   "name": "Tanguy Zoukrou",
+   "number": 4,
+   "look": {
+    "skin": 0,
+    "hair": 3,
+    "hairColor": 0,
+    "beard": 2
+   }
+  },
+  "p0246": {
+   "name": "Emir Ortakaya",
+   "number": 5,
+   "look": {
+    "skin": 3,
+    "hair": 1,
+    "hairColor": 3,
+    "beard": 0
+   }
+  },
+  "p0247": {
+   "name": "Uğur Kaan Yıldız",
+   "number": 22,
+   "look": {
+    "skin": 2,
+    "hair": 4,
+    "hairColor": 0,
+    "beard": 1
+   }
+  },
+  "p0245": {
+   "name": "Massadio Haidara",
+   "number": 21,
+   "look": {
+    "skin": 0,
+    "hair": 0,
+    "hairColor": 1,
+    "beard": 2
+   }
+  },
+  "p0249": {
+   "name": "Berkan Kutlu",
+   "number": 10,
+   "look": {
+    "skin": 0,
+    "hair": 2,
+    "hairColor": 0,
+    "beard": 0
+   }
+  },
+  "p0255": {
+   "name": "Tobias Gulliksen",
+   "number": 8,
+   "look": {
+    "skin": 3,
+    "hair": 0,
+    "hairColor": 0,
+    "beard": 0
+   }
+  },
+  "p0250": {
+   "name": "Show",
+   "number": 14,
+   "look": {
+    "skin": 2,
+    "hair": 0,
+    "hairColor": 3,
+    "beard": 0
+   }
+  },
+  "p0253": {
+   "name": "Mahamadou Susoho",
+   "number": 20,
+   "look": {
+    "skin": 0,
+    "hair": 5,
+    "hairColor": 1,
+    "beard": 2
+   }
+  },
+  "p0254": {
+   "name": "Tayfur Bingöl",
+   "number": 75,
+   "look": {
+    "skin": 3,
+    "hair": 5,
+    "hairColor": 2,
+    "beard": 1
+   }
+  },
+  "p0373": {
+   "name": "Ege Bilim",
+   "number": 27,
+   "look": {
+    "skin": 3,
+    "hair": 1,
+    "hairColor": 3,
+    "beard": 2
+   }
+  },
+  "p0408": {
+   "name": "Hulusi Destici",
+   "number": 18,
+   "look": {
+    "skin": 3,
+    "hair": 0,
+    "hairColor": 2,
+    "beard": 2
+   }
+  },
+  "p0251": {
+   "name": "Gonçalo Sousa",
+   "number": 11,
+   "look": {
+    "skin": 3,
+    "hair": 1,
+    "hairColor": 2,
+    "beard": 2
+   }
+  },
+  "p0259": {
+   "name": "Metehan Altunbaş",
+   "number": 26,
+   "look": {
+    "skin": 2,
+    "hair": 2,
+    "hairColor": 2,
+    "beard": 0
+   }
+  },
+  "p0256": {
+   "name": "Dan Agyei",
+   "number": 7,
+   "look": {
+    "skin": 3,
+    "hair": 3,
+    "hairColor": 1,
+    "beard": 0
+   }
+  },
+  "p0258": {
+   "name": "Bruno Petkovic",
+   "number": 9,
+   "look": {
+    "skin": 1,
+    "hair": 3,
+    "hairColor": 1,
+    "beard": 2
+   }
+  },
+  "p0257": {
+   "name": "Florian Aye",
+   "number": 97,
+   "look": {
+    "skin": 2,
+    "hair": 5,
+    "hairColor": 1,
+    "beard": 1
+   }
+  },
+  "p0322": {
+   "name": "Matija Orbanic",
+   "number": 31,
+   "look": {
+    "skin": 3,
+    "hair": 1,
+    "hairColor": 2,
+    "beard": 2
+   }
+  },
+  "p0321": {
+   "name": "Ertuğrul Taşkıran",
+   "number": 1,
+   "look": {
+    "skin": 3,
+    "hair": 2,
+    "hairColor": 3,
+    "beard": 1
+   }
+  },
+  "p0409": {
+   "name": "Yakup Kırtay",
+   "number": 3,
+   "look": {
+    "skin": 2,
+    "hair": 4,
+    "hairColor": 0,
+    "beard": 1
+   }
+  },
+  "p0327": {
+   "name": "Nihad Mujakic",
+   "number": 18,
+   "look": {
+    "skin": 1,
+    "hair": 0,
+    "hairColor": 4,
+    "beard": 1
+   }
+  },
+  "p0324": {
+   "name": "Amar Gerxhaliu",
+   "number": 4,
+   "look": {
+    "skin": 2,
+    "hair": 0,
+    "hairColor": 3,
+    "beard": 1
+   }
+  },
+  "p0410": {
+   "name": "Ömer Arda Kara",
+   "number": 25,
+   "look": {
+    "skin": 0,
+    "hair": 2,
+    "hairColor": 0,
+    "beard": 0
+   }
+  },
+  "p0326": {
+   "name": "Mustafa Yumlu",
+   "number": 22,
+   "look": {
+    "skin": 0,
+    "hair": 3,
+    "hairColor": 1,
+    "beard": 0
+   }
+  },
+  "p0329": {
+   "name": "Elisha Owusu",
+   "number": 42,
+   "look": {
+    "skin": 1,
+    "hair": 2,
+    "hairColor": 4,
+    "beard": 0
+   }
+  },
+  "p0340": {
+   "name": "Brandon Baiye",
+   "number": 6,
+   "look": {
+    "skin": 2,
+    "hair": 4,
+    "hairColor": 1,
+    "beard": 2
+   }
+  },
+  "p0332": {
+   "name": "Lawrence Agyekum",
+   "number": 77,
+   "look": {
+    "skin": 3,
+    "hair": 2,
+    "hairColor": 2,
+    "beard": 0
+   }
+  },
+  "p0328": {
+   "name": "Festy Ebosele",
+   "number": 2,
+   "look": {
+    "skin": 0,
+    "hair": 5,
+    "hairColor": 1,
+    "beard": 2
+   }
+  },
+  "p0333": {
+   "name": "Sefa Akgün",
+   "number": 8,
+   "look": {
+    "skin": 0,
+    "hair": 5,
+    "hairColor": 2,
+    "beard": 0
+   }
+  },
+  "p0335": {
+   "name": "Emirhan Acar",
+   "number": 21,
+   "look": {
+    "skin": 2,
+    "hair": 0,
+    "hairColor": 0,
+    "beard": 2
+   }
+  },
+  "p0325": {
+   "name": "Guram Giorbelidze",
+   "number": 15,
+   "look": {
+    "skin": 0,
+    "hair": 5,
+    "hairColor": 3,
+    "beard": 0
+   }
+  },
+  "p0411": {
+   "name": "Cengizhan Bayrak",
+   "number": 23,
+   "look": {
+    "skin": 3,
+    "hair": 3,
+    "hairColor": 0,
+    "beard": 1
+   }
+  },
+  "p0331": {
+   "name": "Gyrano Kerk",
+   "number": 9,
+   "look": {
+    "skin": 2,
+    "hair": 5,
+    "hairColor": 0,
+    "beard": 2
+   }
+  },
+  "p0338": {
+   "name": "Nariman Akhundzada",
+   "number": 90,
+   "look": {
+    "skin": 0,
+    "hair": 4,
+    "hairColor": 1,
+    "beard": 1
+   }
+  },
+  "p0336": {
+   "name": "Ibrahim Diabate",
+   "number": 19,
+   "look": {
+    "skin": 0,
+    "hair": 0,
+    "hairColor": 0,
+    "beard": 0
+   }
+  },
+  "p0334": {
+   "name": "Mustafa Fettahoğlu",
+   "number": 99,
+   "look": {
+    "skin": 3,
+    "hair": 4,
+    "hairColor": 2,
+    "beard": 0
+   }
+  },
+  "p0339": {
+   "name": "Miguel Cardoso",
+   "number": 20,
+   "look": {
+    "skin": 0,
+    "hair": 4,
+    "hairColor": 3,
+    "beard": 1
+   }
+  },
+  "p0341": {
+   "name": "Horatiu Moldovan",
+   "number": 31,
+   "look": {
+    "skin": 1,
+    "hair": 2,
+    "hairColor": 2,
+    "beard": 1
+   }
+  },
+  "p0342": {
+   "name": "Emre Bilgin",
+   "number": 1,
+   "look": {
+    "skin": 2,
+    "hair": 5,
+    "hairColor": 0,
+    "beard": 0
+   }
+  },
+  "p0346": {
+   "name": "Talha Ülvan",
+   "number": 7,
+   "look": {
+    "skin": 0,
+    "hair": 5,
+    "hairColor": 1,
+    "beard": 0
+   }
+  },
+  "p0345": {
+   "name": "Simone Giordano",
+   "number": 21,
+   "look": {
+    "skin": 2,
+    "hair": 5,
+    "hairColor": 1,
+    "beard": 0
+   }
+  },
+  "p0343": {
+   "name": "Zak Jules",
+   "number": 33,
+   "look": {
+    "skin": 3,
+    "hair": 1,
+    "hairColor": 0,
+    "beard": 2
+   }
+  },
+  "p0344": {
+   "name": "Jawad El Yamiq",
+   "number": 5,
+   "look": {
+    "skin": 3,
+    "hair": 4,
+    "hairColor": 2,
+    "beard": 0
+   }
+  },
+  "p0347": {
+   "name": "Anıl Yaşar",
+   "number": 4,
+   "look": {
+    "skin": 3,
+    "hair": 0,
+    "hairColor": 4,
+    "beard": 1
+   }
+  },
+  "p0412": {
+   "name": "Yiğit Demir",
+   "number": 27,
+   "look": {
+    "skin": 3,
+    "hair": 3,
+    "hairColor": 2,
+    "beard": 2
+   }
+  },
+  "p0350": {
+   "name": "Charles Yao",
+   "number": 15,
+   "look": {
+    "skin": 1,
+    "hair": 4,
+    "hairColor": 3,
+    "beard": 1
+   }
+  },
+  "p0351": {
+   "name": "David Costa",
+   "number": 8,
+   "look": {
+    "skin": 0,
+    "hair": 5,
+    "hairColor": 2,
+    "beard": 0
+   }
+  },
+  "p0349": {
+   "name": "Abdelhamid Sabiri",
+   "number": 10,
+   "look": {
+    "skin": 3,
+    "hair": 1,
+    "hairColor": 0,
+    "beard": 2
+   }
+  },
+  "p0360": {
+   "name": "Chandrel Massanga",
+   "number": 88,
+   "look": {
+    "skin": 2,
+    "hair": 5,
+    "hairColor": 2,
+    "beard": 0
+   }
+  },
+  "p0355": {
+   "name": "Hamza Akman",
+   "number": 18,
+   "look": {
+    "skin": 2,
+    "hair": 1,
+    "hairColor": 2,
+    "beard": 2
+   }
+  },
+  "p0378": {
+   "name": "Taşkın İlter",
+   "number": 28,
+   "look": {
+    "skin": 1,
+    "hair": 0,
+    "hairColor": 4,
+    "beard": 1
+   }
+  },
+  "p0358": {
+   "name": "Halil Balta",
+   "number": 56,
+   "look": {
+    "skin": 3,
+    "hair": 3,
+    "hairColor": 4,
+    "beard": 2
+   }
+  },
+  "p0356": {
+   "name": "Ahmed Abdullahi",
+   "number": 29,
+   "look": {
+    "skin": 0,
+    "hair": 2,
+    "hairColor": 0,
+    "beard": 1
+   }
+  },
+  "p0354": {
+   "name": "Bilal Boutobba",
+   "number": 98,
+   "look": {
+    "skin": 2,
+    "hair": 2,
+    "hairColor": 3,
+    "beard": 2
+   }
+  },
+  "p0357": {
+   "name": "Yusuf Barasi",
+   "number": 9,
+   "look": {
+    "skin": 0,
+    "hair": 2,
+    "hairColor": 1,
+    "beard": 1
+   }
+  },
+  "p0353": {
+   "name": "Konrad Michalak",
+   "number": 77,
+   "look": {
+    "skin": 2,
+    "hair": 3,
+    "hairColor": 2,
+    "beard": 2
+   }
+  },
+  "p0413": {
+   "name": "Mete Demir",
+   "number": 70,
+   "look": {
+    "skin": 3,
+    "hair": 0,
+    "hairColor": 4,
+    "beard": 1
+   }
+  },
+  "p0008": {
+   "name": "Eren Elmalı",
+   "number": 31,
+   "look": {
+    "skin": 0,
+    "hair": 0,
+    "hairColor": 2,
+    "beard": 0
+   }
+  },
+  "p0065": {
+   "name": "Stefan Savic",
+   "number": 9,
+   "look": {
+    "skin": 0,
+    "hair": 5,
+    "hairColor": 3,
+    "beard": 2
+   }
+  },
+  "p0075": {
+   "name": "Metehan Mimaroğlu",
+   "number": 2,
+   "look": {
+    "skin": 0,
+    "hair": 5,
+    "hairColor": 0,
+    "beard": 2
+   }
+  },
+  "p0046": {
+   "name": "Rıdvan Yılmaz",
+   "number": 14,
+   "look": {
+    "skin": 3,
+    "hair": 3,
+    "hairColor": 3,
+    "beard": 1
+   }
+  },
+  "p0054": {
+   "name": "İlhan Fakılı",
+   "number": 18,
+   "look": {
+    "skin": 2,
+    "hair": 5,
+    "hairColor": 0,
+    "beard": 2
+   }
+  },
+  "p0022": {
+   "name": "Mert Günok",
+   "number": 13,
+   "look": {
+    "skin": 1,
+    "hair": 5,
+    "hairColor": 3,
+    "beard": 2
+   }
+  },
+  "p0026": {
+   "name": "Peprah Oppong",
+   "number": 15,
+   "look": {
+    "skin": 3,
+    "hair": 2,
+    "hairColor": 1,
+    "beard": 2
+   }
+  },
+  "p0037": {
+   "name": "Romelu Lukaku",
+   "number": 16,
+   "look": {
+    "skin": 0,
+    "hair": 4,
+    "hairColor": 4,
+    "beard": 0
+   }
+  },
+  "p0094": {
+   "name": "Berk Kızıldemir",
+   "number": 11,
+   "look": {
+    "skin": 1,
+    "hair": 5,
+    "hairColor": 0,
+    "beard": 1
+   }
+  },
+  "p0107": {
+   "name": "Ousseynou Ba",
+   "number": 31,
+   "look": {
+    "skin": 2,
+    "hair": 2,
+    "hairColor": 3,
+    "beard": 1
+   }
+  },
+  "p0108": {
+   "name": "Onur Bulut",
+   "number": 12,
+   "look": {
+    "skin": 3,
+    "hair": 0,
+    "hairColor": 3,
+    "beard": 1
+   }
+  },
+  "p0113": {
+   "name": "Edin Visca",
+   "number": 10,
+   "look": {
+    "skin": 3,
+    "hair": 1,
+    "hairColor": 3,
+    "beard": 2
+   }
+  },
+  "p0142": {
+   "name": "Erhan Erentürk",
+   "number": 30,
+   "look": {
+    "skin": 2,
+    "hair": 1,
+    "hairColor": 1,
+    "beard": 1
+   }
+  },
+  "p0369": {
+   "name": "Arda Şengül",
+   "number": 20,
+   "look": {
+    "skin": 3,
+    "hair": 5,
+    "hairColor": 2,
+    "beard": 2
+   }
+  },
+  "p0158": {
+   "name": "Mame Thiam",
+   "number": 13,
+   "look": {
+    "skin": 2,
+    "hair": 2,
+    "hairColor": 3,
+    "beard": 2
+   }
+  },
+  "p0163": {
+   "name": "Claudio Winck",
+   "number": 13,
+   "look": {
+    "skin": 1,
+    "hair": 4,
+    "hairColor": 4,
+    "beard": 0
+   }
+  },
+  "p0172": {
+   "name": "Ali Yavuz Kol",
+   "number": 10,
+   "look": {
+    "skin": 2,
+    "hair": 1,
+    "hairColor": 3,
+    "beard": 1
+   }
+  },
+  "p0173": {
+   "name": "Fousseni Diabate",
+   "number": 11,
+   "look": {
+    "skin": 2,
+    "hair": 2,
+    "hairColor": 1,
+    "beard": 1
+   }
+  },
+  "p0131": {
+   "name": "Efkan Bekiroğlu",
+   "number": 6,
+   "look": {
+    "skin": 1,
+    "hair": 2,
+    "hairColor": 3,
+    "beard": 0
+   }
+  },
+  "p0135": {
+   "name": "Gökdeniz Bayrakdar",
+   "number": 30,
+   "look": {
+    "skin": 2,
+    "hair": 0,
+    "hairColor": 0,
+    "beard": 2
+   }
+  },
+  "p0236": {
+   "name": "Ali Sowe",
+   "number": 14,
+   "look": {
+    "skin": 2,
+    "hair": 1,
+    "hairColor": 4,
+    "beard": 0
+   }
+  },
+  "p0188": {
+   "name": "Bedirhan Özyurt",
+   "number": 15,
+   "look": {
+    "skin": 2,
+    "hair": 4,
+    "hairColor": 4,
+    "beard": 0
+   }
+  },
+  "p0194": {
+   "name": "Paolo Fernandes",
+   "number": 16,
+   "look": {
+    "skin": 0,
+    "hair": 5,
+    "hairColor": 2,
+    "beard": 1
+   }
+  },
+  "p0196": {
+   "name": "Ui-jo Hwang",
+   "number": 7,
+   "look": {
+    "skin": 0,
+    "hair": 4,
+    "hairColor": 4,
+    "beard": 1
+   }
+  },
+  "p0200": {
+   "name": "Omar Ben Ali",
+   "number": 18,
+   "look": {
+    "skin": 3,
+    "hair": 5,
+    "hairColor": 2,
+    "beard": 0
+   }
+  },
+  "p0299": {
+   "name": "Deniz Türüç",
+   "number": 2,
+   "look": {
+    "skin": 2,
+    "hair": 2,
+    "hairColor": 4,
+    "beard": 2
+   }
+  },
+  "p0252": {
+   "name": "Makana Baku",
+   "number": 4,
+   "look": {
+    "skin": 2,
+    "hair": 2,
+    "hairColor": 2,
+    "beard": 2
+   }
+  },
+  "p0209": {
+   "name": "Alexandru Maxim",
+   "number": 24,
+   "look": {
+    "skin": 2,
+    "hair": 3,
+    "hairColor": 1,
+    "beard": 2
+   }
+  },
+  "p0268": {
+   "name": "Abdurrahim Dursun",
+   "number": 4,
+   "look": {
+    "skin": 2,
+    "hair": 4,
+    "hairColor": 4,
+    "beard": 2
+   }
+  },
+  "p0377": {
+   "name": "Fıratcan Üzüm",
+   "number": 17,
+   "look": {
+    "skin": 1,
+    "hair": 3,
+    "hairColor": 3,
+    "beard": 1
+   }
+  },
+  "p0308": {
+   "name": "Enes Albak",
+   "number": 3,
+   "look": {
+    "skin": 3,
+    "hair": 3,
+    "hairColor": 4,
+    "beard": 1
+   }
+  },
+  "p0319": {
+   "name": "Emre Kılınç",
+   "number": 6,
+   "look": {
+    "skin": 3,
+    "hair": 5,
+    "hairColor": 4,
+    "beard": 1
+   }
+  },
+  "p0317": {
+   "name": "Fatih Kaya",
+   "number": 19,
+   "look": {
+    "skin": 0,
+    "hair": 2,
+    "hairColor": 0,
+    "beard": 1
+   }
+  },
+  "p0323": {
+   "name": "Orhan Ovacıklı",
+   "number": 23,
+   "look": {
+    "skin": 0,
+    "hair": 3,
+    "hairColor": 3,
+    "beard": 1
+   }
+  },
+  "p0337": {
+   "name": "Eren Tozlu",
+   "number": 25,
+   "look": {
+    "skin": 3,
+    "hair": 2,
+    "hairColor": 1,
+    "beard": 2
+   }
+  },
+  "p0330": {
+   "name": "Martin Rodriguez",
+   "number": 15,
+   "look": {
+    "skin": 0,
+    "hair": 4,
+    "hairColor": 0,
+    "beard": 1
+   }
+  },
+  "p0348": {
+   "name": "Arda Yavuz",
+   "number": 2,
+   "look": {
+    "skin": 1,
+    "hair": 4,
+    "hairColor": 4,
+    "beard": 0
+   }
+  },
+  "p0379": {
+   "name": "Christ Sadia",
+   "number": 15,
+   "look": {
+    "skin": 1,
+    "hair": 5,
+    "hairColor": 2,
+    "beard": 1
+   }
+  },
+  "p0352": {
+   "name": "Lenny Pintor",
+   "number": 16,
+   "look": {
+    "skin": 3,
+    "hair": 3,
+    "hairColor": 0,
+    "beard": 2
+   }
+  }
+ }
+}

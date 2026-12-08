@@ -1,0 +1,5304 @@
+{
+ "clubs": [
+  {
+   "id": "c01",
+   "tier": 5
+  },
+  {
+   "id": "c03",
+   "tier": 5
+  },
+  {
+   "id": "c02",
+   "tier": 5
+  },
+  {
+   "id": "c04",
+   "tier": 4
+  },
+  {
+   "id": "c06",
+   "tier": 4
+  },
+  {
+   "id": "c07",
+   "tier": 4
+  },
+  {
+   "id": "c08",
+   "tier": 3
+  },
+  {
+   "id": "c16",
+   "tier": 3
+  },
+  {
+   "id": "c12",
+   "tier": 3
+  },
+  {
+   "id": "c09",
+   "tier": 3
+  },
+  {
+   "id": "c15",
+   "tier": 3
+  },
+  {
+   "id": "c05",
+   "tier": 2
+  },
+  {
+   "id": "c10",
+   "tier": 2
+  },
+  {
+   "id": "c11",
+   "tier": 2
+  },
+  {
+   "id": "c14",
+   "tier": 2
+  },
+  {
+   "id": "c13",
+   "tier": 1
+  },
+  {
+   "id": "c17",
+   "tier": 1
+  },
+  {
+   "id": "c18",
+   "tier": 1
+  }
+ ],
+ "cards": [
+  {
+   "id": "p0001",
+   "club": "c01",
+   "pos": "gk",
+   "rarity": "legendary",
+   "attrs": {
+    "sht": 14,
+    "pas": 67,
+    "def": 59,
+    "pac": 66,
+    "gk": 93
+   }
+  },
+  {
+   "id": "p0002",
+   "club": "c01",
+   "pos": "gk",
+   "rarity": "rare",
+   "attrs": {
+    "sht": 13,
+    "pas": 53,
+    "def": 41,
+    "pac": 49,
+    "gk": 75
+   }
+  },
+  {
+   "id": "p0007",
+   "club": "c01",
+   "pos": "def",
+   "rarity": "legendary",
+   "attrs": {
+    "sht": 65,
+    "pas": 81,
+    "def": 92,
+    "pac": 85,
+    "gk": 10
+   }
+  },
+  {
+   "id": "p0380",
+   "club": "c01",
+   "pos": "def",
+   "rarity": "epic",
+   "attrs": {
+    "sht": 63,
+    "pas": 79,
+    "def": 91,
+    "pac": 83,
+    "gk": 10
+   }
+  },
+  {
+   "id": "p0003",
+   "club": "c01",
+   "pos": "def",
+   "rarity": "epic",
+   "attrs": {
+    "sht": 61,
+    "pas": 76,
+    "def": 92,
+    "pac": 86,
+    "gk": 9
+   }
+  },
+  {
+   "id": "p0005",
+   "club": "c01",
+   "pos": "def",
+   "rarity": "epic",
+   "attrs": {
+    "sht": 58,
+    "pas": 77,
+    "def": 89,
+    "pac": 84,
+    "gk": 11
+   }
+  },
+  {
+   "id": "p0006",
+   "club": "c01",
+   "pos": "def",
+   "rarity": "epic",
+   "attrs": {
+    "sht": 55,
+    "pas": 74,
+    "def": 85,
+    "pac": 77,
+    "gk": 10
+   }
+  },
+  {
+   "id": "p0004",
+   "club": "c01",
+   "pos": "def",
+   "rarity": "rare",
+   "attrs": {
+    "sht": 54,
+    "pas": 68,
+    "def": 84,
+    "pac": 76,
+    "gk": 11
+   }
+  },
+  {
+   "id": "p0019",
+   "club": "c01",
+   "pos": "mid",
+   "rarity": "legendary",
+   "attrs": {
+    "sht": 81,
+    "pas": 95,
+    "def": 81,
+    "pac": 88,
+    "gk": 12
+   }
+  },
+  {
+   "id": "p0010",
+   "club": "c01",
+   "pos": "mid",
+   "rarity": "legendary",
+   "attrs": {
+    "sht": 84,
+    "pas": 91,
+    "def": 85,
+    "pac": 89,
+    "gk": 9
+   }
+  },
+  {
+   "id": "p0014",
+   "club": "c01",
+   "pos": "mid",
+   "rarity": "epic",
+   "attrs": {
+    "sht": 79,
+    "pas": 91,
+    "def": 82,
+    "pac": 88,
+    "gk": 11
+   }
+  },
+  {
+   "id": "p0011",
+   "club": "c01",
+   "pos": "mid",
+   "rarity": "epic",
+   "attrs": {
+    "sht": 76,
+    "pas": 84,
+    "def": 72,
+    "pac": 80,
+    "gk": 10
+   }
+  },
+  {
+   "id": "p0361",
+   "club": "c01",
+   "pos": "mid",
+   "rarity": "epic",
+   "attrs": {
+    "sht": 70,
+    "pas": 79,
+    "def": 70,
+    "pac": 78,
+    "gk": 10
+   }
+  },
+  {
+   "id": "p0013",
+   "club": "c01",
+   "pos": "mid",
+   "rarity": "rare",
+   "attrs": {
+    "sht": 65,
+    "pas": 79,
+    "def": 65,
+    "pac": 74,
+    "gk": 12
+   }
+  },
+  {
+   "id": "p0015",
+   "club": "c01",
+   "pos": "mid",
+   "rarity": "common",
+   "attrs": {
+    "sht": 63,
+    "pas": 70,
+    "def": 62,
+    "pac": 65,
+    "gk": 8
+   }
+  },
+  {
+   "id": "p0016",
+   "club": "c01",
+   "pos": "fwd",
+   "rarity": "legendary",
+   "attrs": {
+    "sht": 93,
+    "pas": 84,
+    "def": 64,
+    "pac": 92,
+    "gk": 9
+   }
+  },
+  {
+   "id": "p0018",
+   "club": "c01",
+   "pos": "fwd",
+   "rarity": "epic",
+   "attrs": {
+    "sht": 89,
+    "pas": 82,
+    "def": 60,
+    "pac": 86,
+    "gk": 12
+   }
+  },
+  {
+   "id": "p0009",
+   "club": "c01",
+   "pos": "fwd",
+   "rarity": "epic",
+   "attrs": {
+    "sht": 90,
+    "pas": 77,
+    "def": 56,
+    "pac": 85,
+    "gk": 12
+   }
+  },
+  {
+   "id": "p0020",
+   "club": "c01",
+   "pos": "fwd",
+   "rarity": "epic",
+   "attrs": {
+    "sht": 83,
+    "pas": 73,
+    "def": 53,
+    "pac": 83,
+    "gk": 9
+   }
+  },
+  {
+   "id": "p0012",
+   "club": "c01",
+   "pos": "fwd",
+   "rarity": "epic",
+   "attrs": {
+    "sht": 82,
+    "pas": 73,
+    "def": 52,
+    "pac": 78,
+    "gk": 9
+   }
+  },
+  {
+   "id": "p0041",
+   "club": "c03",
+   "pos": "gk",
+   "rarity": "epic",
+   "attrs": {
+    "sht": 16,
+    "pas": 64,
+    "def": 54,
+    "pac": 65,
+    "gk": 92
+   }
+  },
+  {
+   "id": "p0042",
+   "club": "c03",
+   "pos": "gk",
+   "rarity": "rare",
+   "attrs": {
+    "sht": 15,
+    "pas": 53,
+    "def": 43,
+    "pac": 52,
+    "gk": 76
+   }
+  },
+  {
+   "id": "p0044",
+   "club": "c03",
+   "pos": "def",
+   "rarity": "epic",
+   "attrs": {
+    "sht": 59,
+    "pas": 76,
+    "def": 90,
+    "pac": 82,
+    "gk": 10
+   }
+  },
+  {
+   "id": "p0048",
+   "club": "c03",
+   "pos": "def",
+   "rarity": "epic",
+   "attrs": {
+    "sht": 59,
+    "pas": 76,
+    "def": 91,
+    "pac": 80,
+    "gk": 8
+   }
+  },
+  {
+   "id": "p0045",
+   "club": "c03",
+   "pos": "def",
+   "rarity": "epic",
+   "attrs": {
+    "sht": 58,
+    "pas": 71,
+    "def": 85,
+    "pac": 78,
+    "gk": 11
+   }
+  },
+  {
+   "id": "p0047",
+   "club": "c03",
+   "pos": "def",
+   "rarity": "epic",
+   "attrs": {
+    "sht": 57,
+    "pas": 71,
+    "def": 87,
+    "pac": 76,
+    "gk": 8
+   }
+  },
+  {
+   "id": "p0381",
+   "club": "c03",
+   "pos": "def",
+   "rarity": "epic",
+   "attrs": {
+    "sht": 54,
+    "pas": 71,
+    "def": 84,
+    "pac": 80,
+    "gk": 10
+   }
+  },
+  {
+   "id": "p0043",
+   "club": "c03",
+   "pos": "def",
+   "rarity": "epic",
+   "attrs": {
+    "sht": 55,
+    "pas": 71,
+    "def": 83,
+    "pac": 78,
+    "gk": 8
+   }
+  },
+  {
+   "id": "p0060",
+   "club": "c03",
+   "pos": "mid",
+   "rarity": "legendary",
+   "attrs": {
+    "sht": 85,
+    "pas": 92,
+    "def": 82,
+    "pac": 88,
+    "gk": 11
+   }
+  },
+  {
+   "id": "p0055",
+   "club": "c03",
+   "pos": "mid",
+   "rarity": "epic",
+   "attrs": {
+    "sht": 78,
+    "pas": 86,
+    "def": 77,
+    "pac": 82,
+    "gk": 8
+   }
+  },
+  {
+   "id": "p0050",
+   "club": "c03",
+   "pos": "mid",
+   "rarity": "epic",
+   "attrs": {
+    "sht": 75,
+    "pas": 84,
+    "def": 75,
+    "pac": 81,
+    "gk": 10
+   }
+  },
+  {
+   "id": "p0053",
+   "club": "c03",
+   "pos": "mid",
+   "rarity": "epic",
+   "attrs": {
+    "sht": 71,
+    "pas": 79,
+    "def": 71,
+    "pac": 78,
+    "gk": 12
+   }
+  },
+  {
+   "id": "p0364",
+   "club": "c03",
+   "pos": "mid",
+   "rarity": "epic",
+   "attrs": {
+    "sht": 69,
+    "pas": 80,
+    "def": 70,
+    "pac": 76,
+    "gk": 12
+   }
+  },
+  {
+   "id": "p0365",
+   "club": "c03",
+   "pos": "mid",
+   "rarity": "rare",
+   "attrs": {
+    "sht": 64,
+    "pas": 72,
+    "def": 65,
+    "pac": 68,
+    "gk": 11
+   }
+  },
+  {
+   "id": "p0056",
+   "club": "c03",
+   "pos": "fwd",
+   "rarity": "epic",
+   "attrs": {
+    "sht": 87,
+    "pas": 76,
+    "def": 56,
+    "pac": 85,
+    "gk": 8
+   }
+  },
+  {
+   "id": "p0051",
+   "club": "c03",
+   "pos": "fwd",
+   "rarity": "epic",
+   "attrs": {
+    "sht": 87,
+    "pas": 78,
+    "def": 58,
+    "pac": 82,
+    "gk": 11
+   }
+  },
+  {
+   "id": "p0049",
+   "club": "c03",
+   "pos": "fwd",
+   "rarity": "epic",
+   "attrs": {
+    "sht": 84,
+    "pas": 75,
+    "def": 52,
+    "pac": 80,
+    "gk": 9
+   }
+  },
+  {
+   "id": "p0057",
+   "club": "c03",
+   "pos": "fwd",
+   "rarity": "epic",
+   "attrs": {
+    "sht": 85,
+    "pas": 72,
+    "def": 55,
+    "pac": 80,
+    "gk": 8
+   }
+  },
+  {
+   "id": "p0058",
+   "club": "c03",
+   "pos": "fwd",
+   "rarity": "rare",
+   "attrs": {
+    "sht": 78,
+    "pas": 69,
+    "def": 49,
+    "pac": 75,
+    "gk": 8
+   }
+  },
+  {
+   "id": "p0052",
+   "club": "c03",
+   "pos": "fwd",
+   "rarity": "rare",
+   "attrs": {
+    "sht": 80,
+    "pas": 69,
+    "def": 49,
+    "pac": 74,
+    "gk": 9
+   }
+  },
+  {
+   "id": "p0021",
+   "club": "c02",
+   "pos": "gk",
+   "rarity": "epic",
+   "attrs": {
+    "sht": 15,
+    "pas": 65,
+    "def": 51,
+    "pac": 61,
+    "gk": 86
+   }
+  },
+  {
+   "id": "p0382",
+   "club": "c02",
+   "pos": "gk",
+   "rarity": "common",
+   "attrs": {
+    "sht": 15,
+    "pas": 42,
+    "def": 30,
+    "pac": 39,
+    "gk": 67
+   }
+  },
+  {
+   "id": "p0025",
+   "club": "c02",
+   "pos": "def",
+   "rarity": "legendary",
+   "attrs": {
+    "sht": 63,
+    "pas": 80,
+    "def": 90,
+    "pac": 86,
+    "gk": 11
+   }
+  },
+  {
+   "id": "p0024",
+   "club": "c02",
+   "pos": "def",
+   "rarity": "epic",
+   "attrs": {
+    "sht": 57,
+    "pas": 76,
+    "def": 85,
+    "pac": 80,
+    "gk": 11
+   }
+  },
+  {
+   "id": "p0023",
+   "club": "c02",
+   "pos": "def",
+   "rarity": "epic",
+   "attrs": {
+    "sht": 54,
+    "pas": 74,
+    "def": 84,
+    "pac": 77,
+    "gk": 10
+   }
+  },
+  {
+   "id": "p0383",
+   "club": "c02",
+   "pos": "def",
+   "rarity": "epic",
+   "attrs": {
+    "sht": 55,
+    "pas": 73,
+    "def": 84,
+    "pac": 76,
+    "gk": 8
+   }
+  },
+  {
+   "id": "p0028",
+   "club": "c02",
+   "pos": "def",
+   "rarity": "rare",
+   "attrs": {
+    "sht": 49,
+    "pas": 69,
+    "def": 83,
+    "pac": 76,
+    "gk": 8
+   }
+  },
+  {
+   "id": "p0027",
+   "club": "c02",
+   "pos": "def",
+   "rarity": "rare",
+   "attrs": {
+    "sht": 48,
+    "pas": 66,
+    "def": 80,
+    "pac": 75,
+    "gk": 11
+   }
+  },
+  {
+   "id": "p0030",
+   "club": "c02",
+   "pos": "mid",
+   "rarity": "epic",
+   "attrs": {
+    "sht": 85,
+    "pas": 92,
+    "def": 82,
+    "pac": 88,
+    "gk": 8
+   }
+  },
+  {
+   "id": "p0033",
+   "club": "c02",
+   "pos": "mid",
+   "rarity": "epic",
+   "attrs": {
+    "sht": 76,
+    "pas": 87,
+    "def": 80,
+    "pac": 84,
+    "gk": 9
+   }
+  },
+  {
+   "id": "p0029",
+   "club": "c02",
+   "pos": "mid",
+   "rarity": "epic",
+   "attrs": {
+    "sht": 74,
+    "pas": 84,
+    "def": 75,
+    "pac": 81,
+    "gk": 11
+   }
+  },
+  {
+   "id": "p0031",
+   "club": "c02",
+   "pos": "mid",
+   "rarity": "epic",
+   "attrs": {
+    "sht": 69,
+    "pas": 80,
+    "def": 67,
+    "pac": 73,
+    "gk": 12
+   }
+  },
+  {
+   "id": "p0366",
+   "club": "c02",
+   "pos": "mid",
+   "rarity": "rare",
+   "attrs": {
+    "sht": 68,
+    "pas": 75,
+    "def": 67,
+    "pac": 69,
+    "gk": 9
+   }
+  },
+  {
+   "id": "p0040",
+   "club": "c02",
+   "pos": "mid",
+   "rarity": "rare",
+   "attrs": {
+    "sht": 65,
+    "pas": 73,
+    "def": 63,
+    "pac": 71,
+    "gk": 10
+   }
+  },
+  {
+   "id": "p0035",
+   "club": "c02",
+   "pos": "mid",
+   "rarity": "common",
+   "attrs": {
+    "sht": 46,
+    "pas": 56,
+    "def": 50,
+    "pac": 51,
+    "gk": 10
+   }
+  },
+  {
+   "id": "p0038",
+   "club": "c02",
+   "pos": "fwd",
+   "rarity": "legendary",
+   "attrs": {
+    "sht": 89,
+    "pas": 81,
+    "def": 59,
+    "pac": 87,
+    "gk": 10
+   }
+  },
+  {
+   "id": "p0034",
+   "club": "c02",
+   "pos": "fwd",
+   "rarity": "epic",
+   "attrs": {
+    "sht": 86,
+    "pas": 75,
+    "def": 57,
+    "pac": 83,
+    "gk": 10
+   }
+  },
+  {
+   "id": "p0032",
+   "club": "c02",
+   "pos": "fwd",
+   "rarity": "epic",
+   "attrs": {
+    "sht": 84,
+    "pas": 72,
+    "def": 56,
+    "pac": 82,
+    "gk": 10
+   }
+  },
+  {
+   "id": "p0039",
+   "club": "c02",
+   "pos": "fwd",
+   "rarity": "epic",
+   "attrs": {
+    "sht": 81,
+    "pas": 71,
+    "def": 52,
+    "pac": 76,
+    "gk": 10
+   }
+  },
+  {
+   "id": "p0036",
+   "club": "c02",
+   "pos": "fwd",
+   "rarity": "rare",
+   "attrs": {
+    "sht": 76,
+    "pas": 68,
+    "def": 46,
+    "pac": 74,
+    "gk": 12
+   }
+  },
+  {
+   "id": "p0061",
+   "club": "c04",
+   "pos": "gk",
+   "rarity": "epic",
+   "attrs": {
+    "sht": 17,
+    "pas": 62,
+    "def": 52,
+    "pac": 64,
+    "gk": 89
+   }
+  },
+  {
+   "id": "p0062",
+   "club": "c04",
+   "pos": "gk",
+   "rarity": "common",
+   "attrs": {
+    "sht": 14,
+    "pas": 45,
+    "def": 33,
+    "pac": 45,
+    "gk": 67
+   }
+  },
+  {
+   "id": "p0063",
+   "club": "c04",
+   "pos": "def",
+   "rarity": "legendary",
+   "attrs": {
+    "sht": 62,
+    "pas": 81,
+    "def": 93,
+    "pac": 86,
+    "gk": 12
+   }
+  },
+  {
+   "id": "p0064",
+   "club": "c04",
+   "pos": "def",
+   "rarity": "epic",
+   "attrs": {
+    "sht": 58,
+    "pas": 76,
+    "def": 87,
+    "pac": 83,
+    "gk": 12
+   }
+  },
+  {
+   "id": "p0067",
+   "club": "c04",
+   "pos": "def",
+   "rarity": "epic",
+   "attrs": {
+    "sht": 56,
+    "pas": 73,
+    "def": 85,
+    "pac": 78,
+    "gk": 11
+   }
+  },
+  {
+   "id": "p0068",
+   "club": "c04",
+   "pos": "def",
+   "rarity": "epic",
+   "attrs": {
+    "sht": 55,
+    "pas": 72,
+    "def": 85,
+    "pac": 81,
+    "gk": 8
+   }
+  },
+  {
+   "id": "p0066",
+   "club": "c04",
+   "pos": "def",
+   "rarity": "rare",
+   "attrs": {
+    "sht": 51,
+    "pas": 69,
+    "def": 82,
+    "pac": 71,
+    "gk": 12
+   }
+  },
+  {
+   "id": "p0384",
+   "club": "c04",
+   "pos": "def",
+   "rarity": "rare",
+   "attrs": {
+    "sht": 49,
+    "pas": 64,
+    "def": 78,
+    "pac": 69,
+    "gk": 12
+   }
+  },
+  {
+   "id": "p0069",
+   "club": "c04",
+   "pos": "mid",
+   "rarity": "epic",
+   "attrs": {
+    "sht": 78,
+    "pas": 85,
+    "def": 77,
+    "pac": 81,
+    "gk": 9
+   }
+  },
+  {
+   "id": "p0071",
+   "club": "c04",
+   "pos": "mid",
+   "rarity": "epic",
+   "attrs": {
+    "sht": 75,
+    "pas": 83,
+    "def": 74,
+    "pac": 79,
+    "gk": 8
+   }
+  },
+  {
+   "id": "p0074",
+   "club": "c04",
+   "pos": "mid",
+   "rarity": "epic",
+   "attrs": {
+    "sht": 74,
+    "pas": 80,
+    "def": 72,
+    "pac": 79,
+    "gk": 11
+   }
+  },
+  {
+   "id": "p0362",
+   "club": "c04",
+   "pos": "mid",
+   "rarity": "rare",
+   "attrs": {
+    "sht": 63,
+    "pas": 72,
+    "def": 62,
+    "pac": 69,
+    "gk": 12
+   }
+  },
+  {
+   "id": "p0073",
+   "club": "c04",
+   "pos": "mid",
+   "rarity": "common",
+   "attrs": {
+    "sht": 62,
+    "pas": 72,
+    "def": 63,
+    "pac": 65,
+    "gk": 9
+   }
+  },
+  {
+   "id": "p0363",
+   "club": "c04",
+   "pos": "mid",
+   "rarity": "common",
+   "attrs": {
+    "sht": 59,
+    "pas": 68,
+    "def": 58,
+    "pac": 62,
+    "gk": 8
+   }
+  },
+  {
+   "id": "p0385",
+   "club": "c04",
+   "pos": "mid",
+   "rarity": "common",
+   "attrs": {
+    "sht": 55,
+    "pas": 65,
+    "def": 56,
+    "pac": 62,
+    "gk": 11
+   }
+  },
+  {
+   "id": "p0076",
+   "club": "c04",
+   "pos": "fwd",
+   "rarity": "epic",
+   "attrs": {
+    "sht": 85,
+    "pas": 78,
+    "def": 56,
+    "pac": 84,
+    "gk": 9
+   }
+  },
+  {
+   "id": "p0080",
+   "club": "c04",
+   "pos": "fwd",
+   "rarity": "epic",
+   "attrs": {
+    "sht": 85,
+    "pas": 76,
+    "def": 56,
+    "pac": 80,
+    "gk": 12
+   }
+  },
+  {
+   "id": "p0070",
+   "club": "c04",
+   "pos": "fwd",
+   "rarity": "epic",
+   "attrs": {
+    "sht": 84,
+    "pas": 75,
+    "def": 51,
+    "pac": 81,
+    "gk": 10
+   }
+  },
+  {
+   "id": "p0072",
+   "club": "c04",
+   "pos": "fwd",
+   "rarity": "epic",
+   "attrs": {
+    "sht": 80,
+    "pas": 71,
+    "def": 49,
+    "pac": 77,
+    "gk": 11
+   }
+  },
+  {
+   "id": "p0077",
+   "club": "c04",
+   "pos": "fwd",
+   "rarity": "rare",
+   "attrs": {
+    "sht": 78,
+    "pas": 68,
+    "def": 48,
+    "pac": 75,
+    "gk": 11
+   }
+  },
+  {
+   "id": "p0101",
+   "club": "c06",
+   "pos": "gk",
+   "rarity": "epic",
+   "attrs": {
+    "sht": 17,
+    "pas": 56,
+    "def": 44,
+    "pac": 57,
+    "gk": 79
+   }
+  },
+  {
+   "id": "p0102",
+   "club": "c06",
+   "pos": "gk",
+   "rarity": "rare",
+   "attrs": {
+    "sht": 13,
+    "pas": 51,
+    "def": 38,
+    "pac": 48,
+    "gk": 74
+   }
+  },
+  {
+   "id": "p0103",
+   "club": "c06",
+   "pos": "def",
+   "rarity": "epic",
+   "attrs": {
+    "sht": 52,
+    "pas": 70,
+    "def": 83,
+    "pac": 75,
+    "gk": 10
+   }
+  },
+  {
+   "id": "p0104",
+   "club": "c06",
+   "pos": "def",
+   "rarity": "rare",
+   "attrs": {
+    "sht": 51,
+    "pas": 65,
+    "def": 82,
+    "pac": 75,
+    "gk": 9
+   }
+  },
+  {
+   "id": "p0105",
+   "club": "c06",
+   "pos": "def",
+   "rarity": "rare",
+   "attrs": {
+    "sht": 46,
+    "pas": 66,
+    "def": 79,
+    "pac": 68,
+    "gk": 8
+   }
+  },
+  {
+   "id": "p0106",
+   "club": "c06",
+   "pos": "def",
+   "rarity": "rare",
+   "attrs": {
+    "sht": 46,
+    "pas": 62,
+    "def": 78,
+    "pac": 68,
+    "gk": 8
+   }
+  },
+  {
+   "id": "p0386",
+   "club": "c06",
+   "pos": "def",
+   "rarity": "common",
+   "attrs": {
+    "sht": 42,
+    "pas": 60,
+    "def": 73,
+    "pac": 66,
+    "gk": 12
+   }
+  },
+  {
+   "id": "p0387",
+   "club": "c06",
+   "pos": "def",
+   "rarity": "common",
+   "attrs": {
+    "sht": 41,
+    "pas": 60,
+    "def": 71,
+    "pac": 66,
+    "gk": 9
+   }
+  },
+  {
+   "id": "p0115",
+   "club": "c06",
+   "pos": "mid",
+   "rarity": "rare",
+   "attrs": {
+    "sht": 66,
+    "pas": 76,
+    "def": 65,
+    "pac": 73,
+    "gk": 8
+   }
+  },
+  {
+   "id": "p0109",
+   "club": "c06",
+   "pos": "mid",
+   "rarity": "rare",
+   "attrs": {
+    "sht": 62,
+    "pas": 72,
+    "def": 66,
+    "pac": 68,
+    "gk": 12
+   }
+  },
+  {
+   "id": "p0111",
+   "club": "c06",
+   "pos": "mid",
+   "rarity": "rare",
+   "attrs": {
+    "sht": 64,
+    "pas": 71,
+    "def": 64,
+    "pac": 66,
+    "gk": 10
+   }
+  },
+  {
+   "id": "p0367",
+   "club": "c06",
+   "pos": "mid",
+   "rarity": "common",
+   "attrs": {
+    "sht": 57,
+    "pas": 66,
+    "def": 59,
+    "pac": 62,
+    "gk": 11
+   }
+  },
+  {
+   "id": "p0368",
+   "club": "c06",
+   "pos": "mid",
+   "rarity": "common",
+   "attrs": {
+    "sht": 46,
+    "pas": 59,
+    "def": 49,
+    "pac": 50,
+    "gk": 9
+   }
+  },
+  {
+   "id": "p0118",
+   "club": "c06",
+   "pos": "fwd",
+   "rarity": "epic",
+   "attrs": {
+    "sht": 77,
+    "pas": 67,
+    "def": 51,
+    "pac": 76,
+    "gk": 10
+   }
+  },
+  {
+   "id": "p0116",
+   "club": "c06",
+   "pos": "fwd",
+   "rarity": "rare",
+   "attrs": {
+    "sht": 80,
+    "pas": 68,
+    "def": 48,
+    "pac": 74,
+    "gk": 11
+   }
+  },
+  {
+   "id": "p0114",
+   "club": "c06",
+   "pos": "fwd",
+   "rarity": "rare",
+   "attrs": {
+    "sht": 78,
+    "pas": 69,
+    "def": 46,
+    "pac": 75,
+    "gk": 10
+   }
+  },
+  {
+   "id": "p0120",
+   "club": "c06",
+   "pos": "fwd",
+   "rarity": "rare",
+   "attrs": {
+    "sht": 75,
+    "pas": 64,
+    "def": 46,
+    "pac": 73,
+    "gk": 8
+   }
+  },
+  {
+   "id": "p0112",
+   "club": "c06",
+   "pos": "fwd",
+   "rarity": "rare",
+   "attrs": {
+    "sht": 72,
+    "pas": 65,
+    "def": 46,
+    "pac": 72,
+    "gk": 12
+   }
+  },
+  {
+   "id": "p0110",
+   "club": "c06",
+   "pos": "fwd",
+   "rarity": "common",
+   "attrs": {
+    "sht": 69,
+    "pas": 59,
+    "def": 40,
+    "pac": 69,
+    "gk": 9
+   }
+  },
+  {
+   "id": "p0117",
+   "club": "c06",
+   "pos": "fwd",
+   "rarity": "common",
+   "attrs": {
+    "sht": 69,
+    "pas": 57,
+    "def": 36,
+    "pac": 65,
+    "gk": 10
+   }
+  },
+  {
+   "id": "p0121",
+   "club": "c07",
+   "pos": "gk",
+   "rarity": "common",
+   "attrs": {
+    "sht": 13,
+    "pas": 42,
+    "def": 36,
+    "pac": 43,
+    "gk": 69
+   }
+  },
+  {
+   "id": "p0122",
+   "club": "c07",
+   "pos": "gk",
+   "rarity": "common",
+   "attrs": {
+    "sht": 16,
+    "pas": 41,
+    "def": 32,
+    "pac": 39,
+    "gk": 67
+   }
+  },
+  {
+   "id": "p0124",
+   "club": "c07",
+   "pos": "def",
+   "rarity": "rare",
+   "attrs": {
+    "sht": 53,
+    "pas": 69,
+    "def": 79,
+    "pac": 75,
+    "gk": 8
+   }
+  },
+  {
+   "id": "p0126",
+   "club": "c07",
+   "pos": "def",
+   "rarity": "rare",
+   "attrs": {
+    "sht": 52,
+    "pas": 65,
+    "def": 80,
+    "pac": 71,
+    "gk": 8
+   }
+  },
+  {
+   "id": "p0388",
+   "club": "c07",
+   "pos": "def",
+   "rarity": "common",
+   "attrs": {
+    "sht": 40,
+    "pas": 56,
+    "def": 69,
+    "pac": 60,
+    "gk": 11
+   }
+  },
+  {
+   "id": "p0127",
+   "club": "c07",
+   "pos": "def",
+   "rarity": "common",
+   "attrs": {
+    "sht": 38,
+    "pas": 55,
+    "def": 68,
+    "pac": 60,
+    "gk": 9
+   }
+  },
+  {
+   "id": "p0389",
+   "club": "c07",
+   "pos": "def",
+   "rarity": "common",
+   "attrs": {
+    "sht": 39,
+    "pas": 55,
+    "def": 68,
+    "pac": 62,
+    "gk": 8
+   }
+  },
+  {
+   "id": "p0128",
+   "club": "c07",
+   "pos": "def",
+   "rarity": "common",
+   "attrs": {
+    "sht": 26,
+    "pas": 41,
+    "def": 55,
+    "pac": 48,
+    "gk": 8
+   }
+  },
+  {
+   "id": "p0123",
+   "club": "c07",
+   "pos": "mid",
+   "rarity": "epic",
+   "attrs": {
+    "sht": 72,
+    "pas": 82,
+    "def": 74,
+    "pac": 80,
+    "gk": 8
+   }
+  },
+  {
+   "id": "p0130",
+   "club": "c07",
+   "pos": "mid",
+   "rarity": "epic",
+   "attrs": {
+    "sht": 72,
+    "pas": 82,
+    "def": 70,
+    "pac": 77,
+    "gk": 10
+   }
+  },
+  {
+   "id": "p0134",
+   "club": "c07",
+   "pos": "mid",
+   "rarity": "rare",
+   "attrs": {
+    "sht": 66,
+    "pas": 76,
+    "def": 70,
+    "pac": 75,
+    "gk": 10
+   }
+  },
+  {
+   "id": "p0132",
+   "club": "c07",
+   "pos": "mid",
+   "rarity": "common",
+   "attrs": {
+    "sht": 60,
+    "pas": 70,
+    "def": 59,
+    "pac": 68,
+    "gk": 12
+   }
+  },
+  {
+   "id": "p0133",
+   "club": "c07",
+   "pos": "mid",
+   "rarity": "common",
+   "attrs": {
+    "sht": 59,
+    "pas": 69,
+    "def": 60,
+    "pac": 67,
+    "gk": 12
+   }
+  },
+  {
+   "id": "p0125",
+   "club": "c07",
+   "pos": "mid",
+   "rarity": "common",
+   "attrs": {
+    "sht": 63,
+    "pas": 72,
+    "def": 60,
+    "pac": 65,
+    "gk": 9
+   }
+  },
+  {
+   "id": "p0129",
+   "club": "c07",
+   "pos": "mid",
+   "rarity": "common",
+   "attrs": {
+    "sht": 60,
+    "pas": 67,
+    "def": 58,
+    "pac": 64,
+    "gk": 11
+   }
+  },
+  {
+   "id": "p0136",
+   "club": "c07",
+   "pos": "fwd",
+   "rarity": "epic",
+   "attrs": {
+    "sht": 83,
+    "pas": 72,
+    "def": 50,
+    "pac": 80,
+    "gk": 11
+   }
+  },
+  {
+   "id": "p0138",
+   "club": "c07",
+   "pos": "fwd",
+   "rarity": "rare",
+   "attrs": {
+    "sht": 76,
+    "pas": 69,
+    "def": 47,
+    "pac": 76,
+    "gk": 12
+   }
+  },
+  {
+   "id": "p0137",
+   "club": "c07",
+   "pos": "fwd",
+   "rarity": "rare",
+   "attrs": {
+    "sht": 71,
+    "pas": 62,
+    "def": 41,
+    "pac": 68,
+    "gk": 11
+   }
+  },
+  {
+   "id": "p0139",
+   "club": "c07",
+   "pos": "fwd",
+   "rarity": "common",
+   "attrs": {
+    "sht": 72,
+    "pas": 63,
+    "def": 39,
+    "pac": 66,
+    "gk": 10
+   }
+  },
+  {
+   "id": "p0140",
+   "club": "c07",
+   "pos": "fwd",
+   "rarity": "common",
+   "attrs": {
+    "sht": 66,
+    "pas": 54,
+    "def": 34,
+    "pac": 63,
+    "gk": 11
+   }
+  },
+  {
+   "id": "p0141",
+   "club": "c08",
+   "pos": "gk",
+   "rarity": "common",
+   "attrs": {
+    "sht": 15,
+    "pas": 46,
+    "def": 35,
+    "pac": 44,
+    "gk": 68
+   }
+  },
+  {
+   "id": "p0390",
+   "club": "c08",
+   "pos": "gk",
+   "rarity": "common",
+   "attrs": {
+    "sht": 14,
+    "pas": 44,
+    "def": 34,
+    "pac": 45,
+    "gk": 68
+   }
+  },
+  {
+   "id": "p0145",
+   "club": "c08",
+   "pos": "def",
+   "rarity": "epic",
+   "attrs": {
+    "sht": 53,
+    "pas": 73,
+    "def": 86,
+    "pac": 76,
+    "gk": 9
+   }
+  },
+  {
+   "id": "p0144",
+   "club": "c08",
+   "pos": "def",
+   "rarity": "rare",
+   "attrs": {
+    "sht": 44,
+    "pas": 63,
+    "def": 76,
+    "pac": 69,
+    "gk": 10
+   }
+  },
+  {
+   "id": "p0147",
+   "club": "c08",
+   "pos": "def",
+   "rarity": "rare",
+   "attrs": {
+    "sht": 47,
+    "pas": 62,
+    "def": 78,
+    "pac": 68,
+    "gk": 11
+   }
+  },
+  {
+   "id": "p0143",
+   "club": "c08",
+   "pos": "def",
+   "rarity": "rare",
+   "attrs": {
+    "sht": 46,
+    "pas": 60,
+    "def": 76,
+    "pac": 69,
+    "gk": 8
+   }
+  },
+  {
+   "id": "p0148",
+   "club": "c08",
+   "pos": "def",
+   "rarity": "common",
+   "attrs": {
+    "sht": 41,
+    "pas": 60,
+    "def": 71,
+    "pac": 66,
+    "gk": 8
+   }
+  },
+  {
+   "id": "p0146",
+   "club": "c08",
+   "pos": "def",
+   "rarity": "common",
+   "attrs": {
+    "sht": 37,
+    "pas": 55,
+    "def": 67,
+    "pac": 61,
+    "gk": 10
+   }
+  },
+  {
+   "id": "p0149",
+   "club": "c08",
+   "pos": "mid",
+   "rarity": "epic",
+   "attrs": {
+    "sht": 70,
+    "pas": 80,
+    "def": 74,
+    "pac": 75,
+    "gk": 9
+   }
+  },
+  {
+   "id": "p0150",
+   "club": "c08",
+   "pos": "mid",
+   "rarity": "epic",
+   "attrs": {
+    "sht": 73,
+    "pas": 83,
+    "def": 72,
+    "pac": 79,
+    "gk": 11
+   }
+  },
+  {
+   "id": "p0151",
+   "club": "c08",
+   "pos": "mid",
+   "rarity": "rare",
+   "attrs": {
+    "sht": 64,
+    "pas": 71,
+    "def": 64,
+    "pac": 68,
+    "gk": 12
+   }
+  },
+  {
+   "id": "p0155",
+   "club": "c08",
+   "pos": "mid",
+   "rarity": "rare",
+   "attrs": {
+    "sht": 63,
+    "pas": 72,
+    "def": 62,
+    "pac": 67,
+    "gk": 11
+   }
+  },
+  {
+   "id": "p0153",
+   "club": "c08",
+   "pos": "mid",
+   "rarity": "common",
+   "attrs": {
+    "sht": 64,
+    "pas": 72,
+    "def": 60,
+    "pac": 69,
+    "gk": 9
+   }
+  },
+  {
+   "id": "p0154",
+   "club": "c08",
+   "pos": "mid",
+   "rarity": "common",
+   "attrs": {
+    "sht": 60,
+    "pas": 70,
+    "def": 62,
+    "pac": 68,
+    "gk": 12
+   }
+  },
+  {
+   "id": "p0391",
+   "club": "c08",
+   "pos": "mid",
+   "rarity": "common",
+   "attrs": {
+    "sht": 53,
+    "pas": 62,
+    "def": 52,
+    "pac": 59,
+    "gk": 9
+   }
+  },
+  {
+   "id": "p0156",
+   "club": "c08",
+   "pos": "fwd",
+   "rarity": "rare",
+   "attrs": {
+    "sht": 79,
+    "pas": 66,
+    "def": 45,
+    "pac": 76,
+    "gk": 11
+   }
+  },
+  {
+   "id": "p0157",
+   "club": "c08",
+   "pos": "fwd",
+   "rarity": "rare",
+   "attrs": {
+    "sht": 74,
+    "pas": 66,
+    "def": 45,
+    "pac": 71,
+    "gk": 8
+   }
+  },
+  {
+   "id": "p0159",
+   "club": "c08",
+   "pos": "fwd",
+   "rarity": "rare",
+   "attrs": {
+    "sht": 72,
+    "pas": 64,
+    "def": 44,
+    "pac": 68,
+    "gk": 12
+   }
+  },
+  {
+   "id": "p0160",
+   "club": "c08",
+   "pos": "fwd",
+   "rarity": "rare",
+   "attrs": {
+    "sht": 74,
+    "pas": 62,
+    "def": 44,
+    "pac": 71,
+    "gk": 10
+   }
+  },
+  {
+   "id": "p0392",
+   "club": "c08",
+   "pos": "fwd",
+   "rarity": "common",
+   "attrs": {
+    "sht": 69,
+    "pas": 55,
+    "def": 36,
+    "pac": 64,
+    "gk": 8
+   }
+  },
+  {
+   "id": "p0301",
+   "club": "c16",
+   "pos": "gk",
+   "rarity": "rare",
+   "attrs": {
+    "sht": 15,
+    "pas": 53,
+    "def": 43,
+    "pac": 53,
+    "gk": 77
+   }
+  },
+  {
+   "id": "p0302",
+   "club": "c16",
+   "pos": "gk",
+   "rarity": "rare",
+   "attrs": {
+    "sht": 14,
+    "pas": 52,
+    "def": 42,
+    "pac": 50,
+    "gk": 73
+   }
+  },
+  {
+   "id": "p0303",
+   "club": "c16",
+   "pos": "def",
+   "rarity": "epic",
+   "attrs": {
+    "sht": 52,
+    "pas": 69,
+    "def": 85,
+    "pac": 78,
+    "gk": 12
+   }
+  },
+  {
+   "id": "p0304",
+   "club": "c16",
+   "pos": "def",
+   "rarity": "rare",
+   "attrs": {
+    "sht": 49,
+    "pas": 69,
+    "def": 81,
+    "pac": 73,
+    "gk": 9
+   }
+  },
+  {
+   "id": "p0305",
+   "club": "c16",
+   "pos": "def",
+   "rarity": "rare",
+   "attrs": {
+    "sht": 52,
+    "pas": 68,
+    "def": 80,
+    "pac": 73,
+    "gk": 9
+   }
+  },
+  {
+   "id": "p0307",
+   "club": "c16",
+   "pos": "def",
+   "rarity": "rare",
+   "attrs": {
+    "sht": 51,
+    "pas": 68,
+    "def": 81,
+    "pac": 71,
+    "gk": 10
+   }
+  },
+  {
+   "id": "p0306",
+   "club": "c16",
+   "pos": "def",
+   "rarity": "rare",
+   "attrs": {
+    "sht": 44,
+    "pas": 62,
+    "def": 77,
+    "pac": 70,
+    "gk": 8
+   }
+  },
+  {
+   "id": "p0393",
+   "club": "c16",
+   "pos": "def",
+   "rarity": "common",
+   "attrs": {
+    "sht": 34,
+    "pas": 54,
+    "def": 66,
+    "pac": 56,
+    "gk": 9
+   }
+  },
+  {
+   "id": "p0310",
+   "club": "c16",
+   "pos": "mid",
+   "rarity": "rare",
+   "attrs": {
+    "sht": 66,
+    "pas": 78,
+    "def": 67,
+    "pac": 75,
+    "gk": 12
+   }
+  },
+  {
+   "id": "p0309",
+   "club": "c16",
+   "pos": "mid",
+   "rarity": "rare",
+   "attrs": {
+    "sht": 63,
+    "pas": 72,
+    "def": 62,
+    "pac": 68,
+    "gk": 8
+   }
+  },
+  {
+   "id": "p0311",
+   "club": "c16",
+   "pos": "mid",
+   "rarity": "rare",
+   "attrs": {
+    "sht": 61,
+    "pas": 71,
+    "def": 62,
+    "pac": 68,
+    "gk": 8
+   }
+  },
+  {
+   "id": "p0394",
+   "club": "c16",
+   "pos": "mid",
+   "rarity": "common",
+   "attrs": {
+    "sht": 58,
+    "pas": 67,
+    "def": 58,
+    "pac": 62,
+    "gk": 12
+   }
+  },
+  {
+   "id": "p0320",
+   "club": "c16",
+   "pos": "mid",
+   "rarity": "common",
+   "attrs": {
+    "sht": 56,
+    "pas": 68,
+    "def": 60,
+    "pac": 61,
+    "gk": 10
+   }
+  },
+  {
+   "id": "p0313",
+   "club": "c16",
+   "pos": "mid",
+   "rarity": "common",
+   "attrs": {
+    "sht": 56,
+    "pas": 68,
+    "def": 59,
+    "pac": 63,
+    "gk": 9
+   }
+  },
+  {
+   "id": "p0312",
+   "club": "c16",
+   "pos": "mid",
+   "rarity": "common",
+   "attrs": {
+    "sht": 46,
+    "pas": 53,
+    "def": 46,
+    "pac": 51,
+    "gk": 10
+   }
+  },
+  {
+   "id": "p0316",
+   "club": "c16",
+   "pos": "fwd",
+   "rarity": "rare",
+   "attrs": {
+    "sht": 76,
+    "pas": 65,
+    "def": 47,
+    "pac": 72,
+    "gk": 9
+   }
+  },
+  {
+   "id": "p0395",
+   "club": "c16",
+   "pos": "fwd",
+   "rarity": "common",
+   "attrs": {
+    "sht": 68,
+    "pas": 59,
+    "def": 40,
+    "pac": 65,
+    "gk": 8
+   }
+  },
+  {
+   "id": "p0314",
+   "club": "c16",
+   "pos": "fwd",
+   "rarity": "common",
+   "attrs": {
+    "sht": 68,
+    "pas": 57,
+    "def": 36,
+    "pac": 65,
+    "gk": 10
+   }
+  },
+  {
+   "id": "p0315",
+   "club": "c16",
+   "pos": "fwd",
+   "rarity": "common",
+   "attrs": {
+    "sht": 69,
+    "pas": 58,
+    "def": 40,
+    "pac": 65,
+    "gk": 11
+   }
+  },
+  {
+   "id": "p0318",
+   "club": "c16",
+   "pos": "fwd",
+   "rarity": "common",
+   "attrs": {
+    "sht": 69,
+    "pas": 55,
+    "def": 35,
+    "pac": 66,
+    "gk": 8
+   }
+  },
+  {
+   "id": "p0221",
+   "club": "c12",
+   "pos": "gk",
+   "rarity": "epic",
+   "attrs": {
+    "sht": 15,
+    "pas": 61,
+    "def": 50,
+    "pac": 61,
+    "gk": 85
+   }
+  },
+  {
+   "id": "p0222",
+   "club": "c12",
+   "pos": "gk",
+   "rarity": "common",
+   "attrs": {
+    "sht": 15,
+    "pas": 44,
+    "def": 33,
+    "pac": 43,
+    "gk": 71
+   }
+  },
+  {
+   "id": "p0223",
+   "club": "c12",
+   "pos": "def",
+   "rarity": "rare",
+   "attrs": {
+    "sht": 51,
+    "pas": 68,
+    "def": 82,
+    "pac": 74,
+    "gk": 12
+   }
+  },
+  {
+   "id": "p0228",
+   "club": "c12",
+   "pos": "def",
+   "rarity": "rare",
+   "attrs": {
+    "sht": 49,
+    "pas": 66,
+    "def": 75,
+    "pac": 69,
+    "gk": 12
+   }
+  },
+  {
+   "id": "p0227",
+   "club": "c12",
+   "pos": "def",
+   "rarity": "rare",
+   "attrs": {
+    "sht": 48,
+    "pas": 62,
+    "def": 76,
+    "pac": 69,
+    "gk": 9
+   }
+  },
+  {
+   "id": "p0224",
+   "club": "c12",
+   "pos": "def",
+   "rarity": "common",
+   "attrs": {
+    "sht": 46,
+    "pas": 63,
+    "def": 75,
+    "pac": 66,
+    "gk": 8
+   }
+  },
+  {
+   "id": "p0225",
+   "club": "c12",
+   "pos": "def",
+   "rarity": "common",
+   "attrs": {
+    "sht": 45,
+    "pas": 59,
+    "def": 75,
+    "pac": 67,
+    "gk": 8
+   }
+  },
+  {
+   "id": "p0226",
+   "club": "c12",
+   "pos": "def",
+   "rarity": "common",
+   "attrs": {
+    "sht": 43,
+    "pas": 59,
+    "def": 74,
+    "pac": 65,
+    "gk": 10
+   }
+  },
+  {
+   "id": "p0239",
+   "club": "c12",
+   "pos": "mid",
+   "rarity": "rare",
+   "attrs": {
+    "sht": 63,
+    "pas": 76,
+    "def": 64,
+    "pac": 69,
+    "gk": 11
+   }
+  },
+  {
+   "id": "p0240",
+   "club": "c12",
+   "pos": "mid",
+   "rarity": "rare",
+   "attrs": {
+    "sht": 63,
+    "pas": 73,
+    "def": 63,
+    "pac": 66,
+    "gk": 10
+   }
+  },
+  {
+   "id": "p0233",
+   "club": "c12",
+   "pos": "mid",
+   "rarity": "rare",
+   "attrs": {
+    "sht": 62,
+    "pas": 72,
+    "def": 62,
+    "pac": 70,
+    "gk": 11
+   }
+  },
+  {
+   "id": "p0372",
+   "club": "c12",
+   "pos": "mid",
+   "rarity": "common",
+   "attrs": {
+    "sht": 57,
+    "pas": 68,
+    "def": 60,
+    "pac": 64,
+    "gk": 11
+   }
+  },
+  {
+   "id": "p0371",
+   "club": "c12",
+   "pos": "mid",
+   "rarity": "common",
+   "attrs": {
+    "sht": 57,
+    "pas": 66,
+    "def": 58,
+    "pac": 61,
+    "gk": 11
+   }
+  },
+  {
+   "id": "p0230",
+   "club": "c12",
+   "pos": "mid",
+   "rarity": "common",
+   "attrs": {
+    "sht": 55,
+    "pas": 64,
+    "def": 56,
+    "pac": 61,
+    "gk": 11
+   }
+  },
+  {
+   "id": "p0235",
+   "club": "c12",
+   "pos": "fwd",
+   "rarity": "rare",
+   "attrs": {
+    "sht": 72,
+    "pas": 62,
+    "def": 44,
+    "pac": 71,
+    "gk": 11
+   }
+  },
+  {
+   "id": "p0237",
+   "club": "c12",
+   "pos": "fwd",
+   "rarity": "rare",
+   "attrs": {
+    "sht": 71,
+    "pas": 65,
+    "def": 45,
+    "pac": 71,
+    "gk": 8
+   }
+  },
+  {
+   "id": "p0232",
+   "club": "c12",
+   "pos": "fwd",
+   "rarity": "rare",
+   "attrs": {
+    "sht": 74,
+    "pas": 61,
+    "def": 42,
+    "pac": 70,
+    "gk": 9
+   }
+  },
+  {
+   "id": "p0231",
+   "club": "c12",
+   "pos": "fwd",
+   "rarity": "common",
+   "attrs": {
+    "sht": 67,
+    "pas": 58,
+    "def": 38,
+    "pac": 65,
+    "gk": 12
+   }
+  },
+  {
+   "id": "p0234",
+   "club": "c12",
+   "pos": "fwd",
+   "rarity": "common",
+   "attrs": {
+    "sht": 69,
+    "pas": 56,
+    "def": 37,
+    "pac": 65,
+    "gk": 10
+   }
+  },
+  {
+   "id": "p0229",
+   "club": "c12",
+   "pos": "fwd",
+   "rarity": "common",
+   "attrs": {
+    "sht": 66,
+    "pas": 55,
+    "def": 39,
+    "pac": 64,
+    "gk": 11
+   }
+  },
+  {
+   "id": "p0161",
+   "club": "c09",
+   "pos": "gk",
+   "rarity": "common",
+   "attrs": {
+    "sht": 13,
+    "pas": 34,
+    "def": 23,
+    "pac": 36,
+    "gk": 61
+   }
+  },
+  {
+   "id": "p0162",
+   "club": "c09",
+   "pos": "gk",
+   "rarity": "common",
+   "attrs": {
+    "sht": 17,
+    "pas": 32,
+    "def": 18,
+    "pac": 28,
+    "gk": 53
+   }
+  },
+  {
+   "id": "p0164",
+   "club": "c09",
+   "pos": "def",
+   "rarity": "rare",
+   "attrs": {
+    "sht": 48,
+    "pas": 65,
+    "def": 79,
+    "pac": 71,
+    "gk": 12
+   }
+  },
+  {
+   "id": "p0165",
+   "club": "c09",
+   "pos": "def",
+   "rarity": "rare",
+   "attrs": {
+    "sht": 47,
+    "pas": 61,
+    "def": 76,
+    "pac": 67,
+    "gk": 8
+   }
+  },
+  {
+   "id": "p0166",
+   "club": "c09",
+   "pos": "def",
+   "rarity": "rare",
+   "attrs": {
+    "sht": 45,
+    "pas": 62,
+    "def": 77,
+    "pac": 67,
+    "gk": 8
+   }
+  },
+  {
+   "id": "p0167",
+   "club": "c09",
+   "pos": "def",
+   "rarity": "rare",
+   "attrs": {
+    "sht": 45,
+    "pas": 64,
+    "def": 78,
+    "pac": 69,
+    "gk": 9
+   }
+  },
+  {
+   "id": "p0396",
+   "club": "c09",
+   "pos": "def",
+   "rarity": "common",
+   "attrs": {
+    "sht": 40,
+    "pas": 61,
+    "def": 70,
+    "pac": 66,
+    "gk": 10
+   }
+  },
+  {
+   "id": "p0168",
+   "club": "c09",
+   "pos": "def",
+   "rarity": "common",
+   "attrs": {
+    "sht": 39,
+    "pas": 55,
+    "def": 67,
+    "pac": 62,
+    "gk": 12
+   }
+  },
+  {
+   "id": "p0174",
+   "club": "c09",
+   "pos": "mid",
+   "rarity": "rare",
+   "attrs": {
+    "sht": 65,
+    "pas": 75,
+    "def": 66,
+    "pac": 71,
+    "gk": 8
+   }
+  },
+  {
+   "id": "p0170",
+   "club": "c09",
+   "pos": "mid",
+   "rarity": "rare",
+   "attrs": {
+    "sht": 61,
+    "pas": 70,
+    "def": 60,
+    "pac": 65,
+    "gk": 12
+   }
+  },
+  {
+   "id": "p0180",
+   "club": "c09",
+   "pos": "mid",
+   "rarity": "common",
+   "attrs": {
+    "sht": 58,
+    "pas": 68,
+    "def": 54,
+    "pac": 61,
+    "gk": 11
+   }
+  },
+  {
+   "id": "p0179",
+   "club": "c09",
+   "pos": "mid",
+   "rarity": "common",
+   "attrs": {
+    "sht": 58,
+    "pas": 65,
+    "def": 55,
+    "pac": 59,
+    "gk": 9
+   }
+  },
+  {
+   "id": "p0397",
+   "club": "c09",
+   "pos": "mid",
+   "rarity": "common",
+   "attrs": {
+    "sht": 58,
+    "pas": 65,
+    "def": 57,
+    "pac": 62,
+    "gk": 8
+   }
+  },
+  {
+   "id": "p0398",
+   "club": "c09",
+   "pos": "mid",
+   "rarity": "common",
+   "attrs": {
+    "sht": 49,
+    "pas": 59,
+    "def": 48,
+    "pac": 50,
+    "gk": 8
+   }
+  },
+  {
+   "id": "p0176",
+   "club": "c09",
+   "pos": "fwd",
+   "rarity": "rare",
+   "attrs": {
+    "sht": 77,
+    "pas": 67,
+    "def": 49,
+    "pac": 74,
+    "gk": 10
+   }
+  },
+  {
+   "id": "p0169",
+   "club": "c09",
+   "pos": "fwd",
+   "rarity": "rare",
+   "attrs": {
+    "sht": 75,
+    "pas": 68,
+    "def": 46,
+    "pac": 74,
+    "gk": 8
+   }
+  },
+  {
+   "id": "p0370",
+   "club": "c09",
+   "pos": "fwd",
+   "rarity": "common",
+   "attrs": {
+    "sht": 70,
+    "pas": 58,
+    "def": 41,
+    "pac": 67,
+    "gk": 10
+   }
+  },
+  {
+   "id": "p0175",
+   "club": "c09",
+   "pos": "fwd",
+   "rarity": "common",
+   "attrs": {
+    "sht": 67,
+    "pas": 61,
+    "def": 40,
+    "pac": 65,
+    "gk": 10
+   }
+  },
+  {
+   "id": "p0177",
+   "club": "c09",
+   "pos": "fwd",
+   "rarity": "common",
+   "attrs": {
+    "sht": 66,
+    "pas": 55,
+    "def": 37,
+    "pac": 62,
+    "gk": 12
+   }
+  },
+  {
+   "id": "p0171",
+   "club": "c09",
+   "pos": "fwd",
+   "rarity": "common",
+   "attrs": {
+    "sht": 65,
+    "pas": 56,
+    "def": 37,
+    "pac": 64,
+    "gk": 11
+   }
+  },
+  {
+   "id": "p0282",
+   "club": "c15",
+   "pos": "gk",
+   "rarity": "epic",
+   "attrs": {
+    "sht": 14,
+    "pas": 57,
+    "def": 46,
+    "pac": 54,
+    "gk": 82
+   }
+  },
+  {
+   "id": "p0281",
+   "club": "c15",
+   "pos": "gk",
+   "rarity": "common",
+   "attrs": {
+    "sht": 13,
+    "pas": 45,
+    "def": 34,
+    "pac": 42,
+    "gk": 66
+   }
+  },
+  {
+   "id": "p0285",
+   "club": "c15",
+   "pos": "def",
+   "rarity": "rare",
+   "attrs": {
+    "sht": 49,
+    "pas": 64,
+    "def": 79,
+    "pac": 71,
+    "gk": 8
+   }
+  },
+  {
+   "id": "p0283",
+   "club": "c15",
+   "pos": "def",
+   "rarity": "rare",
+   "attrs": {
+    "sht": 45,
+    "pas": 61,
+    "def": 74,
+    "pac": 66,
+    "gk": 12
+   }
+  },
+  {
+   "id": "p0288",
+   "club": "c15",
+   "pos": "def",
+   "rarity": "common",
+   "attrs": {
+    "sht": 43,
+    "pas": 60,
+    "def": 76,
+    "pac": 65,
+    "gk": 10
+   }
+  },
+  {
+   "id": "p0284",
+   "club": "c15",
+   "pos": "def",
+   "rarity": "common",
+   "attrs": {
+    "sht": 40,
+    "pas": 60,
+    "def": 70,
+    "pac": 66,
+    "gk": 8
+   }
+  },
+  {
+   "id": "p0287",
+   "club": "c15",
+   "pos": "def",
+   "rarity": "common",
+   "attrs": {
+    "sht": 38,
+    "pas": 58,
+    "def": 67,
+    "pac": 64,
+    "gk": 10
+   }
+  },
+  {
+   "id": "p0286",
+   "club": "c15",
+   "pos": "def",
+   "rarity": "common",
+   "attrs": {
+    "sht": 35,
+    "pas": 54,
+    "def": 65,
+    "pac": 59,
+    "gk": 8
+   }
+  },
+  {
+   "id": "p0399",
+   "club": "c15",
+   "pos": "def",
+   "rarity": "common",
+   "attrs": {
+    "sht": 37,
+    "pas": 54,
+    "def": 66,
+    "pac": 59,
+    "gk": 12
+   }
+  },
+  {
+   "id": "p0290",
+   "club": "c15",
+   "pos": "mid",
+   "rarity": "rare",
+   "attrs": {
+    "sht": 64,
+    "pas": 73,
+    "def": 66,
+    "pac": 69,
+    "gk": 12
+   }
+  },
+  {
+   "id": "p0292",
+   "club": "c15",
+   "pos": "mid",
+   "rarity": "rare",
+   "attrs": {
+    "sht": 65,
+    "pas": 76,
+    "def": 63,
+    "pac": 70,
+    "gk": 12
+   }
+  },
+  {
+   "id": "p0294",
+   "club": "c15",
+   "pos": "mid",
+   "rarity": "rare",
+   "attrs": {
+    "sht": 65,
+    "pas": 71,
+    "def": 64,
+    "pac": 68,
+    "gk": 11
+   }
+  },
+  {
+   "id": "p0293",
+   "club": "c15",
+   "pos": "mid",
+   "rarity": "common",
+   "attrs": {
+    "sht": 60,
+    "pas": 71,
+    "def": 60,
+    "pac": 64,
+    "gk": 10
+   }
+  },
+  {
+   "id": "p0289",
+   "club": "c15",
+   "pos": "mid",
+   "rarity": "common",
+   "attrs": {
+    "sht": 54,
+    "pas": 63,
+    "def": 51,
+    "pac": 55,
+    "gk": 9
+   }
+  },
+  {
+   "id": "p0296",
+   "club": "c15",
+   "pos": "fwd",
+   "rarity": "common",
+   "attrs": {
+    "sht": 73,
+    "pas": 64,
+    "def": 43,
+    "pac": 70,
+    "gk": 8
+   }
+  },
+  {
+   "id": "p0297",
+   "club": "c15",
+   "pos": "fwd",
+   "rarity": "common",
+   "attrs": {
+    "sht": 70,
+    "pas": 59,
+    "def": 41,
+    "pac": 67,
+    "gk": 11
+   }
+  },
+  {
+   "id": "p0298",
+   "club": "c15",
+   "pos": "fwd",
+   "rarity": "common",
+   "attrs": {
+    "sht": 67,
+    "pas": 57,
+    "def": 37,
+    "pac": 66,
+    "gk": 11
+   }
+  },
+  {
+   "id": "p0300",
+   "club": "c15",
+   "pos": "fwd",
+   "rarity": "common",
+   "attrs": {
+    "sht": 66,
+    "pas": 57,
+    "def": 40,
+    "pac": 64,
+    "gk": 12
+   }
+  },
+  {
+   "id": "p0291",
+   "club": "c15",
+   "pos": "fwd",
+   "rarity": "common",
+   "attrs": {
+    "sht": 67,
+    "pas": 55,
+    "def": 38,
+    "pac": 61,
+    "gk": 12
+   }
+  },
+  {
+   "id": "p0295",
+   "club": "c15",
+   "pos": "fwd",
+   "rarity": "common",
+   "attrs": {
+    "sht": 62,
+    "pas": 50,
+    "def": 33,
+    "pac": 58,
+    "gk": 10
+   }
+  },
+  {
+   "id": "p0081",
+   "club": "c05",
+   "pos": "gk",
+   "rarity": "rare",
+   "attrs": {
+    "sht": 13,
+    "pas": 57,
+    "def": 43,
+    "pac": 56,
+    "gk": 80
+   }
+  },
+  {
+   "id": "p0082",
+   "club": "c05",
+   "pos": "gk",
+   "rarity": "common",
+   "attrs": {
+    "sht": 13,
+    "pas": 41,
+    "def": 31,
+    "pac": 40,
+    "gk": 66
+   }
+  },
+  {
+   "id": "p0083",
+   "club": "c05",
+   "pos": "def",
+   "rarity": "rare",
+   "attrs": {
+    "sht": 42,
+    "pas": 62,
+    "def": 74,
+    "pac": 65,
+    "gk": 9
+   }
+  },
+  {
+   "id": "p0084",
+   "club": "c05",
+   "pos": "def",
+   "rarity": "common",
+   "attrs": {
+    "sht": 40,
+    "pas": 61,
+    "def": 74,
+    "pac": 65,
+    "gk": 11
+   }
+  },
+  {
+   "id": "p0085",
+   "club": "c05",
+   "pos": "def",
+   "rarity": "common",
+   "attrs": {
+    "sht": 41,
+    "pas": 56,
+    "def": 68,
+    "pac": 63,
+    "gk": 12
+   }
+  },
+  {
+   "id": "p0087",
+   "club": "c05",
+   "pos": "def",
+   "rarity": "common",
+   "attrs": {
+    "sht": 36,
+    "pas": 55,
+    "def": 70,
+    "pac": 63,
+    "gk": 11
+   }
+  },
+  {
+   "id": "p0088",
+   "club": "c05",
+   "pos": "def",
+   "rarity": "common",
+   "attrs": {
+    "sht": 35,
+    "pas": 53,
+    "def": 65,
+    "pac": 59,
+    "gk": 11
+   }
+  },
+  {
+   "id": "p0400",
+   "club": "c05",
+   "pos": "def",
+   "rarity": "common",
+   "attrs": {
+    "sht": 33,
+    "pas": 54,
+    "def": 64,
+    "pac": 60,
+    "gk": 9
+   }
+  },
+  {
+   "id": "p0086",
+   "club": "c05",
+   "pos": "def",
+   "rarity": "common",
+   "attrs": {
+    "sht": 31,
+    "pas": 48,
+    "def": 64,
+    "pac": 55,
+    "gk": 12
+   }
+  },
+  {
+   "id": "p0091",
+   "club": "c05",
+   "pos": "mid",
+   "rarity": "common",
+   "attrs": {
+    "sht": 62,
+    "pas": 72,
+    "def": 59,
+    "pac": 64,
+    "gk": 10
+   }
+  },
+  {
+   "id": "p0099",
+   "club": "c05",
+   "pos": "mid",
+   "rarity": "common",
+   "attrs": {
+    "sht": 61,
+    "pas": 70,
+    "def": 58,
+    "pac": 63,
+    "gk": 11
+   }
+  },
+  {
+   "id": "p0090",
+   "club": "c05",
+   "pos": "mid",
+   "rarity": "common",
+   "attrs": {
+    "sht": 58,
+    "pas": 64,
+    "def": 57,
+    "pac": 60,
+    "gk": 11
+   }
+  },
+  {
+   "id": "p0097",
+   "club": "c05",
+   "pos": "mid",
+   "rarity": "common",
+   "attrs": {
+    "sht": 56,
+    "pas": 66,
+    "def": 56,
+    "pac": 61,
+    "gk": 10
+   }
+  },
+  {
+   "id": "p0093",
+   "club": "c05",
+   "pos": "mid",
+   "rarity": "common",
+   "attrs": {
+    "sht": 58,
+    "pas": 68,
+    "def": 54,
+    "pac": 60,
+    "gk": 10
+   }
+  },
+  {
+   "id": "p0089",
+   "club": "c05",
+   "pos": "mid",
+   "rarity": "common",
+   "attrs": {
+    "sht": 50,
+    "pas": 64,
+    "def": 52,
+    "pac": 59,
+    "gk": 10
+   }
+  },
+  {
+   "id": "p0096",
+   "club": "c05",
+   "pos": "fwd",
+   "rarity": "rare",
+   "attrs": {
+    "sht": 77,
+    "pas": 69,
+    "def": 46,
+    "pac": 76,
+    "gk": 10
+   }
+  },
+  {
+   "id": "p0100",
+   "club": "c05",
+   "pos": "fwd",
+   "rarity": "rare",
+   "attrs": {
+    "sht": 72,
+    "pas": 64,
+    "def": 43,
+    "pac": 71,
+    "gk": 12
+   }
+  },
+  {
+   "id": "p0098",
+   "club": "c05",
+   "pos": "fwd",
+   "rarity": "rare",
+   "attrs": {
+    "sht": 74,
+    "pas": 66,
+    "def": 42,
+    "pac": 69,
+    "gk": 10
+   }
+  },
+  {
+   "id": "p0092",
+   "club": "c05",
+   "pos": "fwd",
+   "rarity": "common",
+   "attrs": {
+    "sht": 60,
+    "pas": 49,
+    "def": 29,
+    "pac": 57,
+    "gk": 12
+   }
+  },
+  {
+   "id": "p0095",
+   "club": "c05",
+   "pos": "fwd",
+   "rarity": "common",
+   "attrs": {
+    "sht": 56,
+    "pas": 46,
+    "def": 27,
+    "pac": 50,
+    "gk": 9
+   }
+  },
+  {
+   "id": "p0182",
+   "club": "c10",
+   "pos": "gk",
+   "rarity": "common",
+   "attrs": {
+    "sht": 17,
+    "pas": 35,
+    "def": 28,
+    "pac": 38,
+    "gk": 63
+   }
+  },
+  {
+   "id": "p0181",
+   "club": "c10",
+   "pos": "gk",
+   "rarity": "common",
+   "attrs": {
+    "sht": 17,
+    "pas": 28,
+    "def": 21,
+    "pac": 29,
+    "gk": 56
+   }
+  },
+  {
+   "id": "p0184",
+   "club": "c10",
+   "pos": "def",
+   "rarity": "rare",
+   "attrs": {
+    "sht": 45,
+    "pas": 64,
+    "def": 77,
+    "pac": 71,
+    "gk": 8
+   }
+  },
+  {
+   "id": "p0186",
+   "club": "c10",
+   "pos": "def",
+   "rarity": "common",
+   "attrs": {
+    "sht": 46,
+    "pas": 60,
+    "def": 74,
+    "pac": 67,
+    "gk": 12
+   }
+  },
+  {
+   "id": "p0183",
+   "club": "c10",
+   "pos": "def",
+   "rarity": "common",
+   "attrs": {
+    "sht": 44,
+    "pas": 59,
+    "def": 72,
+    "pac": 65,
+    "gk": 11
+   }
+  },
+  {
+   "id": "p0187",
+   "club": "c10",
+   "pos": "def",
+   "rarity": "common",
+   "attrs": {
+    "sht": 37,
+    "pas": 55,
+    "def": 70,
+    "pac": 60,
+    "gk": 11
+   }
+  },
+  {
+   "id": "p0185",
+   "club": "c10",
+   "pos": "def",
+   "rarity": "common",
+   "attrs": {
+    "sht": 38,
+    "pas": 56,
+    "def": 67,
+    "pac": 60,
+    "gk": 11
+   }
+  },
+  {
+   "id": "p0401",
+   "club": "c10",
+   "pos": "def",
+   "rarity": "common",
+   "attrs": {
+    "sht": 26,
+    "pas": 43,
+    "def": 60,
+    "pac": 52,
+    "gk": 12
+   }
+  },
+  {
+   "id": "p0192",
+   "club": "c10",
+   "pos": "mid",
+   "rarity": "epic",
+   "attrs": {
+    "sht": 71,
+    "pas": 83,
+    "def": 70,
+    "pac": 78,
+    "gk": 10
+   }
+  },
+  {
+   "id": "p0189",
+   "club": "c10",
+   "pos": "mid",
+   "rarity": "rare",
+   "attrs": {
+    "sht": 63,
+    "pas": 71,
+    "def": 64,
+    "pac": 68,
+    "gk": 8
+   }
+  },
+  {
+   "id": "p0191",
+   "club": "c10",
+   "pos": "mid",
+   "rarity": "rare",
+   "attrs": {
+    "sht": 62,
+    "pas": 72,
+    "def": 61,
+    "pac": 69,
+    "gk": 11
+   }
+  },
+  {
+   "id": "p0195",
+   "club": "c10",
+   "pos": "mid",
+   "rarity": "common",
+   "attrs": {
+    "sht": 59,
+    "pas": 73,
+    "def": 59,
+    "pac": 68,
+    "gk": 8
+   }
+  },
+  {
+   "id": "p0402",
+   "club": "c10",
+   "pos": "mid",
+   "rarity": "common",
+   "attrs": {
+    "sht": 51,
+    "pas": 64,
+    "def": 52,
+    "pac": 56,
+    "gk": 10
+   }
+  },
+  {
+   "id": "p0403",
+   "club": "c10",
+   "pos": "mid",
+   "rarity": "common",
+   "attrs": {
+    "sht": 50,
+    "pas": 63,
+    "def": 49,
+    "pac": 55,
+    "gk": 11
+   }
+  },
+  {
+   "id": "p0404",
+   "club": "c10",
+   "pos": "mid",
+   "rarity": "common",
+   "attrs": {
+    "sht": 47,
+    "pas": 61,
+    "def": 50,
+    "pac": 52,
+    "gk": 8
+   }
+  },
+  {
+   "id": "p0190",
+   "club": "c10",
+   "pos": "fwd",
+   "rarity": "rare",
+   "attrs": {
+    "sht": 74,
+    "pas": 66,
+    "def": 44,
+    "pac": 69,
+    "gk": 11
+   }
+  },
+  {
+   "id": "p0197",
+   "club": "c10",
+   "pos": "fwd",
+   "rarity": "common",
+   "attrs": {
+    "sht": 71,
+    "pas": 59,
+    "def": 39,
+    "pac": 66,
+    "gk": 9
+   }
+  },
+  {
+   "id": "p0193",
+   "club": "c10",
+   "pos": "fwd",
+   "rarity": "common",
+   "attrs": {
+    "sht": 69,
+    "pas": 60,
+    "def": 37,
+    "pac": 64,
+    "gk": 11
+   }
+  },
+  {
+   "id": "p0198",
+   "club": "c10",
+   "pos": "fwd",
+   "rarity": "common",
+   "attrs": {
+    "sht": 70,
+    "pas": 60,
+    "def": 40,
+    "pac": 67,
+    "gk": 8
+   }
+  },
+  {
+   "id": "p0199",
+   "club": "c10",
+   "pos": "fwd",
+   "rarity": "common",
+   "attrs": {
+    "sht": 66,
+    "pas": 56,
+    "def": 36,
+    "pac": 65,
+    "gk": 12
+   }
+  },
+  {
+   "id": "p0201",
+   "club": "c11",
+   "pos": "gk",
+   "rarity": "common",
+   "attrs": {
+    "sht": 16,
+    "pas": 47,
+    "def": 34,
+    "pac": 47,
+    "gk": 72
+   }
+  },
+  {
+   "id": "p0202",
+   "club": "c11",
+   "pos": "gk",
+   "rarity": "common",
+   "attrs": {
+    "sht": 15,
+    "pas": 33,
+    "def": 24,
+    "pac": 33,
+    "gk": 59
+   }
+  },
+  {
+   "id": "p0203",
+   "club": "c11",
+   "pos": "def",
+   "rarity": "rare",
+   "attrs": {
+    "sht": 48,
+    "pas": 64,
+    "def": 77,
+    "pac": 68,
+    "gk": 11
+   }
+  },
+  {
+   "id": "p0205",
+   "club": "c11",
+   "pos": "def",
+   "rarity": "common",
+   "attrs": {
+    "sht": 37,
+    "pas": 54,
+    "def": 66,
+    "pac": 62,
+    "gk": 11
+   }
+  },
+  {
+   "id": "p0206",
+   "club": "c11",
+   "pos": "def",
+   "rarity": "common",
+   "attrs": {
+    "sht": 35,
+    "pas": 53,
+    "def": 67,
+    "pac": 58,
+    "gk": 12
+   }
+  },
+  {
+   "id": "p0207",
+   "club": "c11",
+   "pos": "def",
+   "rarity": "common",
+   "attrs": {
+    "sht": 37,
+    "pas": 55,
+    "def": 67,
+    "pac": 57,
+    "gk": 10
+   }
+  },
+  {
+   "id": "p0204",
+   "club": "c11",
+   "pos": "def",
+   "rarity": "common",
+   "attrs": {
+    "sht": 36,
+    "pas": 52,
+    "def": 67,
+    "pac": 57,
+    "gk": 12
+   }
+  },
+  {
+   "id": "p0208",
+   "club": "c11",
+   "pos": "def",
+   "rarity": "common",
+   "attrs": {
+    "sht": 32,
+    "pas": 48,
+    "def": 58,
+    "pac": 52,
+    "gk": 9
+   }
+  },
+  {
+   "id": "p0210",
+   "club": "c11",
+   "pos": "mid",
+   "rarity": "epic",
+   "attrs": {
+    "sht": 70,
+    "pas": 81,
+    "def": 71,
+    "pac": 76,
+    "gk": 8
+   }
+  },
+  {
+   "id": "p0212",
+   "club": "c11",
+   "pos": "mid",
+   "rarity": "rare",
+   "attrs": {
+    "sht": 70,
+    "pas": 76,
+    "def": 68,
+    "pac": 73,
+    "gk": 10
+   }
+  },
+  {
+   "id": "p0213",
+   "club": "c11",
+   "pos": "mid",
+   "rarity": "common",
+   "attrs": {
+    "sht": 60,
+    "pas": 70,
+    "def": 60,
+    "pac": 66,
+    "gk": 10
+   }
+  },
+  {
+   "id": "p0214",
+   "club": "c11",
+   "pos": "mid",
+   "rarity": "common",
+   "attrs": {
+    "sht": 60,
+    "pas": 70,
+    "def": 63,
+    "pac": 64,
+    "gk": 8
+   }
+  },
+  {
+   "id": "p0374",
+   "club": "c11",
+   "pos": "mid",
+   "rarity": "common",
+   "attrs": {
+    "sht": 54,
+    "pas": 64,
+    "def": 57,
+    "pac": 59,
+    "gk": 11
+   }
+  },
+  {
+   "id": "p0375",
+   "club": "c11",
+   "pos": "mid",
+   "rarity": "common",
+   "attrs": {
+    "sht": 53,
+    "pas": 64,
+    "def": 54,
+    "pac": 56,
+    "gk": 12
+   }
+  },
+  {
+   "id": "p0405",
+   "club": "c11",
+   "pos": "mid",
+   "rarity": "common",
+   "attrs": {
+    "sht": 55,
+    "pas": 62,
+    "def": 53,
+    "pac": 59,
+    "gk": 12
+   }
+  },
+  {
+   "id": "p0215",
+   "club": "c11",
+   "pos": "fwd",
+   "rarity": "common",
+   "attrs": {
+    "sht": 72,
+    "pas": 62,
+    "def": 45,
+    "pac": 68,
+    "gk": 9
+   }
+  },
+  {
+   "id": "p0211",
+   "club": "c11",
+   "pos": "fwd",
+   "rarity": "common",
+   "attrs": {
+    "sht": 69,
+    "pas": 56,
+    "def": 38,
+    "pac": 66,
+    "gk": 9
+   }
+  },
+  {
+   "id": "p0216",
+   "club": "c11",
+   "pos": "fwd",
+   "rarity": "common",
+   "attrs": {
+    "sht": 70,
+    "pas": 59,
+    "def": 36,
+    "pac": 64,
+    "gk": 10
+   }
+  },
+  {
+   "id": "p0218",
+   "club": "c11",
+   "pos": "fwd",
+   "rarity": "common",
+   "attrs": {
+    "sht": 66,
+    "pas": 53,
+    "def": 36,
+    "pac": 60,
+    "gk": 12
+   }
+  },
+  {
+   "id": "p0217",
+   "club": "c11",
+   "pos": "fwd",
+   "rarity": "common",
+   "attrs": {
+    "sht": 60,
+    "pas": 50,
+    "def": 26,
+    "pac": 57,
+    "gk": 8
+   }
+  },
+  {
+   "id": "p0261",
+   "club": "c14",
+   "pos": "gk",
+   "rarity": "rare",
+   "attrs": {
+    "sht": 16,
+    "pas": 47,
+    "def": 35,
+    "pac": 49,
+    "gk": 73
+   }
+  },
+  {
+   "id": "p0262",
+   "club": "c14",
+   "pos": "gk",
+   "rarity": "common",
+   "attrs": {
+    "sht": 17,
+    "pas": 32,
+    "def": 26,
+    "pac": 35,
+    "gk": 60
+   }
+  },
+  {
+   "id": "p0266",
+   "club": "c14",
+   "pos": "def",
+   "rarity": "common",
+   "attrs": {
+    "sht": 43,
+    "pas": 59,
+    "def": 72,
+    "pac": 64,
+    "gk": 11
+   }
+  },
+  {
+   "id": "p0265",
+   "club": "c14",
+   "pos": "def",
+   "rarity": "common",
+   "attrs": {
+    "sht": 39,
+    "pas": 57,
+    "def": 70,
+    "pac": 64,
+    "gk": 9
+   }
+  },
+  {
+   "id": "p0264",
+   "club": "c14",
+   "pos": "def",
+   "rarity": "common",
+   "attrs": {
+    "sht": 36,
+    "pas": 54,
+    "def": 66,
+    "pac": 61,
+    "gk": 8
+   }
+  },
+  {
+   "id": "p0263",
+   "club": "c14",
+   "pos": "def",
+   "rarity": "common",
+   "attrs": {
+    "sht": 34,
+    "pas": 50,
+    "def": 62,
+    "pac": 58,
+    "gk": 11
+   }
+  },
+  {
+   "id": "p0267",
+   "club": "c14",
+   "pos": "def",
+   "rarity": "common",
+   "attrs": {
+    "sht": 35,
+    "pas": 51,
+    "def": 66,
+    "pac": 56,
+    "gk": 12
+   }
+  },
+  {
+   "id": "p0406",
+   "club": "c14",
+   "pos": "def",
+   "rarity": "common",
+   "attrs": {
+    "sht": 31,
+    "pas": 50,
+    "def": 65,
+    "pac": 56,
+    "gk": 9
+   }
+  },
+  {
+   "id": "p0273",
+   "club": "c14",
+   "pos": "mid",
+   "rarity": "epic",
+   "attrs": {
+    "sht": 71,
+    "pas": 79,
+    "def": 70,
+    "pac": 76,
+    "gk": 12
+   }
+  },
+  {
+   "id": "p0269",
+   "club": "c14",
+   "pos": "mid",
+   "rarity": "rare",
+   "attrs": {
+    "sht": 68,
+    "pas": 74,
+    "def": 64,
+    "pac": 70,
+    "gk": 12
+   }
+  },
+  {
+   "id": "p0274",
+   "club": "c14",
+   "pos": "mid",
+   "rarity": "rare",
+   "attrs": {
+    "sht": 65,
+    "pas": 77,
+    "def": 64,
+    "pac": 72,
+    "gk": 11
+   }
+  },
+  {
+   "id": "p0376",
+   "club": "c14",
+   "pos": "mid",
+   "rarity": "rare",
+   "attrs": {
+    "sht": 63,
+    "pas": 75,
+    "def": 62,
+    "pac": 66,
+    "gk": 9
+   }
+  },
+  {
+   "id": "p0271",
+   "club": "c14",
+   "pos": "mid",
+   "rarity": "common",
+   "attrs": {
+    "sht": 59,
+    "pas": 71,
+    "def": 60,
+    "pac": 64,
+    "gk": 12
+   }
+  },
+  {
+   "id": "p0275",
+   "club": "c14",
+   "pos": "mid",
+   "rarity": "common",
+   "attrs": {
+    "sht": 52,
+    "pas": 61,
+    "def": 53,
+    "pac": 56,
+    "gk": 11
+   }
+  },
+  {
+   "id": "p0407",
+   "club": "c14",
+   "pos": "mid",
+   "rarity": "common",
+   "attrs": {
+    "sht": 47,
+    "pas": 54,
+    "def": 43,
+    "pac": 51,
+    "gk": 9
+   }
+  },
+  {
+   "id": "p0272",
+   "club": "c14",
+   "pos": "fwd",
+   "rarity": "rare",
+   "attrs": {
+    "sht": 73,
+    "pas": 63,
+    "def": 43,
+    "pac": 73,
+    "gk": 10
+   }
+  },
+  {
+   "id": "p0276",
+   "club": "c14",
+   "pos": "fwd",
+   "rarity": "common",
+   "attrs": {
+    "sht": 72,
+    "pas": 60,
+    "def": 41,
+    "pac": 66,
+    "gk": 8
+   }
+  },
+  {
+   "id": "p0270",
+   "club": "c14",
+   "pos": "fwd",
+   "rarity": "common",
+   "attrs": {
+    "sht": 66,
+    "pas": 55,
+    "def": 39,
+    "pac": 65,
+    "gk": 9
+   }
+  },
+  {
+   "id": "p0277",
+   "club": "c14",
+   "pos": "fwd",
+   "rarity": "common",
+   "attrs": {
+    "sht": 69,
+    "pas": 56,
+    "def": 39,
+    "pac": 65,
+    "gk": 8
+   }
+  },
+  {
+   "id": "p0278",
+   "club": "c14",
+   "pos": "fwd",
+   "rarity": "common",
+   "attrs": {
+    "sht": 59,
+    "pas": 52,
+    "def": 32,
+    "pac": 57,
+    "gk": 12
+   }
+  },
+  {
+   "id": "p0241",
+   "club": "c13",
+   "pos": "gk",
+   "rarity": "rare",
+   "attrs": {
+    "sht": 17,
+    "pas": 46,
+    "def": 34,
+    "pac": 47,
+    "gk": 70
+   }
+  },
+  {
+   "id": "p0242",
+   "club": "c13",
+   "pos": "gk",
+   "rarity": "common",
+   "attrs": {
+    "sht": 15,
+    "pas": 35,
+    "def": 23,
+    "pac": 33,
+    "gk": 59
+   }
+  },
+  {
+   "id": "p0243",
+   "club": "c13",
+   "pos": "def",
+   "rarity": "common",
+   "attrs": {
+    "sht": 39,
+    "pas": 58,
+    "def": 68,
+    "pac": 64,
+    "gk": 9
+   }
+  },
+  {
+   "id": "p0244",
+   "club": "c13",
+   "pos": "def",
+   "rarity": "common",
+   "attrs": {
+    "sht": 40,
+    "pas": 57,
+    "def": 70,
+    "pac": 61,
+    "gk": 10
+   }
+  },
+  {
+   "id": "p0248",
+   "club": "c13",
+   "pos": "def",
+   "rarity": "common",
+   "attrs": {
+    "sht": 38,
+    "pas": 59,
+    "def": 70,
+    "pac": 62,
+    "gk": 12
+   }
+  },
+  {
+   "id": "p0246",
+   "club": "c13",
+   "pos": "def",
+   "rarity": "common",
+   "attrs": {
+    "sht": 33,
+    "pas": 52,
+    "def": 63,
+    "pac": 56,
+    "gk": 10
+   }
+  },
+  {
+   "id": "p0247",
+   "club": "c13",
+   "pos": "def",
+   "rarity": "common",
+   "attrs": {
+    "sht": 35,
+    "pas": 54,
+    "def": 67,
+    "pac": 56,
+    "gk": 10
+   }
+  },
+  {
+   "id": "p0245",
+   "club": "c13",
+   "pos": "def",
+   "rarity": "common",
+   "attrs": {
+    "sht": 36,
+    "pas": 49,
+    "def": 63,
+    "pac": 56,
+    "gk": 11
+   }
+  },
+  {
+   "id": "p0249",
+   "club": "c13",
+   "pos": "mid",
+   "rarity": "rare",
+   "attrs": {
+    "sht": 64,
+    "pas": 73,
+    "def": 65,
+    "pac": 67,
+    "gk": 8
+   }
+  },
+  {
+   "id": "p0255",
+   "club": "c13",
+   "pos": "mid",
+   "rarity": "rare",
+   "attrs": {
+    "sht": 64,
+    "pas": 73,
+    "def": 61,
+    "pac": 67,
+    "gk": 12
+   }
+  },
+  {
+   "id": "p0250",
+   "club": "c13",
+   "pos": "mid",
+   "rarity": "common",
+   "attrs": {
+    "sht": 59,
+    "pas": 71,
+    "def": 59,
+    "pac": 65,
+    "gk": 9
+   }
+  },
+  {
+   "id": "p0253",
+   "club": "c13",
+   "pos": "mid",
+   "rarity": "common",
+   "attrs": {
+    "sht": 56,
+    "pas": 69,
+    "def": 58,
+    "pac": 62,
+    "gk": 10
+   }
+  },
+  {
+   "id": "p0254",
+   "club": "c13",
+   "pos": "mid",
+   "rarity": "common",
+   "attrs": {
+    "sht": 49,
+    "pas": 56,
+    "def": 49,
+    "pac": 54,
+    "gk": 12
+   }
+  },
+  {
+   "id": "p0373",
+   "club": "c13",
+   "pos": "mid",
+   "rarity": "common",
+   "attrs": {
+    "sht": 45,
+    "pas": 54,
+    "def": 47,
+    "pac": 50,
+    "gk": 12
+   }
+  },
+  {
+   "id": "p0408",
+   "club": "c13",
+   "pos": "mid",
+   "rarity": "common",
+   "attrs": {
+    "sht": 44,
+    "pas": 57,
+    "def": 47,
+    "pac": 52,
+    "gk": 12
+   }
+  },
+  {
+   "id": "p0251",
+   "club": "c13",
+   "pos": "fwd",
+   "rarity": "rare",
+   "attrs": {
+    "sht": 73,
+    "pas": 61,
+    "def": 45,
+    "pac": 70,
+    "gk": 9
+   }
+  },
+  {
+   "id": "p0259",
+   "club": "c13",
+   "pos": "fwd",
+   "rarity": "common",
+   "attrs": {
+    "sht": 70,
+    "pas": 60,
+    "def": 42,
+    "pac": 69,
+    "gk": 8
+   }
+  },
+  {
+   "id": "p0256",
+   "club": "c13",
+   "pos": "fwd",
+   "rarity": "common",
+   "attrs": {
+    "sht": 65,
+    "pas": 58,
+    "def": 36,
+    "pac": 62,
+    "gk": 9
+   }
+  },
+  {
+   "id": "p0258",
+   "club": "c13",
+   "pos": "fwd",
+   "rarity": "common",
+   "attrs": {
+    "sht": 68,
+    "pas": 58,
+    "def": 38,
+    "pac": 63,
+    "gk": 11
+   }
+  },
+  {
+   "id": "p0257",
+   "club": "c13",
+   "pos": "fwd",
+   "rarity": "common",
+   "attrs": {
+    "sht": 68,
+    "pas": 57,
+    "def": 36,
+    "pac": 63,
+    "gk": 12
+   }
+  },
+  {
+   "id": "p0322",
+   "club": "c17",
+   "pos": "gk",
+   "rarity": "rare",
+   "attrs": {
+    "sht": 13,
+    "pas": 48,
+    "def": 35,
+    "pac": 47,
+    "gk": 73
+   }
+  },
+  {
+   "id": "p0321",
+   "club": "c17",
+   "pos": "gk",
+   "rarity": "common",
+   "attrs": {
+    "sht": 17,
+    "pas": 32,
+    "def": 19,
+    "pac": 29,
+    "gk": 54
+   }
+  },
+  {
+   "id": "p0409",
+   "club": "c17",
+   "pos": "def",
+   "rarity": "common",
+   "attrs": {
+    "sht": 42,
+    "pas": 59,
+    "def": 74,
+    "pac": 63,
+    "gk": 11
+   }
+  },
+  {
+   "id": "p0327",
+   "club": "c17",
+   "pos": "def",
+   "rarity": "common",
+   "attrs": {
+    "sht": 37,
+    "pas": 54,
+    "def": 69,
+    "pac": 60,
+    "gk": 8
+   }
+  },
+  {
+   "id": "p0324",
+   "club": "c17",
+   "pos": "def",
+   "rarity": "common",
+   "attrs": {
+    "sht": 36,
+    "pas": 55,
+    "def": 66,
+    "pac": 59,
+    "gk": 12
+   }
+  },
+  {
+   "id": "p0410",
+   "club": "c17",
+   "pos": "def",
+   "rarity": "common",
+   "attrs": {
+    "sht": 25,
+    "pas": 45,
+    "def": 59,
+    "pac": 52,
+    "gk": 12
+   }
+  },
+  {
+   "id": "p0326",
+   "club": "c17",
+   "pos": "def",
+   "rarity": "common",
+   "attrs": {
+    "sht": 26,
+    "pas": 40,
+    "def": 56,
+    "pac": 50,
+    "gk": 11
+   }
+  },
+  {
+   "id": "p0329",
+   "club": "c17",
+   "pos": "mid",
+   "rarity": "rare",
+   "attrs": {
+    "sht": 65,
+    "pas": 72,
+    "def": 65,
+    "pac": 69,
+    "gk": 10
+   }
+  },
+  {
+   "id": "p0340",
+   "club": "c17",
+   "pos": "mid",
+   "rarity": "common",
+   "attrs": {
+    "sht": 62,
+    "pas": 72,
+    "def": 63,
+    "pac": 66,
+    "gk": 12
+   }
+  },
+  {
+   "id": "p0332",
+   "club": "c17",
+   "pos": "mid",
+   "rarity": "common",
+   "attrs": {
+    "sht": 60,
+    "pas": 70,
+    "def": 59,
+    "pac": 66,
+    "gk": 10
+   }
+  },
+  {
+   "id": "p0328",
+   "club": "c17",
+   "pos": "mid",
+   "rarity": "common",
+   "attrs": {
+    "sht": 62,
+    "pas": 73,
+    "def": 63,
+    "pac": 64,
+    "gk": 10
+   }
+  },
+  {
+   "id": "p0333",
+   "club": "c17",
+   "pos": "mid",
+   "rarity": "common",
+   "attrs": {
+    "sht": 60,
+    "pas": 67,
+    "def": 56,
+    "pac": 62,
+    "gk": 10
+   }
+  },
+  {
+   "id": "p0335",
+   "club": "c17",
+   "pos": "mid",
+   "rarity": "common",
+   "attrs": {
+    "sht": 57,
+    "pas": 64,
+    "def": 54,
+    "pac": 63,
+    "gk": 9
+   }
+  },
+  {
+   "id": "p0325",
+   "club": "c17",
+   "pos": "mid",
+   "rarity": "common",
+   "attrs": {
+    "sht": 53,
+    "pas": 59,
+    "def": 53,
+    "pac": 55,
+    "gk": 12
+   }
+  },
+  {
+   "id": "p0411",
+   "club": "c17",
+   "pos": "mid",
+   "rarity": "common",
+   "attrs": {
+    "sht": 47,
+    "pas": 54,
+    "def": 44,
+    "pac": 49,
+    "gk": 8
+   }
+  },
+  {
+   "id": "p0331",
+   "club": "c17",
+   "pos": "fwd",
+   "rarity": "common",
+   "attrs": {
+    "sht": 71,
+    "pas": 61,
+    "def": 40,
+    "pac": 67,
+    "gk": 8
+   }
+  },
+  {
+   "id": "p0338",
+   "club": "c17",
+   "pos": "fwd",
+   "rarity": "common",
+   "attrs": {
+    "sht": 69,
+    "pas": 58,
+    "def": 42,
+    "pac": 69,
+    "gk": 12
+   }
+  },
+  {
+   "id": "p0336",
+   "club": "c17",
+   "pos": "fwd",
+   "rarity": "common",
+   "attrs": {
+    "sht": 66,
+    "pas": 59,
+    "def": 38,
+    "pac": 65,
+    "gk": 11
+   }
+  },
+  {
+   "id": "p0334",
+   "club": "c17",
+   "pos": "fwd",
+   "rarity": "common",
+   "attrs": {
+    "sht": 69,
+    "pas": 60,
+    "def": 36,
+    "pac": 66,
+    "gk": 10
+   }
+  },
+  {
+   "id": "p0339",
+   "club": "c17",
+   "pos": "fwd",
+   "rarity": "common",
+   "attrs": {
+    "sht": 63,
+    "pas": 57,
+    "def": 37,
+    "pac": 62,
+    "gk": 8
+   }
+  },
+  {
+   "id": "p0341",
+   "club": "c18",
+   "pos": "gk",
+   "rarity": "rare",
+   "attrs": {
+    "sht": 13,
+    "pas": 49,
+    "def": 37,
+    "pac": 51,
+    "gk": 72
+   }
+  },
+  {
+   "id": "p0342",
+   "club": "c18",
+   "pos": "gk",
+   "rarity": "common",
+   "attrs": {
+    "sht": 15,
+    "pas": 39,
+    "def": 26,
+    "pac": 36,
+    "gk": 63
+   }
+  },
+  {
+   "id": "p0346",
+   "club": "c18",
+   "pos": "def",
+   "rarity": "common",
+   "attrs": {
+    "sht": 35,
+    "pas": 52,
+    "def": 67,
+    "pac": 61,
+    "gk": 11
+   }
+  },
+  {
+   "id": "p0345",
+   "club": "c18",
+   "pos": "def",
+   "rarity": "common",
+   "attrs": {
+    "sht": 35,
+    "pas": 52,
+    "def": 66,
+    "pac": 59,
+    "gk": 11
+   }
+  },
+  {
+   "id": "p0343",
+   "club": "c18",
+   "pos": "def",
+   "rarity": "common",
+   "attrs": {
+    "sht": 30,
+    "pas": 47,
+    "def": 62,
+    "pac": 52,
+    "gk": 10
+   }
+  },
+  {
+   "id": "p0344",
+   "club": "c18",
+   "pos": "def",
+   "rarity": "common",
+   "attrs": {
+    "sht": 30,
+    "pas": 50,
+    "def": 62,
+    "pac": 56,
+    "gk": 8
+   }
+  },
+  {
+   "id": "p0347",
+   "club": "c18",
+   "pos": "def",
+   "rarity": "common",
+   "attrs": {
+    "sht": 32,
+    "pas": 46,
+    "def": 63,
+    "pac": 54,
+    "gk": 10
+   }
+  },
+  {
+   "id": "p0412",
+   "club": "c18",
+   "pos": "def",
+   "rarity": "common",
+   "attrs": {
+    "sht": 29,
+    "pas": 44,
+    "def": 55,
+    "pac": 50,
+    "gk": 9
+   }
+  },
+  {
+   "id": "p0350",
+   "club": "c18",
+   "pos": "mid",
+   "rarity": "rare",
+   "attrs": {
+    "sht": 64,
+    "pas": 73,
+    "def": 63,
+    "pac": 70,
+    "gk": 11
+   }
+  },
+  {
+   "id": "p0351",
+   "club": "c18",
+   "pos": "mid",
+   "rarity": "common",
+   "attrs": {
+    "sht": 55,
+    "pas": 64,
+    "def": 54,
+    "pac": 62,
+    "gk": 11
+   }
+  },
+  {
+   "id": "p0349",
+   "club": "c18",
+   "pos": "mid",
+   "rarity": "common",
+   "attrs": {
+    "sht": 57,
+    "pas": 65,
+    "def": 54,
+    "pac": 59,
+    "gk": 12
+   }
+  },
+  {
+   "id": "p0360",
+   "club": "c18",
+   "pos": "mid",
+   "rarity": "common",
+   "attrs": {
+    "sht": 52,
+    "pas": 61,
+    "def": 54,
+    "pac": 59,
+    "gk": 12
+   }
+  },
+  {
+   "id": "p0355",
+   "club": "c18",
+   "pos": "mid",
+   "rarity": "common",
+   "attrs": {
+    "sht": 54,
+    "pas": 61,
+    "def": 50,
+    "pac": 59,
+    "gk": 10
+   }
+  },
+  {
+   "id": "p0378",
+   "club": "c18",
+   "pos": "mid",
+   "rarity": "common",
+   "attrs": {
+    "sht": 43,
+    "pas": 55,
+    "def": 47,
+    "pac": 52,
+    "gk": 10
+   }
+  },
+  {
+   "id": "p0358",
+   "club": "c18",
+   "pos": "mid",
+   "rarity": "common",
+   "attrs": {
+    "sht": 45,
+    "pas": 57,
+    "def": 45,
+    "pac": 49,
+    "gk": 12
+   }
+  },
+  {
+   "id": "p0356",
+   "club": "c18",
+   "pos": "fwd",
+   "rarity": "common",
+   "attrs": {
+    "sht": 66,
+    "pas": 58,
+    "def": 40,
+    "pac": 66,
+    "gk": 8
+   }
+  },
+  {
+   "id": "p0354",
+   "club": "c18",
+   "pos": "fwd",
+   "rarity": "common",
+   "attrs": {
+    "sht": 69,
+    "pas": 56,
+    "def": 36,
+    "pac": 65,
+    "gk": 9
+   }
+  },
+  {
+   "id": "p0357",
+   "club": "c18",
+   "pos": "fwd",
+   "rarity": "common",
+   "attrs": {
+    "sht": 66,
+    "pas": 53,
+    "def": 37,
+    "pac": 61,
+    "gk": 12
+   }
+  },
+  {
+   "id": "p0353",
+   "club": "c18",
+   "pos": "fwd",
+   "rarity": "common",
+   "attrs": {
+    "sht": 60,
+    "pas": 52,
+    "def": 31,
+    "pac": 60,
+    "gk": 9
+   }
+  },
+  {
+   "id": "p0413",
+   "club": "c18",
+   "pos": "fwd",
+   "rarity": "common",
+   "attrs": {
+    "sht": 60,
+    "pas": 51,
+    "def": 32,
+    "pac": 57,
+    "gk": 11
+   }
+  },
+  {
+   "id": "p0008",
+   "club": "c01",
+   "pos": "def",
+   "rarity": "rare",
+   "attrs": {
+    "sht": 47,
+    "pas": 62,
+    "def": 75,
+    "pac": 72,
+    "gk": 11
+   },
+   "retired": true
+  },
+  {
+   "id": "p0065",
+   "club": "c04",
+   "pos": "def",
+   "rarity": "epic",
+   "attrs": {
+    "sht": 56,
+    "pas": 72,
+    "def": 83,
+    "pac": 76,
+    "gk": 10
+   },
+   "retired": true
+  },
+  {
+   "id": "p0075",
+   "club": "c04",
+   "pos": "mid",
+   "rarity": "common",
+   "attrs": {
+    "sht": 57,
+    "pas": 69,
+    "def": 55,
+    "pac": 60,
+    "gk": 10
+   },
+   "retired": true
+  },
+  {
+   "id": "p0046",
+   "club": "c03",
+   "pos": "def",
+   "rarity": "rare",
+   "attrs": {
+    "sht": 49,
+    "pas": 69,
+    "def": 79,
+    "pac": 72,
+    "gk": 11
+   },
+   "retired": true
+  },
+  {
+   "id": "p0054",
+   "club": "c03",
+   "pos": "mid",
+   "rarity": "rare",
+   "attrs": {
+    "sht": 75,
+    "pas": 82,
+    "def": 73,
+    "pac": 80,
+    "gk": 10
+   },
+   "retired": true
+  },
+  {
+   "id": "p0022",
+   "club": "c02",
+   "pos": "gk",
+   "rarity": "common",
+   "attrs": {
+    "sht": 14,
+    "pas": 36,
+    "def": 27,
+    "pac": 38,
+    "gk": 60
+   },
+   "retired": true
+  },
+  {
+   "id": "p0026",
+   "club": "c02",
+   "pos": "def",
+   "rarity": "rare",
+   "attrs": {
+    "sht": 53,
+    "pas": 66,
+    "def": 81,
+    "pac": 73,
+    "gk": 11
+   },
+   "retired": true
+  },
+  {
+   "id": "p0037",
+   "club": "c02",
+   "pos": "fwd",
+   "rarity": "epic",
+   "attrs": {
+    "sht": 87,
+    "pas": 80,
+    "def": 58,
+    "pac": 87,
+    "gk": 12
+   },
+   "retired": true
+  },
+  {
+   "id": "p0094",
+   "club": "c05",
+   "pos": "mid",
+   "rarity": "common",
+   "attrs": {
+    "sht": 47,
+    "pas": 56,
+    "def": 47,
+    "pac": 52,
+    "gk": 11
+   },
+   "retired": true
+  },
+  {
+   "id": "p0107",
+   "club": "c06",
+   "pos": "def",
+   "rarity": "common",
+   "attrs": {
+    "sht": 35,
+    "pas": 51,
+    "def": 67,
+    "pac": 60,
+    "gk": 9
+   },
+   "retired": true
+  },
+  {
+   "id": "p0108",
+   "club": "c06",
+   "pos": "def",
+   "rarity": "common",
+   "attrs": {
+    "sht": 37,
+    "pas": 55,
+    "def": 66,
+    "pac": 57,
+    "gk": 10
+   },
+   "retired": true
+  },
+  {
+   "id": "p0113",
+   "club": "c06",
+   "pos": "fwd",
+   "rarity": "rare",
+   "attrs": {
+    "sht": 73,
+    "pas": 64,
+    "def": 40,
+    "pac": 67,
+    "gk": 9
+   },
+   "retired": true
+  },
+  {
+   "id": "p0142",
+   "club": "c08",
+   "pos": "gk",
+   "rarity": "common",
+   "attrs": {
+    "sht": 13,
+    "pas": 28,
+    "def": 22,
+    "pac": 28,
+    "gk": 53
+   },
+   "retired": true
+  },
+  {
+   "id": "p0369",
+   "club": "c08",
+   "pos": "mid",
+   "rarity": "common",
+   "attrs": {
+    "sht": 45,
+    "pas": 55,
+    "def": 49,
+    "pac": 54,
+    "gk": 10
+   },
+   "retired": true
+  },
+  {
+   "id": "p0158",
+   "club": "c08",
+   "pos": "fwd",
+   "rarity": "common",
+   "attrs": {
+    "sht": 70,
+    "pas": 62,
+    "def": 42,
+    "pac": 68,
+    "gk": 9
+   },
+   "retired": true
+  },
+  {
+   "id": "p0163",
+   "club": "c09",
+   "pos": "def",
+   "rarity": "rare",
+   "attrs": {
+    "sht": 50,
+    "pas": 68,
+    "def": 80,
+    "pac": 75,
+    "gk": 9
+   },
+   "retired": true
+  },
+  {
+   "id": "p0172",
+   "club": "c09",
+   "pos": "fwd",
+   "rarity": "common",
+   "attrs": {
+    "sht": 68,
+    "pas": 55,
+    "def": 36,
+    "pac": 62,
+    "gk": 8
+   },
+   "retired": true
+  },
+  {
+   "id": "p0173",
+   "club": "c09",
+   "pos": "fwd",
+   "rarity": "common",
+   "attrs": {
+    "sht": 66,
+    "pas": 53,
+    "def": 36,
+    "pac": 61,
+    "gk": 9
+   },
+   "retired": true
+  },
+  {
+   "id": "p0131",
+   "club": "c07",
+   "pos": "mid",
+   "rarity": "rare",
+   "attrs": {
+    "sht": 65,
+    "pas": 76,
+    "def": 64,
+    "pac": 72,
+    "gk": 11
+   },
+   "retired": true
+  },
+  {
+   "id": "p0135",
+   "club": "c07",
+   "pos": "mid",
+   "rarity": "common",
+   "attrs": {
+    "sht": 44,
+    "pas": 57,
+    "def": 47,
+    "pac": 50,
+    "gk": 8
+   },
+   "retired": true
+  },
+  {
+   "id": "p0236",
+   "club": "c12",
+   "pos": "fwd",
+   "rarity": "epic",
+   "attrs": {
+    "sht": 85,
+    "pas": 75,
+    "def": 58,
+    "pac": 86,
+    "gk": 9
+   },
+   "retired": true
+  },
+  {
+   "id": "p0188",
+   "club": "c10",
+   "pos": "def",
+   "rarity": "common",
+   "attrs": {
+    "sht": 24,
+    "pas": 41,
+    "def": 55,
+    "pac": 48,
+    "gk": 9
+   },
+   "retired": true
+  },
+  {
+   "id": "p0194",
+   "club": "c10",
+   "pos": "mid",
+   "rarity": "common",
+   "attrs": {
+    "sht": 56,
+    "pas": 65,
+    "def": 57,
+    "pac": 60,
+    "gk": 12
+   },
+   "retired": true
+  },
+  {
+   "id": "p0196",
+   "club": "c10",
+   "pos": "fwd",
+   "rarity": "rare",
+   "attrs": {
+    "sht": 71,
+    "pas": 65,
+    "def": 44,
+    "pac": 69,
+    "gk": 10
+   },
+   "retired": true
+  },
+  {
+   "id": "p0200",
+   "club": "c10",
+   "pos": "fwd",
+   "rarity": "common",
+   "attrs": {
+    "sht": 56,
+    "pas": 46,
+    "def": 29,
+    "pac": 53,
+    "gk": 11
+   },
+   "retired": true
+  },
+  {
+   "id": "p0299",
+   "club": "c15",
+   "pos": "fwd",
+   "rarity": "epic",
+   "attrs": {
+    "sht": 85,
+    "pas": 71,
+    "def": 52,
+    "pac": 79,
+    "gk": 9
+   },
+   "retired": true
+  },
+  {
+   "id": "p0252",
+   "club": "c13",
+   "pos": "fwd",
+   "rarity": "common",
+   "attrs": {
+    "sht": 67,
+    "pas": 58,
+    "def": 36,
+    "pac": 64,
+    "gk": 9
+   },
+   "retired": true
+  },
+  {
+   "id": "p0209",
+   "club": "c11",
+   "pos": "mid",
+   "rarity": "epic",
+   "attrs": {
+    "sht": 76,
+    "pas": 88,
+    "def": 75,
+    "pac": 79,
+    "gk": 8
+   },
+   "retired": true
+  },
+  {
+   "id": "p0268",
+   "club": "c14",
+   "pos": "def",
+   "rarity": "common",
+   "attrs": {
+    "sht": 30,
+    "pas": 47,
+    "def": 58,
+    "pac": 54,
+    "gk": 9
+   },
+   "retired": true
+  },
+  {
+   "id": "p0377",
+   "club": "c14",
+   "pos": "mid",
+   "rarity": "common",
+   "attrs": {
+    "sht": 48,
+    "pas": 58,
+    "def": 48,
+    "pac": 54,
+    "gk": 12
+   },
+   "retired": true
+  },
+  {
+   "id": "p0308",
+   "club": "c16",
+   "pos": "def",
+   "rarity": "common",
+   "attrs": {
+    "sht": 28,
+    "pas": 44,
+    "def": 56,
+    "pac": 49,
+    "gk": 9
+   },
+   "retired": true
+  },
+  {
+   "id": "p0319",
+   "club": "c16",
+   "pos": "fwd",
+   "rarity": "rare",
+   "attrs": {
+    "sht": 74,
+    "pas": 64,
+    "def": 43,
+    "pac": 70,
+    "gk": 11
+   },
+   "retired": true
+  },
+  {
+   "id": "p0317",
+   "club": "c16",
+   "pos": "fwd",
+   "rarity": "common",
+   "attrs": {
+    "sht": 59,
+    "pas": 49,
+    "def": 32,
+    "pac": 57,
+    "gk": 10
+   },
+   "retired": true
+  },
+  {
+   "id": "p0323",
+   "club": "c17",
+   "pos": "def",
+   "rarity": "rare",
+   "attrs": {
+    "sht": 46,
+    "pas": 66,
+    "def": 78,
+    "pac": 68,
+    "gk": 9
+   },
+   "retired": true
+  },
+  {
+   "id": "p0337",
+   "club": "c17",
+   "pos": "fwd",
+   "rarity": "rare",
+   "attrs": {
+    "sht": 74,
+    "pas": 64,
+    "def": 45,
+    "pac": 73,
+    "gk": 8
+   },
+   "retired": true
+  },
+  {
+   "id": "p0330",
+   "club": "c17",
+   "pos": "fwd",
+   "rarity": "common",
+   "attrs": {
+    "sht": 62,
+    "pas": 50,
+    "def": 32,
+    "pac": 57,
+    "gk": 8
+   },
+   "retired": true
+  },
+  {
+   "id": "p0348",
+   "club": "c18",
+   "pos": "def",
+   "rarity": "common",
+   "attrs": {
+    "sht": 28,
+    "pas": 45,
+    "def": 56,
+    "pac": 52,
+    "gk": 8
+   },
+   "retired": true
+  },
+  {
+   "id": "p0379",
+   "club": "c18",
+   "pos": "mid",
+   "rarity": "common",
+   "attrs": {
+    "sht": 44,
+    "pas": 55,
+    "def": 47,
+    "pac": 49,
+    "gk": 9
+   },
+   "retired": true
+  },
+  {
+   "id": "p0352",
+   "club": "c18",
+   "pos": "fwd",
+   "rarity": "common",
+   "attrs": {
+    "sht": 58,
+    "pas": 48,
+    "def": 31,
+    "pac": 58,
+    "gk": 8
+   },
+   "retired": true
+  }
+ ]
+}
